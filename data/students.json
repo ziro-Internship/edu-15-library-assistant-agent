@@ -1,0 +1,1402 @@
+[
+  {
+    "student_id": "S0001",
+    "name": "Aryan Maharaj",
+    "email": "s0001@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0002",
+    "name": "Udant Dewan",
+    "email": "s0002@example.com",
+    "department": "Computer Science",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0003",
+    "name": "Gagan Sami",
+    "email": "s0003@example.com",
+    "department": "Information Technology",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0004",
+    "name": "Ayushman Chander",
+    "email": "s0004@example.com",
+    "department": "Information Technology",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0005",
+    "name": "Viraj Tiwari",
+    "email": "s0005@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0006",
+    "name": "Rushil Saini",
+    "email": "s0006@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0007",
+    "name": "Saumya Mall",
+    "email": "s0007@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0008",
+    "name": "Nathaniel Sami",
+    "email": "s0008@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0009",
+    "name": "Arunima Dugal",
+    "email": "s0009@example.com",
+    "department": "Information Technology",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0010",
+    "name": "Gayathri Chaudry",
+    "email": "s0010@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0011",
+    "name": "Lajita Chatterjee",
+    "email": "s0011@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0012",
+    "name": "Hemangini Lalla",
+    "email": "s0012@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0013",
+    "name": "Tripti Yadav",
+    "email": "s0013@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0014",
+    "name": "Kritika Brar",
+    "email": "s0014@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0015",
+    "name": "Janaki Handa",
+    "email": "s0015@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0016",
+    "name": "Chakradev Kari",
+    "email": "s0016@example.com",
+    "department": "Electronics",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0017",
+    "name": "Fariq Kaul",
+    "email": "s0017@example.com",
+    "department": "Information Technology",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0018",
+    "name": "Lajita Mall",
+    "email": "s0018@example.com",
+    "department": "Electronics",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0019",
+    "name": "Janya Gaba",
+    "email": "s0019@example.com",
+    "department": "Computer Science",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0020",
+    "name": "Isha Kadakia",
+    "email": "s0020@example.com",
+    "department": "Computer Science",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0021",
+    "name": "Ekbal Garg",
+    "email": "s0021@example.com",
+    "department": "Electronics",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0022",
+    "name": "Nihal Shere",
+    "email": "s0022@example.com",
+    "department": "Computer Science",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0023",
+    "name": "Anamika Kanda",
+    "email": "s0023@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0024",
+    "name": "Daksh Karnik",
+    "email": "s0024@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0025",
+    "name": "Diya Rattan",
+    "email": "s0025@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0026",
+    "name": "Dominic Kakar",
+    "email": "s0026@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0027",
+    "name": "Simon Tata",
+    "email": "s0027@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0028",
+    "name": "Tara Dhar",
+    "email": "s0028@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0029",
+    "name": "Liam Koshy",
+    "email": "s0029@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0030",
+    "name": "Priya Rastogi",
+    "email": "s0030@example.com",
+    "department": "Electronics",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0031",
+    "name": "Theodore Devi",
+    "email": "s0031@example.com",
+    "department": "Information Technology",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0032",
+    "name": "Gavin Batta",
+    "email": "s0032@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0033",
+    "name": "Michael Dutta",
+    "email": "s0033@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0034",
+    "name": "Devansh Rajan",
+    "email": "s0034@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0035",
+    "name": "Upadhriti Wadhwa",
+    "email": "s0035@example.com",
+    "department": "Electronics",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0036",
+    "name": "Advay Contractor",
+    "email": "s0036@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0037",
+    "name": "Harini Choudhury",
+    "email": "s0037@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0038",
+    "name": "Radhika Dugar",
+    "email": "s0038@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0039",
+    "name": "Aarush Lall",
+    "email": "s0039@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0040",
+    "name": "Yashica Cherian",
+    "email": "s0040@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0041",
+    "name": "Yashica Issac",
+    "email": "s0041@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0042",
+    "name": "Kashvi Edwin",
+    "email": "s0042@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0043",
+    "name": "Ekiya Suresh",
+    "email": "s0043@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0044",
+    "name": "Isaac Patil",
+    "email": "s0044@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0045",
+    "name": "Wriddhish Bhardwaj",
+    "email": "s0045@example.com",
+    "department": "Computer Science",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0046",
+    "name": "Farhan Chada",
+    "email": "s0046@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0047",
+    "name": "Ekapad Walia",
+    "email": "s0047@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0048",
+    "name": "Kabir Soman",
+    "email": "s0048@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0049",
+    "name": "Alka Wable",
+    "email": "s0049@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0050",
+    "name": "Siddharth Zacharia",
+    "email": "s0050@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0051",
+    "name": "Devika Rastogi",
+    "email": "s0051@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0052",
+    "name": "Raksha Varughese",
+    "email": "s0052@example.com",
+    "department": "Information Technology",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0053",
+    "name": "Jai Kota",
+    "email": "s0053@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0054",
+    "name": "Devansh Nigam",
+    "email": "s0054@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0055",
+    "name": "Victor Kannan",
+    "email": "s0055@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0056",
+    "name": "Ekavir Bhargava",
+    "email": "s0056@example.com",
+    "department": "Electronics",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0057",
+    "name": "Ekansh Balay",
+    "email": "s0057@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0058",
+    "name": "Ekavir Varkey",
+    "email": "s0058@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0059",
+    "name": "Arya Sunder",
+    "email": "s0059@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0060",
+    "name": "Kevin Solanki",
+    "email": "s0060@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0061",
+    "name": "Urvashi Ray",
+    "email": "s0061@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0062",
+    "name": "Girindra Chatterjee",
+    "email": "s0062@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0063",
+    "name": "Irya Sampath",
+    "email": "s0063@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0064",
+    "name": "Unni Bhagat",
+    "email": "s0064@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0065",
+    "name": "Darsh Rau",
+    "email": "s0065@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0066",
+    "name": "Ikbal Kothari",
+    "email": "s0066@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0067",
+    "name": "Ranveer Yadav",
+    "email": "s0067@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0068",
+    "name": "Logan Sami",
+    "email": "s0068@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0069",
+    "name": "Arya Shere",
+    "email": "s0069@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0070",
+    "name": "Faqid Savant",
+    "email": "s0070@example.com",
+    "department": "Computer Science",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0071",
+    "name": "Chandresh Zachariah",
+    "email": "s0071@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0072",
+    "name": "Girik Khalsa",
+    "email": "s0072@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0073",
+    "name": "Niharika Sunder",
+    "email": "s0073@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0074",
+    "name": "Tanay Rattan",
+    "email": "s0074@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0075",
+    "name": "Nitesh Raghavan",
+    "email": "s0075@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0076",
+    "name": "Madhavi Lanka",
+    "email": "s0076@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0077",
+    "name": "Bhavika Sampath",
+    "email": "s0077@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0078",
+    "name": "Mohammed Gupta",
+    "email": "s0078@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0079",
+    "name": "Teerth Bhardwaj",
+    "email": "s0079@example.com",
+    "department": "Information Technology",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0080",
+    "name": "Dipta Bhandari",
+    "email": "s0080@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0081",
+    "name": "Vansha Thakkar",
+    "email": "s0081@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0082",
+    "name": "Dakshesh Trivedi",
+    "email": "s0082@example.com",
+    "department": "Computer Science",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0083",
+    "name": "Quincy Biswas",
+    "email": "s0083@example.com",
+    "department": "Electronics",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0084",
+    "name": "Wahab Raval",
+    "email": "s0084@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0085",
+    "name": "Yatin Baral",
+    "email": "s0085@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0086",
+    "name": "Oni Virk",
+    "email": "s0086@example.com",
+    "department": "Computer Science",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0087",
+    "name": "Advika Jayaraman",
+    "email": "s0087@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0088",
+    "name": "William Lanka",
+    "email": "s0088@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0089",
+    "name": "Karan Mital",
+    "email": "s0089@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0090",
+    "name": "Diya Bora",
+    "email": "s0090@example.com",
+    "department": "Electronics",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0091",
+    "name": "Tara Chaudhry",
+    "email": "s0091@example.com",
+    "department": "Information Technology",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0092",
+    "name": "Tanay Toor",
+    "email": "s0092@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0093",
+    "name": "Kevin Palla",
+    "email": "s0093@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0094",
+    "name": "Yash Pingle",
+    "email": "s0094@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0095",
+    "name": "Nakul Sarma",
+    "email": "s0095@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0096",
+    "name": "Abhiram Mistry",
+    "email": "s0096@example.com",
+    "department": "Information Technology",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0097",
+    "name": "Krish Lalla",
+    "email": "s0097@example.com",
+    "department": "Electronics",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0098",
+    "name": "Hredhaan Dugal",
+    "email": "s0098@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0099",
+    "name": "Baghyawati Kade",
+    "email": "s0099@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0100",
+    "name": "Samar Lalla",
+    "email": "s0100@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0101",
+    "name": "Zayan Behl",
+    "email": "s0101@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0102",
+    "name": "Pallavi Malhotra",
+    "email": "s0102@example.com",
+    "department": "Information Technology",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0103",
+    "name": "Aarush Nath",
+    "email": "s0103@example.com",
+    "department": "Computer Science",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0104",
+    "name": "Adweta Edwin",
+    "email": "s0104@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0105",
+    "name": "Prisha Andra",
+    "email": "s0105@example.com",
+    "department": "Electronics",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0106",
+    "name": "Faqid Dixit",
+    "email": "s0106@example.com",
+    "department": "Information Technology",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0107",
+    "name": "Kala Divan",
+    "email": "s0107@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0108",
+    "name": "Joshua Barman",
+    "email": "s0108@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0109",
+    "name": "Janya Baral",
+    "email": "s0109@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0110",
+    "name": "Shivansh Krish",
+    "email": "s0110@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0111",
+    "name": "Irya Ray",
+    "email": "s0111@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0112",
+    "name": "Warjas Gaba",
+    "email": "s0112@example.com",
+    "department": "Electronics",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0113",
+    "name": "Nitara Bakshi",
+    "email": "s0113@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0114",
+    "name": "Gaurangi Sabharwal",
+    "email": "s0114@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0115",
+    "name": "Amara Dutta",
+    "email": "s0115@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0116",
+    "name": "Lavanya Barad",
+    "email": "s0116@example.com",
+    "department": "Computer Science",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0117",
+    "name": "Tristan Iyengar",
+    "email": "s0117@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0118",
+    "name": "Inaya Mody",
+    "email": "s0118@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0119",
+    "name": "Udant Bajwa",
+    "email": "s0119@example.com",
+    "department": "Information Technology",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0120",
+    "name": "Mohini Narasimhan",
+    "email": "s0120@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0121",
+    "name": "Ekaraj Mallick",
+    "email": "s0121@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0122",
+    "name": "Yashodhara Ratta",
+    "email": "s0122@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0123",
+    "name": "Ayaan D’Alia",
+    "email": "s0123@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0124",
+    "name": "Pranav Lanka",
+    "email": "s0124@example.com",
+    "department": "Computer Science",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0125",
+    "name": "Ikbal Saraf",
+    "email": "s0125@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0126",
+    "name": "Dipta Sarin",
+    "email": "s0126@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0127",
+    "name": "Lekha Gupta",
+    "email": "s0127@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0128",
+    "name": "Chaitanya Sarin",
+    "email": "s0128@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0129",
+    "name": "Zinal Yohannan",
+    "email": "s0129@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0130",
+    "name": "Januja Sankar",
+    "email": "s0130@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0131",
+    "name": "Ganga Murthy",
+    "email": "s0131@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0132",
+    "name": "Charita Tripathi",
+    "email": "s0132@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0133",
+    "name": "Nilima Narain",
+    "email": "s0133@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0134",
+    "name": "Chakrika Datta",
+    "email": "s0134@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0135",
+    "name": "Osha Raghavan",
+    "email": "s0135@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0136",
+    "name": "Charvi Ravi",
+    "email": "s0136@example.com",
+    "department": "Information Technology",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0137",
+    "name": "Daksha Mangat",
+    "email": "s0137@example.com",
+    "department": "Electronics",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0138",
+    "name": "Qushi Nagy",
+    "email": "s0138@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0139",
+    "name": "Riya Sathe",
+    "email": "s0139@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0140",
+    "name": "Yasti Solanki",
+    "email": "s0140@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0141",
+    "name": "Frado Mander",
+    "email": "s0141@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0142",
+    "name": "Girik Keer",
+    "email": "s0142@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0143",
+    "name": "Umang Issac",
+    "email": "s0143@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0144",
+    "name": "Aryan Batra",
+    "email": "s0144@example.com",
+    "department": "Information Technology",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0145",
+    "name": "Vaishnavi Bora",
+    "email": "s0145@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0146",
+    "name": "Oeshi Hayer",
+    "email": "s0146@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0147",
+    "name": "Warda Ratta",
+    "email": "s0147@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0148",
+    "name": "Manbir Ahluwalia",
+    "email": "s0148@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0149",
+    "name": "Pavani Kanda",
+    "email": "s0149@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0150",
+    "name": "Zarna Shetty",
+    "email": "s0150@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0151",
+    "name": "Zaid Dara",
+    "email": "s0151@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0152",
+    "name": "Kiaan Shetty",
+    "email": "s0152@example.com",
+    "department": "Electronics",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0153",
+    "name": "Saanvi Thaman",
+    "email": "s0153@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0154",
+    "name": "Sanaya Dutt",
+    "email": "s0154@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0155",
+    "name": "Shivani Lad",
+    "email": "s0155@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0156",
+    "name": "Aradhana Verma",
+    "email": "s0156@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0157",
+    "name": "William Maharaj",
+    "email": "s0157@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0158",
+    "name": "Faras Mangal",
+    "email": "s0158@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0159",
+    "name": "Anita Nayak",
+    "email": "s0159@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0160",
+    "name": "Faris Devi",
+    "email": "s0160@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0161",
+    "name": "Vihaan Rajagopal",
+    "email": "s0161@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0162",
+    "name": "Tanish Bhatt",
+    "email": "s0162@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0163",
+    "name": "Nikita Narayanan",
+    "email": "s0163@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0164",
+    "name": "Ojasvi Bhatia",
+    "email": "s0164@example.com",
+    "department": "Electronics",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0165",
+    "name": "Osha Ramachandran",
+    "email": "s0165@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0166",
+    "name": "Lajita Sood",
+    "email": "s0166@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0167",
+    "name": "Indira Misra",
+    "email": "s0167@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0168",
+    "name": "Oni Yohannan",
+    "email": "s0168@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0169",
+    "name": "Vinaya Kanda",
+    "email": "s0169@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0170",
+    "name": "Rajata Sunder",
+    "email": "s0170@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0171",
+    "name": "Lopa Nayar",
+    "email": "s0171@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0172",
+    "name": "Noah Sibal",
+    "email": "s0172@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0173",
+    "name": "Avi Ramesh",
+    "email": "s0173@example.com",
+    "department": "Electronics",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0174",
+    "name": "Fiyaz Sangha",
+    "email": "s0174@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0175",
+    "name": "Triya Gopal",
+    "email": "s0175@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0176",
+    "name": "Abha Raghavan",
+    "email": "s0176@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0177",
+    "name": "Siddharth Sha",
+    "email": "s0177@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0178",
+    "name": "Geetika Raghavan",
+    "email": "s0178@example.com",
+    "department": "Electronics",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0179",
+    "name": "Oviya Krishnan",
+    "email": "s0179@example.com",
+    "department": "Computer Science",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0180",
+    "name": "Upma Bahl",
+    "email": "s0180@example.com",
+    "department": "Electronics",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0181",
+    "name": "Inaya Kapur",
+    "email": "s0181@example.com",
+    "department": "Computer Science",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0182",
+    "name": "Banjeet Balasubramanian",
+    "email": "s0182@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0183",
+    "name": "Ryan Bahri",
+    "email": "s0183@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0184",
+    "name": "William Date",
+    "email": "s0184@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0185",
+    "name": "Ishwar Kamdar",
+    "email": "s0185@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0186",
+    "name": "Aahana Pillay",
+    "email": "s0186@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0187",
+    "name": "Ishwar Gade",
+    "email": "s0187@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0188",
+    "name": "Hritik Bal",
+    "email": "s0188@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0189",
+    "name": "Keya Ranganathan",
+    "email": "s0189@example.com",
+    "department": "Electronics",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0190",
+    "name": "Faqid Kibe",
+    "email": "s0190@example.com",
+    "department": "Mechanical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0191",
+    "name": "Charvi Dara",
+    "email": "s0191@example.com",
+    "department": "Computer Science",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0192",
+    "name": "Idika Walia",
+    "email": "s0192@example.com",
+    "department": "Electronics",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0193",
+    "name": "Kamala Biswas",
+    "email": "s0193@example.com",
+    "department": "Electronics",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0194",
+    "name": "Advik Salvi",
+    "email": "s0194@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0195",
+    "name": "Hitesh Sant",
+    "email": "s0195@example.com",
+    "department": "Electrical Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0196",
+    "name": "Tripti Dua",
+    "email": "s0196@example.com",
+    "department": "Electronics",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0197",
+    "name": "Patrick Vig",
+    "email": "s0197@example.com",
+    "department": "Civil Engineering",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0198",
+    "name": "Veda Shroff",
+    "email": "s0198@example.com",
+    "department": "Information Technology",
+    "membership_status": "active"
+  },
+  {
+    "student_id": "S0199",
+    "name": "Amrita Naidu",
+    "email": "s0199@example.com",
+    "department": "Information Technology",
+    "membership_status": "inactive"
+  },
+  {
+    "student_id": "S0200",
+    "name": "Gabriel Mallick",
+    "email": "s0200@example.com",
+    "department": "Computer Science",
+    "membership_status": "active"
+  }
+]

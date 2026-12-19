@@ -1,0 +1,352 @@
+[
+  {
+    "renewal_id": "RN0001",
+    "borrow_id": "BR0148",
+    "request_date": "2026-12-19",
+    "new_due_date": "2027-01-15",
+    "status": "pending"
+  },
+  {
+    "renewal_id": "RN0002",
+    "borrow_id": "BR0099",
+    "request_date": "2026-11-26",
+    "new_due_date": "2026-11-24",
+    "status": "pending"
+  },
+  {
+    "renewal_id": "RN0003",
+    "borrow_id": "BR0044",
+    "request_date": "2026-12-15",
+    "new_due_date": "2027-01-10",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0004",
+    "borrow_id": "BR0039",
+    "request_date": "2026-12-04",
+    "new_due_date": "2026-12-30",
+    "status": "pending"
+  },
+  {
+    "renewal_id": "RN0005",
+    "borrow_id": "BR0008",
+    "request_date": "2026-12-12",
+    "new_due_date": "2026-11-17",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0006",
+    "borrow_id": "BR0106",
+    "request_date": "2026-11-17",
+    "new_due_date": "2026-12-06",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0007",
+    "borrow_id": "BR0122",
+    "request_date": "2026-12-08",
+    "new_due_date": "2026-12-27",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0008",
+    "borrow_id": "BR0062",
+    "request_date": "2026-12-04",
+    "new_due_date": "2026-12-18",
+    "status": "pending"
+  },
+  {
+    "renewal_id": "RN0009",
+    "borrow_id": "BR0119",
+    "request_date": "2026-12-14",
+    "new_due_date": "2027-01-03",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0010",
+    "borrow_id": "BR0067",
+    "request_date": "2026-12-16",
+    "new_due_date": "2027-01-08",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0011",
+    "borrow_id": "BR0091",
+    "request_date": "2026-11-03",
+    "new_due_date": "2026-11-25",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0012",
+    "borrow_id": "BR0102",
+    "request_date": "2026-12-13",
+    "new_due_date": "2026-12-27",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0013",
+    "borrow_id": "BR0098",
+    "request_date": "2026-11-20",
+    "new_due_date": "2026-12-14",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0014",
+    "borrow_id": "BR0144",
+    "request_date": "2026-12-07",
+    "new_due_date": "2027-01-04",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0015",
+    "borrow_id": "BR0085",
+    "request_date": "2026-12-11",
+    "new_due_date": "2027-01-07",
+    "status": "pending"
+  },
+  {
+    "renewal_id": "RN0016",
+    "borrow_id": "BR0147",
+    "request_date": "2026-11-17",
+    "new_due_date": "2026-11-24",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0017",
+    "borrow_id": "BR0014",
+    "request_date": "2026-12-05",
+    "new_due_date": "2026-12-30",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0018",
+    "borrow_id": "BR0016",
+    "request_date": "2026-12-10",
+    "new_due_date": "2026-11-17",
+    "status": "pending"
+  },
+  {
+    "renewal_id": "RN0019",
+    "borrow_id": "BR0002",
+    "request_date": "2026-11-20",
+    "new_due_date": "2026-12-03",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0020",
+    "borrow_id": "BR0007",
+    "request_date": "2026-12-03",
+    "new_due_date": "2026-12-26",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0021",
+    "borrow_id": "BR0015",
+    "request_date": "2026-12-08",
+    "new_due_date": "2027-01-03",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0022",
+    "borrow_id": "BR0173",
+    "request_date": "2026-12-19",
+    "new_due_date": "2027-01-13",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0023",
+    "borrow_id": "BR0010",
+    "request_date": "2026-11-05",
+    "new_due_date": "2026-11-19",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0024",
+    "borrow_id": "BR0092",
+    "request_date": "2026-12-09",
+    "new_due_date": "2026-11-27",
+    "status": "pending"
+  },
+  {
+    "renewal_id": "RN0025",
+    "borrow_id": "BR0101",
+    "request_date": "2026-11-16",
+    "new_due_date": "2026-12-03",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0026",
+    "borrow_id": "BR0027",
+    "request_date": "2026-12-11",
+    "new_due_date": "2026-12-12",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0027",
+    "borrow_id": "BR0064",
+    "request_date": "2026-12-15",
+    "new_due_date": "2027-01-12",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0028",
+    "borrow_id": "BR0125",
+    "request_date": "2026-11-30",
+    "new_due_date": "2026-12-16",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0029",
+    "borrow_id": "BR0048",
+    "request_date": "2026-12-19",
+    "new_due_date": "2026-12-29",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0030",
+    "borrow_id": "BR0054",
+    "request_date": "2026-11-14",
+    "new_due_date": "2026-11-18",
+    "status": "pending"
+  },
+  {
+    "renewal_id": "RN0031",
+    "borrow_id": "BR0154",
+    "request_date": "2026-11-27",
+    "new_due_date": "2026-12-12",
+    "status": "pending"
+  },
+  {
+    "renewal_id": "RN0032",
+    "borrow_id": "BR0094",
+    "request_date": "2026-12-18",
+    "new_due_date": "2027-01-13",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0033",
+    "borrow_id": "BR0003",
+    "request_date": "2026-12-04",
+    "new_due_date": "2026-12-30",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0034",
+    "borrow_id": "BR0155",
+    "request_date": "2026-12-17",
+    "new_due_date": "2027-01-14",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0035",
+    "borrow_id": "BR0157",
+    "request_date": "2026-11-27",
+    "new_due_date": "2026-12-14",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0036",
+    "borrow_id": "BR0180",
+    "request_date": "2026-11-25",
+    "new_due_date": "2026-12-03",
+    "status": "pending"
+  },
+  {
+    "renewal_id": "RN0037",
+    "borrow_id": "BR0095",
+    "request_date": "2026-12-02",
+    "new_due_date": "2026-12-01",
+    "status": "pending"
+  },
+  {
+    "renewal_id": "RN0038",
+    "borrow_id": "BR0041",
+    "request_date": "2026-11-21",
+    "new_due_date": "2026-12-03",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0039",
+    "borrow_id": "BR0124",
+    "request_date": "2026-12-18",
+    "new_due_date": "2027-01-08",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0040",
+    "borrow_id": "BR0126",
+    "request_date": "2026-11-30",
+    "new_due_date": "2026-12-08",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0041",
+    "borrow_id": "BR0079",
+    "request_date": "2026-12-01",
+    "new_due_date": "2026-12-05",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0042",
+    "borrow_id": "BR0034",
+    "request_date": "2026-12-01",
+    "new_due_date": "2026-12-17",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0043",
+    "borrow_id": "BR0037",
+    "request_date": "2026-12-07",
+    "new_due_date": "2027-01-03",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0044",
+    "borrow_id": "BR0159",
+    "request_date": "2026-12-17",
+    "new_due_date": "2027-01-09",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0045",
+    "borrow_id": "BR0132",
+    "request_date": "2026-12-09",
+    "new_due_date": "2026-11-28",
+    "status": "pending"
+  },
+  {
+    "renewal_id": "RN0046",
+    "borrow_id": "BR0022",
+    "request_date": "2026-12-19",
+    "new_due_date": "2027-01-15",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0047",
+    "borrow_id": "BR0020",
+    "request_date": "2026-12-13",
+    "new_due_date": "2027-01-09",
+    "status": "rejected"
+  },
+  {
+    "renewal_id": "RN0048",
+    "borrow_id": "BR0026",
+    "request_date": "2026-12-14",
+    "new_due_date": "2027-01-10",
+    "status": "approved"
+  },
+  {
+    "renewal_id": "RN0049",
+    "borrow_id": "BR0151",
+    "request_date": "2026-12-15",
+    "new_due_date": "2027-01-12",
+    "status": "pending"
+  },
+  {
+    "renewal_id": "RN0050",
+    "borrow_id": "BR0176",
+    "request_date": "2026-12-09",
+    "new_due_date": "2027-01-02",
+    "status": "pending"
+  }
+]

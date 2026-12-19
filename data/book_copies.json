@@ -1,0 +1,1202 @@
+[
+  {
+    "copy_id": "C0001",
+    "book_id": "B0083",
+    "shelf_location": "B-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0002",
+    "book_id": "B0100",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0003",
+    "book_id": "B0090",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0004",
+    "book_id": "B0081",
+    "shelf_location": "B-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0005",
+    "book_id": "B0018",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0006",
+    "book_id": "B0092",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0007",
+    "book_id": "B0005",
+    "shelf_location": "C-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0008",
+    "book_id": "B0026",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0009",
+    "book_id": "B0026",
+    "shelf_location": "A-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0010",
+    "book_id": "B0041",
+    "shelf_location": "C-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0011",
+    "book_id": "B0066",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0012",
+    "book_id": "B0070",
+    "shelf_location": "D-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0013",
+    "book_id": "B0033",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0014",
+    "book_id": "B0097",
+    "shelf_location": "B-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0015",
+    "book_id": "B0037",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0016",
+    "book_id": "B0100",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0017",
+    "book_id": "B0084",
+    "shelf_location": "C-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0018",
+    "book_id": "B0035",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0019",
+    "book_id": "B0048",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0020",
+    "book_id": "B0052",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0021",
+    "book_id": "B0050",
+    "shelf_location": "C-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0022",
+    "book_id": "B0024",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0023",
+    "book_id": "B0089",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0024",
+    "book_id": "B0048",
+    "shelf_location": "C-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0025",
+    "book_id": "B0011",
+    "shelf_location": "D-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0026",
+    "book_id": "B0011",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0027",
+    "book_id": "B0078",
+    "shelf_location": "B-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0028",
+    "book_id": "B0070",
+    "shelf_location": "C-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0029",
+    "book_id": "B0042",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0030",
+    "book_id": "B0011",
+    "shelf_location": "C-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0031",
+    "book_id": "B0085",
+    "shelf_location": "C-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0032",
+    "book_id": "B0040",
+    "shelf_location": "D-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0033",
+    "book_id": "B0078",
+    "shelf_location": "D-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0034",
+    "book_id": "B0022",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0035",
+    "book_id": "B0045",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0036",
+    "book_id": "B0006",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0037",
+    "book_id": "B0079",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0038",
+    "book_id": "B0036",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0039",
+    "book_id": "B0010",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0040",
+    "book_id": "B0047",
+    "shelf_location": "B-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0041",
+    "book_id": "B0004",
+    "shelf_location": "B-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0042",
+    "book_id": "B0078",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0043",
+    "book_id": "B0005",
+    "shelf_location": "B-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0044",
+    "book_id": "B0009",
+    "shelf_location": "B-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0045",
+    "book_id": "B0100",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0046",
+    "book_id": "B0047",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0047",
+    "book_id": "B0073",
+    "shelf_location": "A-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0048",
+    "book_id": "B0078",
+    "shelf_location": "B-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0049",
+    "book_id": "B0087",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0050",
+    "book_id": "B0048",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0051",
+    "book_id": "B0057",
+    "shelf_location": "A-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0052",
+    "book_id": "B0074",
+    "shelf_location": "B-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0053",
+    "book_id": "B0068",
+    "shelf_location": "C-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0054",
+    "book_id": "B0051",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0055",
+    "book_id": "B0084",
+    "shelf_location": "C-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0056",
+    "book_id": "B0032",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0057",
+    "book_id": "B0004",
+    "shelf_location": "B-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0058",
+    "book_id": "B0064",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0059",
+    "book_id": "B0072",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0060",
+    "book_id": "B0034",
+    "shelf_location": "C-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0061",
+    "book_id": "B0091",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0062",
+    "book_id": "B0028",
+    "shelf_location": "C-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0063",
+    "book_id": "B0089",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0064",
+    "book_id": "B0026",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0065",
+    "book_id": "B0018",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0066",
+    "book_id": "B0058",
+    "shelf_location": "B-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0067",
+    "book_id": "B0092",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0068",
+    "book_id": "B0012",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0069",
+    "book_id": "B0086",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0070",
+    "book_id": "B0091",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0071",
+    "book_id": "B0071",
+    "shelf_location": "C-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0072",
+    "book_id": "B0039",
+    "shelf_location": "B-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0073",
+    "book_id": "B0092",
+    "shelf_location": "B-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0074",
+    "book_id": "B0047",
+    "shelf_location": "B-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0075",
+    "book_id": "B0016",
+    "shelf_location": "B-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0076",
+    "book_id": "B0018",
+    "shelf_location": "B-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0077",
+    "book_id": "B0064",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0078",
+    "book_id": "B0047",
+    "shelf_location": "C-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0079",
+    "book_id": "B0060",
+    "shelf_location": "B-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0080",
+    "book_id": "B0079",
+    "shelf_location": "A-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0081",
+    "book_id": "B0009",
+    "shelf_location": "C-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0082",
+    "book_id": "B0051",
+    "shelf_location": "D-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0083",
+    "book_id": "B0068",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0084",
+    "book_id": "B0099",
+    "shelf_location": "D-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0085",
+    "book_id": "B0074",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0086",
+    "book_id": "B0017",
+    "shelf_location": "C-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0087",
+    "book_id": "B0083",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0088",
+    "book_id": "B0058",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0089",
+    "book_id": "B0088",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0090",
+    "book_id": "B0017",
+    "shelf_location": "B-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0091",
+    "book_id": "B0099",
+    "shelf_location": "B-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0092",
+    "book_id": "B0056",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0093",
+    "book_id": "B0016",
+    "shelf_location": "B-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0094",
+    "book_id": "B0039",
+    "shelf_location": "B-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0095",
+    "book_id": "B0021",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0096",
+    "book_id": "B0091",
+    "shelf_location": "B-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0097",
+    "book_id": "B0045",
+    "shelf_location": "C-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0098",
+    "book_id": "B0011",
+    "shelf_location": "C-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0099",
+    "book_id": "B0026",
+    "shelf_location": "C-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0100",
+    "book_id": "B0017",
+    "shelf_location": "C-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0101",
+    "book_id": "B0079",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0102",
+    "book_id": "B0065",
+    "shelf_location": "B-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0103",
+    "book_id": "B0076",
+    "shelf_location": "B-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0104",
+    "book_id": "B0022",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0105",
+    "book_id": "B0073",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0106",
+    "book_id": "B0004",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0107",
+    "book_id": "B0006",
+    "shelf_location": "C-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0108",
+    "book_id": "B0084",
+    "shelf_location": "B-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0109",
+    "book_id": "B0099",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0110",
+    "book_id": "B0080",
+    "shelf_location": "A-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0111",
+    "book_id": "B0064",
+    "shelf_location": "C-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0112",
+    "book_id": "B0083",
+    "shelf_location": "C-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0113",
+    "book_id": "B0062",
+    "shelf_location": "B-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0114",
+    "book_id": "B0088",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0115",
+    "book_id": "B0039",
+    "shelf_location": "D-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0116",
+    "book_id": "B0010",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0117",
+    "book_id": "B0021",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0118",
+    "book_id": "B0054",
+    "shelf_location": "D-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0119",
+    "book_id": "B0060",
+    "shelf_location": "B-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0120",
+    "book_id": "B0044",
+    "shelf_location": "B-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0121",
+    "book_id": "B0041",
+    "shelf_location": "C-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0122",
+    "book_id": "B0094",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0123",
+    "book_id": "B0052",
+    "shelf_location": "B-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0124",
+    "book_id": "B0098",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0125",
+    "book_id": "B0066",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0126",
+    "book_id": "B0041",
+    "shelf_location": "B-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0127",
+    "book_id": "B0060",
+    "shelf_location": "A-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0128",
+    "book_id": "B0035",
+    "shelf_location": "D-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0129",
+    "book_id": "B0032",
+    "shelf_location": "B-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0130",
+    "book_id": "B0013",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0131",
+    "book_id": "B0038",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0132",
+    "book_id": "B0079",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0133",
+    "book_id": "B0032",
+    "shelf_location": "B-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0134",
+    "book_id": "B0042",
+    "shelf_location": "C-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0135",
+    "book_id": "B0025",
+    "shelf_location": "B-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0136",
+    "book_id": "B0064",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0137",
+    "book_id": "B0064",
+    "shelf_location": "C-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0138",
+    "book_id": "B0064",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0139",
+    "book_id": "B0012",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0140",
+    "book_id": "B0065",
+    "shelf_location": "D-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0141",
+    "book_id": "B0031",
+    "shelf_location": "B-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0142",
+    "book_id": "B0075",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0143",
+    "book_id": "B0007",
+    "shelf_location": "A-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0144",
+    "book_id": "B0037",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0145",
+    "book_id": "B0077",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0146",
+    "book_id": "B0037",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0147",
+    "book_id": "B0014",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0148",
+    "book_id": "B0018",
+    "shelf_location": "C-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0149",
+    "book_id": "B0094",
+    "shelf_location": "C-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0150",
+    "book_id": "B0098",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0151",
+    "book_id": "B0047",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0152",
+    "book_id": "B0052",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0153",
+    "book_id": "B0073",
+    "shelf_location": "B-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0154",
+    "book_id": "B0047",
+    "shelf_location": "C-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0155",
+    "book_id": "B0010",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0156",
+    "book_id": "B0065",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0157",
+    "book_id": "B0098",
+    "shelf_location": "C-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0158",
+    "book_id": "B0080",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0159",
+    "book_id": "B0017",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0160",
+    "book_id": "B0051",
+    "shelf_location": "C-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0161",
+    "book_id": "B0044",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0162",
+    "book_id": "B0097",
+    "shelf_location": "B-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0163",
+    "book_id": "B0026",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0164",
+    "book_id": "B0065",
+    "shelf_location": "A-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0165",
+    "book_id": "B0006",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0166",
+    "book_id": "B0018",
+    "shelf_location": "C-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0167",
+    "book_id": "B0061",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0168",
+    "book_id": "B0020",
+    "shelf_location": "B-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0169",
+    "book_id": "B0042",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0170",
+    "book_id": "B0021",
+    "shelf_location": "D-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0171",
+    "book_id": "B0079",
+    "shelf_location": "C-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0172",
+    "book_id": "B0076",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0173",
+    "book_id": "B0065",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0174",
+    "book_id": "B0091",
+    "shelf_location": "C-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0175",
+    "book_id": "B0061",
+    "shelf_location": "A-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0176",
+    "book_id": "B0048",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0177",
+    "book_id": "B0087",
+    "shelf_location": "A-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0178",
+    "book_id": "B0054",
+    "shelf_location": "C-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0179",
+    "book_id": "B0093",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0180",
+    "book_id": "B0077",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0181",
+    "book_id": "B0034",
+    "shelf_location": "B-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0182",
+    "book_id": "B0093",
+    "shelf_location": "A-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0183",
+    "book_id": "B0075",
+    "shelf_location": "D-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0184",
+    "book_id": "B0022",
+    "shelf_location": "D-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0185",
+    "book_id": "B0019",
+    "shelf_location": "B-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0186",
+    "book_id": "B0005",
+    "shelf_location": "A-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0187",
+    "book_id": "B0025",
+    "shelf_location": "A-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0188",
+    "book_id": "B0057",
+    "shelf_location": "C-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0189",
+    "book_id": "B0054",
+    "shelf_location": "B-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0190",
+    "book_id": "B0053",
+    "shelf_location": "B-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0191",
+    "book_id": "B0053",
+    "shelf_location": "D-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0192",
+    "book_id": "B0095",
+    "shelf_location": "A-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0193",
+    "book_id": "B0091",
+    "shelf_location": "B-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0194",
+    "book_id": "B0067",
+    "shelf_location": "B-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0195",
+    "book_id": "B0072",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0196",
+    "book_id": "B0085",
+    "shelf_location": "D-02",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0197",
+    "book_id": "B0068",
+    "shelf_location": "D-01",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0198",
+    "book_id": "B0041",
+    "shelf_location": "B-01",
+    "status": "available"
+  },
+  {
+    "copy_id": "C0199",
+    "book_id": "B0059",
+    "shelf_location": "C-02",
+    "status": "borrowed"
+  },
+  {
+    "copy_id": "C0200",
+    "book_id": "B0070",
+    "shelf_location": "C-02",
+    "status": "available"
+  }
+]

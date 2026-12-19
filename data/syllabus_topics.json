@@ -1,0 +1,194 @@
+[
+  {
+    "topic_id": "T0001",
+    "course_id": "CR0001",
+    "topic_name": "Introduction to Computing",
+    "subject": "Computer Science"
+  },
+  {
+    "topic_id": "T0002",
+    "course_id": "CR0001",
+    "topic_name": "Programming Fundamentals",
+    "subject": "Computer Science"
+  },
+  {
+    "topic_id": "T0003",
+    "course_id": "CR0001",
+    "topic_name": "Operating Systems",
+    "subject": "Computer Science"
+  },
+  {
+    "topic_id": "T0004",
+    "course_id": "CR0001",
+    "topic_name": "Computer Networks",
+    "subject": "Computer Science"
+  },
+  {
+    "topic_id": "T0005",
+    "course_id": "CR0002",
+    "topic_name": "Introduction to Computing",
+    "subject": "Computer Science"
+  },
+  {
+    "topic_id": "T0006",
+    "course_id": "CR0002",
+    "topic_name": "Programming Fundamentals",
+    "subject": "Computer Science"
+  },
+  {
+    "topic_id": "T0007",
+    "course_id": "CR0002",
+    "topic_name": "Operating Systems",
+    "subject": "Computer Science"
+  },
+  {
+    "topic_id": "T0008",
+    "course_id": "CR0002",
+    "topic_name": "Computer Networks",
+    "subject": "Computer Science"
+  },
+  {
+    "topic_id": "T0009",
+    "course_id": "CR0003",
+    "topic_name": "Introduction to Computing",
+    "subject": "Computer Science"
+  },
+  {
+    "topic_id": "T0010",
+    "course_id": "CR0003",
+    "topic_name": "Programming Fundamentals",
+    "subject": "Computer Science"
+  },
+  {
+    "topic_id": "T0011",
+    "course_id": "CR0003",
+    "topic_name": "Operating Systems",
+    "subject": "Computer Science"
+  },
+  {
+    "topic_id": "T0012",
+    "course_id": "CR0003",
+    "topic_name": "Computer Networks",
+    "subject": "Computer Science"
+  },
+  {
+    "topic_id": "T0013",
+    "course_id": "CR0004",
+    "topic_name": "Calculus",
+    "subject": "Mathematics"
+  },
+  {
+    "topic_id": "T0014",
+    "course_id": "CR0004",
+    "topic_name": "Linear Algebra",
+    "subject": "Mathematics"
+  },
+  {
+    "topic_id": "T0015",
+    "course_id": "CR0004",
+    "topic_name": "Probability",
+    "subject": "Mathematics"
+  },
+  {
+    "topic_id": "T0016",
+    "course_id": "CR0004",
+    "topic_name": "Differential Equations",
+    "subject": "Mathematics"
+  },
+  {
+    "topic_id": "T0017",
+    "course_id": "CR0005",
+    "topic_name": "Mechanics",
+    "subject": "Physics"
+  },
+  {
+    "topic_id": "T0018",
+    "course_id": "CR0005",
+    "topic_name": "Optics",
+    "subject": "Physics"
+  },
+  {
+    "topic_id": "T0019",
+    "course_id": "CR0005",
+    "topic_name": "Electricity and Magnetism",
+    "subject": "Physics"
+  },
+  {
+    "topic_id": "T0020",
+    "course_id": "CR0005",
+    "topic_name": "Thermodynamics",
+    "subject": "Physics"
+  },
+  {
+    "topic_id": "T0021",
+    "course_id": "CR0006",
+    "topic_name": "Digital Logic",
+    "subject": "Electronics"
+  },
+  {
+    "topic_id": "T0022",
+    "course_id": "CR0006",
+    "topic_name": "Semiconductor Devices",
+    "subject": "Electronics"
+  },
+  {
+    "topic_id": "T0023",
+    "course_id": "CR0006",
+    "topic_name": "Microprocessors",
+    "subject": "Electronics"
+  },
+  {
+    "topic_id": "T0024",
+    "course_id": "CR0006",
+    "topic_name": "Circuit Design",
+    "subject": "Electronics"
+  },
+  {
+    "topic_id": "T0025",
+    "course_id": "CR0007",
+    "topic_name": "Engineering Mechanics",
+    "subject": "Mechanical Engineering"
+  },
+  {
+    "topic_id": "T0026",
+    "course_id": "CR0007",
+    "topic_name": "Thermodynamics",
+    "subject": "Mechanical Engineering"
+  },
+  {
+    "topic_id": "T0027",
+    "course_id": "CR0007",
+    "topic_name": "Manufacturing Processes",
+    "subject": "Mechanical Engineering"
+  },
+  {
+    "topic_id": "T0028",
+    "course_id": "CR0007",
+    "topic_name": "Machine Design",
+    "subject": "Mechanical Engineering"
+  },
+  {
+    "topic_id": "T0029",
+    "course_id": "CR0008",
+    "topic_name": "Structural Analysis",
+    "subject": "Civil Engineering"
+  },
+  {
+    "topic_id": "T0030",
+    "course_id": "CR0008",
+    "topic_name": "Building Materials",
+    "subject": "Civil Engineering"
+  },
+  {
+    "topic_id": "T0031",
+    "course_id": "CR0008",
+    "topic_name": "Surveying",
+    "subject": "Civil Engineering"
+  },
+  {
+    "topic_id": "T0032",
+    "course_id": "CR0008",
+    "topic_name": "Concrete Technology",
+    "subject": "Civil Engineering"
+  }
+]

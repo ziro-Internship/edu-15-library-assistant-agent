@@ -1,0 +1,1802 @@
+[
+  {
+    "borrow_id": "BR0001",
+    "student_id": "S0185",
+    "copy_id": "C0001",
+    "issue_date": "2026-11-05",
+    "due_date": "2026-11-19",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0002",
+    "student_id": "S0178",
+    "copy_id": "C0002",
+    "issue_date": "2026-11-05",
+    "due_date": "2026-11-19",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0003",
+    "student_id": "S0050",
+    "copy_id": "C0003",
+    "issue_date": "2026-12-02",
+    "due_date": "2026-12-16",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0004",
+    "student_id": "S0058",
+    "copy_id": "C0004",
+    "issue_date": "2026-12-03",
+    "due_date": "2026-12-17",
+    "return_date": "2026-12-13",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0005",
+    "student_id": "S0181",
+    "copy_id": "C0005",
+    "issue_date": "2026-11-29",
+    "due_date": "2026-12-13",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0006",
+    "student_id": "S0126",
+    "copy_id": "C0006",
+    "issue_date": "2026-12-05",
+    "due_date": "2026-12-19",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0007",
+    "student_id": "S0144",
+    "copy_id": "C0007",
+    "issue_date": "2026-11-28",
+    "due_date": "2026-12-12",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0008",
+    "student_id": "S0185",
+    "copy_id": "C0008",
+    "issue_date": "2026-10-20",
+    "due_date": "2026-11-03",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0009",
+    "student_id": "S0098",
+    "copy_id": "C0009",
+    "issue_date": "2026-12-01",
+    "due_date": "2026-12-15",
+    "return_date": "2026-12-19",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0010",
+    "student_id": "S0089",
+    "copy_id": "C0010",
+    "issue_date": "2026-10-22",
+    "due_date": "2026-11-19",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0011",
+    "student_id": "S0075",
+    "copy_id": "C0011",
+    "issue_date": "2026-10-30",
+    "due_date": "2026-11-13",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0012",
+    "student_id": "S0021",
+    "copy_id": "C0012",
+    "issue_date": "2026-12-16",
+    "due_date": "2026-12-30",
+    "return_date": "2026-12-19",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0013",
+    "student_id": "S0168",
+    "copy_id": "C0013",
+    "issue_date": "2026-11-26",
+    "due_date": "2026-12-10",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0014",
+    "student_id": "S0055",
+    "copy_id": "C0014",
+    "issue_date": "2026-12-02",
+    "due_date": "2026-12-16",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0015",
+    "student_id": "S0070",
+    "copy_id": "C0015",
+    "issue_date": "2026-12-06",
+    "due_date": "2027-01-03",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0016",
+    "student_id": "S0070",
+    "copy_id": "C0016",
+    "issue_date": "2026-10-20",
+    "due_date": "2026-11-03",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0017",
+    "student_id": "S0063",
+    "copy_id": "C0017",
+    "issue_date": "2026-12-10",
+    "due_date": "2026-12-24",
+    "return_date": "2026-12-14",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0018",
+    "student_id": "S0136",
+    "copy_id": "C0018",
+    "issue_date": "2026-12-15",
+    "due_date": "2026-12-29",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0019",
+    "student_id": "S0014",
+    "copy_id": "C0019",
+    "issue_date": "2026-12-04",
+    "due_date": "2026-12-18",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0020",
+    "student_id": "S0184",
+    "copy_id": "C0020",
+    "issue_date": "2026-12-12",
+    "due_date": "2026-12-26",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0021",
+    "student_id": "S0036",
+    "copy_id": "C0021",
+    "issue_date": "2026-11-18",
+    "due_date": "2026-12-02",
+    "return_date": "2026-12-13",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0022",
+    "student_id": "S0041",
+    "copy_id": "C0022",
+    "issue_date": "2026-12-18",
+    "due_date": "2027-01-01",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0023",
+    "student_id": "S0122",
+    "copy_id": "C0023",
+    "issue_date": "2026-11-22",
+    "due_date": "2026-12-06",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0024",
+    "student_id": "S0194",
+    "copy_id": "C0024",
+    "issue_date": "2026-11-18",
+    "due_date": "2026-12-02",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0025",
+    "student_id": "S0197",
+    "copy_id": "C0025",
+    "issue_date": "2026-11-30",
+    "due_date": "2026-12-14",
+    "return_date": "2026-12-02",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0026",
+    "student_id": "S0060",
+    "copy_id": "C0026",
+    "issue_date": "2026-12-13",
+    "due_date": "2027-01-10",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0027",
+    "student_id": "S0010",
+    "copy_id": "C0027",
+    "issue_date": "2026-11-14",
+    "due_date": "2026-12-12",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0028",
+    "student_id": "S0107",
+    "copy_id": "C0028",
+    "issue_date": "2026-10-21",
+    "due_date": "2026-11-04",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0029",
+    "student_id": "S0010",
+    "copy_id": "C0029",
+    "issue_date": "2026-10-23",
+    "due_date": "2026-11-06",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0030",
+    "student_id": "S0048",
+    "copy_id": "C0030",
+    "issue_date": "2026-10-26",
+    "due_date": "2026-11-09",
+    "return_date": "2026-11-27",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0031",
+    "student_id": "S0075",
+    "copy_id": "C0031",
+    "issue_date": "2026-10-20",
+    "due_date": "2026-11-03",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0032",
+    "student_id": "S0146",
+    "copy_id": "C0032",
+    "issue_date": "2026-10-23",
+    "due_date": "2026-11-06",
+    "return_date": "2026-11-12",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0033",
+    "student_id": "S0073",
+    "copy_id": "C0033",
+    "issue_date": "2026-11-10",
+    "due_date": "2026-11-24",
+    "return_date": "2026-12-02",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0034",
+    "student_id": "S0140",
+    "copy_id": "C0034",
+    "issue_date": "2026-11-19",
+    "due_date": "2026-12-03",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0035",
+    "student_id": "S0035",
+    "copy_id": "C0035",
+    "issue_date": "2026-11-15",
+    "due_date": "2026-11-29",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0036",
+    "student_id": "S0070",
+    "copy_id": "C0036",
+    "issue_date": "2026-10-25",
+    "due_date": "2026-11-08",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0037",
+    "student_id": "S0085",
+    "copy_id": "C0037",
+    "issue_date": "2026-12-06",
+    "due_date": "2027-01-03",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0038",
+    "student_id": "S0166",
+    "copy_id": "C0038",
+    "issue_date": "2026-12-08",
+    "due_date": "2026-12-22",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0039",
+    "student_id": "S0004",
+    "copy_id": "C0039",
+    "issue_date": "2026-12-02",
+    "due_date": "2026-12-16",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0040",
+    "student_id": "S0146",
+    "copy_id": "C0040",
+    "issue_date": "2026-11-01",
+    "due_date": "2026-11-15",
+    "return_date": "2026-11-20",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0041",
+    "student_id": "S0045",
+    "copy_id": "C0041",
+    "issue_date": "2026-11-05",
+    "due_date": "2026-11-19",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0042",
+    "student_id": "S0104",
+    "copy_id": "C0042",
+    "issue_date": "2026-11-09",
+    "due_date": "2026-11-23",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0043",
+    "student_id": "S0084",
+    "copy_id": "C0043",
+    "issue_date": "2026-10-27",
+    "due_date": "2026-11-10",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0044",
+    "student_id": "S0025",
+    "copy_id": "C0044",
+    "issue_date": "2026-12-13",
+    "due_date": "2027-01-10",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0045",
+    "student_id": "S0123",
+    "copy_id": "C0045",
+    "issue_date": "2026-12-07",
+    "due_date": "2026-12-21",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0046",
+    "student_id": "S0002",
+    "copy_id": "C0046",
+    "issue_date": "2026-11-28",
+    "due_date": "2026-12-12",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0047",
+    "student_id": "S0193",
+    "copy_id": "C0047",
+    "issue_date": "2026-12-02",
+    "due_date": "2026-12-16",
+    "return_date": "2026-12-17",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0048",
+    "student_id": "S0078",
+    "copy_id": "C0048",
+    "issue_date": "2026-12-01",
+    "due_date": "2026-12-29",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0049",
+    "student_id": "S0003",
+    "copy_id": "C0049",
+    "issue_date": "2026-11-11",
+    "due_date": "2026-11-25",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0050",
+    "student_id": "S0178",
+    "copy_id": "C0050",
+    "issue_date": "2026-12-02",
+    "due_date": "2026-12-16",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0051",
+    "student_id": "S0120",
+    "copy_id": "C0051",
+    "issue_date": "2026-12-03",
+    "due_date": "2026-12-17",
+    "return_date": "2026-12-07",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0052",
+    "student_id": "S0181",
+    "copy_id": "C0052",
+    "issue_date": "2026-11-29",
+    "due_date": "2026-12-13",
+    "return_date": "2026-12-16",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0053",
+    "student_id": "S0164",
+    "copy_id": "C0053",
+    "issue_date": "2026-10-30",
+    "due_date": "2026-11-13",
+    "return_date": "2026-11-07",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0054",
+    "student_id": "S0095",
+    "copy_id": "C0054",
+    "issue_date": "2026-10-21",
+    "due_date": "2026-11-04",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0055",
+    "student_id": "S0123",
+    "copy_id": "C0055",
+    "issue_date": "2026-11-09",
+    "due_date": "2026-11-23",
+    "return_date": "2026-11-18",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0056",
+    "student_id": "S0156",
+    "copy_id": "C0056",
+    "issue_date": "2026-12-09",
+    "due_date": "2026-12-23",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0057",
+    "student_id": "S0141",
+    "copy_id": "C0057",
+    "issue_date": "2026-11-25",
+    "due_date": "2026-12-09",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0058",
+    "student_id": "S0138",
+    "copy_id": "C0058",
+    "issue_date": "2026-10-21",
+    "due_date": "2026-11-04",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0059",
+    "student_id": "S0056",
+    "copy_id": "C0059",
+    "issue_date": "2026-10-28",
+    "due_date": "2026-11-11",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0060",
+    "student_id": "S0153",
+    "copy_id": "C0060",
+    "issue_date": "2026-10-31",
+    "due_date": "2026-11-14",
+    "return_date": "2026-12-19",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0061",
+    "student_id": "S0135",
+    "copy_id": "C0061",
+    "issue_date": "2026-10-24",
+    "due_date": "2026-11-07",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0062",
+    "student_id": "S0093",
+    "copy_id": "C0062",
+    "issue_date": "2026-11-20",
+    "due_date": "2026-12-04",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0063",
+    "student_id": "S0029",
+    "copy_id": "C0063",
+    "issue_date": "2026-12-14",
+    "due_date": "2026-12-28",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0064",
+    "student_id": "S0130",
+    "copy_id": "C0064",
+    "issue_date": "2026-12-15",
+    "due_date": "2026-12-29",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0065",
+    "student_id": "S0039",
+    "copy_id": "C0065",
+    "issue_date": "2026-12-06",
+    "due_date": "2026-12-20",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0066",
+    "student_id": "S0114",
+    "copy_id": "C0066",
+    "issue_date": "2026-12-08",
+    "due_date": "2026-12-22",
+    "return_date": "2026-12-17",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0067",
+    "student_id": "S0184",
+    "copy_id": "C0067",
+    "issue_date": "2026-12-11",
+    "due_date": "2027-01-08",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0068",
+    "student_id": "S0131",
+    "copy_id": "C0068",
+    "issue_date": "2026-11-11",
+    "due_date": "2026-11-25",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0069",
+    "student_id": "S0117",
+    "copy_id": "C0069",
+    "issue_date": "2026-11-20",
+    "due_date": "2026-12-04",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0070",
+    "student_id": "S0117",
+    "copy_id": "C0070",
+    "issue_date": "2026-12-10",
+    "due_date": "2026-12-24",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0071",
+    "student_id": "S0173",
+    "copy_id": "C0071",
+    "issue_date": "2026-11-12",
+    "due_date": "2026-11-26",
+    "return_date": "2026-12-12",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0072",
+    "student_id": "S0102",
+    "copy_id": "C0072",
+    "issue_date": "2026-10-28",
+    "due_date": "2026-11-11",
+    "return_date": "2026-10-30",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0073",
+    "student_id": "S0191",
+    "copy_id": "C0073",
+    "issue_date": "2026-12-02",
+    "due_date": "2026-12-16",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0074",
+    "student_id": "S0012",
+    "copy_id": "C0074",
+    "issue_date": "2026-12-05",
+    "due_date": "2026-12-19",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0075",
+    "student_id": "S0139",
+    "copy_id": "C0075",
+    "issue_date": "2026-11-21",
+    "due_date": "2026-12-05",
+    "return_date": "2026-11-24",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0076",
+    "student_id": "S0018",
+    "copy_id": "C0076",
+    "issue_date": "2026-12-15",
+    "due_date": "2026-12-29",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0077",
+    "student_id": "S0074",
+    "copy_id": "C0077",
+    "issue_date": "2026-10-20",
+    "due_date": "2026-11-03",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0078",
+    "student_id": "S0197",
+    "copy_id": "C0078",
+    "issue_date": "2026-11-22",
+    "due_date": "2026-12-06",
+    "return_date": "2026-11-27",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0079",
+    "student_id": "S0166",
+    "copy_id": "C0079",
+    "issue_date": "2026-11-07",
+    "due_date": "2026-11-21",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0080",
+    "student_id": "S0115",
+    "copy_id": "C0080",
+    "issue_date": "2026-11-22",
+    "due_date": "2026-12-06",
+    "return_date": "2026-12-05",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0081",
+    "student_id": "S0097",
+    "copy_id": "C0081",
+    "issue_date": "2026-10-24",
+    "due_date": "2026-11-07",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0082",
+    "student_id": "S0139",
+    "copy_id": "C0082",
+    "issue_date": "2026-11-24",
+    "due_date": "2026-12-08",
+    "return_date": "2026-12-16",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0083",
+    "student_id": "S0090",
+    "copy_id": "C0083",
+    "issue_date": "2026-12-10",
+    "due_date": "2026-12-24",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0084",
+    "student_id": "S0136",
+    "copy_id": "C0084",
+    "issue_date": "2026-12-11",
+    "due_date": "2026-12-25",
+    "return_date": "2026-12-18",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0085",
+    "student_id": "S0058",
+    "copy_id": "C0085",
+    "issue_date": "2026-12-10",
+    "due_date": "2026-12-24",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0086",
+    "student_id": "S0077",
+    "copy_id": "C0086",
+    "issue_date": "2026-10-26",
+    "due_date": "2026-11-09",
+    "return_date": "2026-10-28",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0087",
+    "student_id": "S0140",
+    "copy_id": "C0087",
+    "issue_date": "2026-11-19",
+    "due_date": "2026-12-03",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0088",
+    "student_id": "S0059",
+    "copy_id": "C0088",
+    "issue_date": "2026-11-21",
+    "due_date": "2026-12-05",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0089",
+    "student_id": "S0040",
+    "copy_id": "C0089",
+    "issue_date": "2026-12-03",
+    "due_date": "2026-12-17",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0090",
+    "student_id": "S0009",
+    "copy_id": "C0090",
+    "issue_date": "2026-12-01",
+    "due_date": "2026-12-15",
+    "return_date": "2026-12-05",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0091",
+    "student_id": "S0158",
+    "copy_id": "C0091",
+    "issue_date": "2026-10-28",
+    "due_date": "2026-11-25",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0092",
+    "student_id": "S0005",
+    "copy_id": "C0092",
+    "issue_date": "2026-10-30",
+    "due_date": "2026-11-13",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0093",
+    "student_id": "S0153",
+    "copy_id": "C0093",
+    "issue_date": "2026-12-03",
+    "due_date": "2026-12-17",
+    "return_date": "2026-12-07",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0094",
+    "student_id": "S0173",
+    "copy_id": "C0094",
+    "issue_date": "2026-12-16",
+    "due_date": "2026-12-30",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0095",
+    "student_id": "S0063",
+    "copy_id": "C0095",
+    "issue_date": "2026-11-03",
+    "due_date": "2026-11-17",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0096",
+    "student_id": "S0060",
+    "copy_id": "C0096",
+    "issue_date": "2026-11-01",
+    "due_date": "2026-11-15",
+    "return_date": "2026-11-30",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0097",
+    "student_id": "S0036",
+    "copy_id": "C0097",
+    "issue_date": "2026-11-14",
+    "due_date": "2026-11-28",
+    "return_date": "2026-11-18",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0098",
+    "student_id": "S0060",
+    "copy_id": "C0098",
+    "issue_date": "2026-11-16",
+    "due_date": "2026-12-14",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0099",
+    "student_id": "S0148",
+    "copy_id": "C0099",
+    "issue_date": "2026-10-27",
+    "due_date": "2026-11-10",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0100",
+    "student_id": "S0198",
+    "copy_id": "C0100",
+    "issue_date": "2026-11-28",
+    "due_date": "2026-12-12",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0101",
+    "student_id": "S0061",
+    "copy_id": "C0101",
+    "issue_date": "2026-11-05",
+    "due_date": "2026-11-19",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0102",
+    "student_id": "S0170",
+    "copy_id": "C0102",
+    "issue_date": "2026-11-29",
+    "due_date": "2026-12-27",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0103",
+    "student_id": "S0071",
+    "copy_id": "C0103",
+    "issue_date": "2026-11-15",
+    "due_date": "2026-11-29",
+    "return_date": "2026-12-05",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0104",
+    "student_id": "S0152",
+    "copy_id": "C0104",
+    "issue_date": "2026-12-15",
+    "due_date": "2026-12-29",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0105",
+    "student_id": "S0045",
+    "copy_id": "C0105",
+    "issue_date": "2026-10-23",
+    "due_date": "2026-11-06",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0106",
+    "student_id": "S0143",
+    "copy_id": "C0106",
+    "issue_date": "2026-11-08",
+    "due_date": "2026-12-06",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0107",
+    "student_id": "S0165",
+    "copy_id": "C0107",
+    "issue_date": "2026-11-17",
+    "due_date": "2026-12-01",
+    "return_date": "2026-12-10",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0108",
+    "student_id": "S0082",
+    "copy_id": "C0108",
+    "issue_date": "2026-11-06",
+    "due_date": "2026-11-20",
+    "return_date": "2026-12-10",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0109",
+    "student_id": "S0039",
+    "copy_id": "C0109",
+    "issue_date": "2026-11-04",
+    "due_date": "2026-11-18",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0110",
+    "student_id": "S0122",
+    "copy_id": "C0110",
+    "issue_date": "2026-11-29",
+    "due_date": "2026-12-13",
+    "return_date": "2026-12-17",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0111",
+    "student_id": "S0077",
+    "copy_id": "C0111",
+    "issue_date": "2026-12-03",
+    "due_date": "2026-12-17",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0112",
+    "student_id": "S0119",
+    "copy_id": "C0112",
+    "issue_date": "2026-10-25",
+    "due_date": "2026-11-08",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0113",
+    "student_id": "S0107",
+    "copy_id": "C0113",
+    "issue_date": "2026-10-21",
+    "due_date": "2026-11-04",
+    "return_date": "2026-11-17",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0114",
+    "student_id": "S0100",
+    "copy_id": "C0114",
+    "issue_date": "2026-11-13",
+    "due_date": "2026-11-27",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0115",
+    "student_id": "S0166",
+    "copy_id": "C0115",
+    "issue_date": "2026-12-03",
+    "due_date": "2026-12-17",
+    "return_date": "2026-12-14",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0116",
+    "student_id": "S0095",
+    "copy_id": "C0116",
+    "issue_date": "2026-12-13",
+    "due_date": "2026-12-27",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0117",
+    "student_id": "S0049",
+    "copy_id": "C0117",
+    "issue_date": "2026-12-13",
+    "due_date": "2026-12-27",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0118",
+    "student_id": "S0019",
+    "copy_id": "C0118",
+    "issue_date": "2026-12-15",
+    "due_date": "2026-12-29",
+    "return_date": "2026-12-16",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0119",
+    "student_id": "S0151",
+    "copy_id": "C0119",
+    "issue_date": "2026-12-06",
+    "due_date": "2027-01-03",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0120",
+    "student_id": "S0056",
+    "copy_id": "C0120",
+    "issue_date": "2026-11-02",
+    "due_date": "2026-11-16",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0121",
+    "student_id": "S0086",
+    "copy_id": "C0121",
+    "issue_date": "2026-11-18",
+    "due_date": "2026-12-02",
+    "return_date": "2026-12-18",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0122",
+    "student_id": "S0004",
+    "copy_id": "C0122",
+    "issue_date": "2026-11-29",
+    "due_date": "2026-12-27",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0123",
+    "student_id": "S0190",
+    "copy_id": "C0123",
+    "issue_date": "2026-12-05",
+    "due_date": "2026-12-19",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0124",
+    "student_id": "S0194",
+    "copy_id": "C0124",
+    "issue_date": "2026-12-11",
+    "due_date": "2026-12-25",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0125",
+    "student_id": "S0179",
+    "copy_id": "C0125",
+    "issue_date": "2026-11-18",
+    "due_date": "2026-12-16",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0126",
+    "student_id": "S0102",
+    "copy_id": "C0126",
+    "issue_date": "2026-11-10",
+    "due_date": "2026-11-24",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0127",
+    "student_id": "S0199",
+    "copy_id": "C0127",
+    "issue_date": "2026-10-21",
+    "due_date": "2026-11-04",
+    "return_date": "2026-11-11",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0128",
+    "student_id": "S0167",
+    "copy_id": "C0128",
+    "issue_date": "2026-11-30",
+    "due_date": "2026-12-14",
+    "return_date": "2026-12-18",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0129",
+    "student_id": "S0132",
+    "copy_id": "C0129",
+    "issue_date": "2026-11-26",
+    "due_date": "2026-12-10",
+    "return_date": "2026-12-08",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0130",
+    "student_id": "S0026",
+    "copy_id": "C0130",
+    "issue_date": "2026-10-23",
+    "due_date": "2026-11-06",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0131",
+    "student_id": "S0121",
+    "copy_id": "C0131",
+    "issue_date": "2026-10-28",
+    "due_date": "2026-11-11",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0132",
+    "student_id": "S0053",
+    "copy_id": "C0132",
+    "issue_date": "2026-10-31",
+    "due_date": "2026-11-14",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0133",
+    "student_id": "S0145",
+    "copy_id": "C0133",
+    "issue_date": "2026-11-25",
+    "due_date": "2026-12-09",
+    "return_date": "2026-11-27",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0134",
+    "student_id": "S0005",
+    "copy_id": "C0134",
+    "issue_date": "2026-10-24",
+    "due_date": "2026-11-07",
+    "return_date": "2026-11-03",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0135",
+    "student_id": "S0150",
+    "copy_id": "C0135",
+    "issue_date": "2026-12-02",
+    "due_date": "2026-12-16",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0136",
+    "student_id": "S0076",
+    "copy_id": "C0136",
+    "issue_date": "2026-11-11",
+    "due_date": "2026-11-25",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0137",
+    "student_id": "S0098",
+    "copy_id": "C0137",
+    "issue_date": "2026-12-09",
+    "due_date": "2026-12-23",
+    "return_date": "2026-12-13",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0138",
+    "student_id": "S0128",
+    "copy_id": "C0138",
+    "issue_date": "2026-11-12",
+    "due_date": "2026-11-26",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0139",
+    "student_id": "S0176",
+    "copy_id": "C0139",
+    "issue_date": "2026-11-13",
+    "due_date": "2026-11-27",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0140",
+    "student_id": "S0186",
+    "copy_id": "C0140",
+    "issue_date": "2026-11-27",
+    "due_date": "2026-12-11",
+    "return_date": "2026-12-13",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0141",
+    "student_id": "S0118",
+    "copy_id": "C0141",
+    "issue_date": "2026-11-07",
+    "due_date": "2026-11-21",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0142",
+    "student_id": "S0091",
+    "copy_id": "C0142",
+    "issue_date": "2026-12-08",
+    "due_date": "2026-12-22",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0143",
+    "student_id": "S0126",
+    "copy_id": "C0143",
+    "issue_date": "2026-12-08",
+    "due_date": "2026-12-22",
+    "return_date": "2026-12-17",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0144",
+    "student_id": "S0139",
+    "copy_id": "C0144",
+    "issue_date": "2026-12-07",
+    "due_date": "2026-12-21",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0145",
+    "student_id": "S0135",
+    "copy_id": "C0145",
+    "issue_date": "2026-11-07",
+    "due_date": "2026-11-21",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0146",
+    "student_id": "S0020",
+    "copy_id": "C0146",
+    "issue_date": "2026-12-16",
+    "due_date": "2026-12-30",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0147",
+    "student_id": "S0196",
+    "copy_id": "C0147",
+    "issue_date": "2026-10-27",
+    "due_date": "2026-11-10",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0148",
+    "student_id": "S0162",
+    "copy_id": "C0148",
+    "issue_date": "2026-12-18",
+    "due_date": "2027-01-01",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0149",
+    "student_id": "S0003",
+    "copy_id": "C0149",
+    "issue_date": "2026-12-04",
+    "due_date": "2026-12-18",
+    "return_date": "2026-12-07",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0150",
+    "student_id": "S0096",
+    "copy_id": "C0150",
+    "issue_date": "2026-12-05",
+    "due_date": "2026-12-19",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0151",
+    "student_id": "S0171",
+    "copy_id": "C0151",
+    "issue_date": "2026-12-15",
+    "due_date": "2026-12-29",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0152",
+    "student_id": "S0124",
+    "copy_id": "C0152",
+    "issue_date": "2026-10-20",
+    "due_date": "2026-11-03",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0153",
+    "student_id": "S0002",
+    "copy_id": "C0153",
+    "issue_date": "2026-11-06",
+    "due_date": "2026-11-20",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0154",
+    "student_id": "S0004",
+    "copy_id": "C0154",
+    "issue_date": "2026-11-14",
+    "due_date": "2026-11-28",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0155",
+    "student_id": "S0071",
+    "copy_id": "C0155",
+    "issue_date": "2026-12-17",
+    "due_date": "2026-12-31",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0156",
+    "student_id": "S0005",
+    "copy_id": "C0156",
+    "issue_date": "2026-11-14",
+    "due_date": "2026-11-28",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0157",
+    "student_id": "S0173",
+    "copy_id": "C0157",
+    "issue_date": "2026-11-16",
+    "due_date": "2026-12-14",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0158",
+    "student_id": "S0046",
+    "copy_id": "C0158",
+    "issue_date": "2026-11-21",
+    "due_date": "2026-12-05",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0159",
+    "student_id": "S0135",
+    "copy_id": "C0159",
+    "issue_date": "2026-12-12",
+    "due_date": "2027-01-09",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0160",
+    "student_id": "S0135",
+    "copy_id": "C0160",
+    "issue_date": "2026-12-09",
+    "due_date": "2026-12-23",
+    "return_date": "2026-12-19",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0161",
+    "student_id": "S0069",
+    "copy_id": "C0161",
+    "issue_date": "2026-12-02",
+    "due_date": "2026-12-16",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0162",
+    "student_id": "S0104",
+    "copy_id": "C0162",
+    "issue_date": "2026-10-29",
+    "due_date": "2026-11-12",
+    "return_date": "2026-11-22",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0163",
+    "student_id": "S0179",
+    "copy_id": "C0163",
+    "issue_date": "2026-11-19",
+    "due_date": "2026-12-03",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0164",
+    "student_id": "S0021",
+    "copy_id": "C0164",
+    "issue_date": "2026-12-04",
+    "due_date": "2026-12-18",
+    "return_date": "2026-12-18",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0165",
+    "student_id": "S0167",
+    "copy_id": "C0165",
+    "issue_date": "2026-11-07",
+    "due_date": "2026-11-21",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0166",
+    "student_id": "S0098",
+    "copy_id": "C0166",
+    "issue_date": "2026-10-31",
+    "due_date": "2026-11-14",
+    "return_date": "2026-11-26",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0167",
+    "student_id": "S0015",
+    "copy_id": "C0167",
+    "issue_date": "2026-11-24",
+    "due_date": "2026-12-08",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0168",
+    "student_id": "S0022",
+    "copy_id": "C0168",
+    "issue_date": "2026-11-08",
+    "due_date": "2026-11-22",
+    "return_date": "2026-11-19",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0169",
+    "student_id": "S0166",
+    "copy_id": "C0169",
+    "issue_date": "2026-11-17",
+    "due_date": "2026-12-01",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0170",
+    "student_id": "S0136",
+    "copy_id": "C0170",
+    "issue_date": "2026-10-29",
+    "due_date": "2026-11-12",
+    "return_date": "2026-11-05",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0171",
+    "student_id": "S0178",
+    "copy_id": "C0171",
+    "issue_date": "2026-10-21",
+    "due_date": "2026-11-04",
+    "return_date": "2026-11-04",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0172",
+    "student_id": "S0070",
+    "copy_id": "C0172",
+    "issue_date": "2026-10-23",
+    "due_date": "2026-11-06",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0173",
+    "student_id": "S0176",
+    "copy_id": "C0173",
+    "issue_date": "2026-12-16",
+    "due_date": "2027-01-13",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0174",
+    "student_id": "S0145",
+    "copy_id": "C0174",
+    "issue_date": "2026-10-20",
+    "due_date": "2026-11-03",
+    "return_date": "2026-11-24",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0175",
+    "student_id": "S0005",
+    "copy_id": "C0175",
+    "issue_date": "2026-11-06",
+    "due_date": "2026-11-20",
+    "return_date": "2026-11-27",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0176",
+    "student_id": "S0193",
+    "copy_id": "C0176",
+    "issue_date": "2026-12-05",
+    "due_date": "2026-12-19",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0177",
+    "student_id": "S0102",
+    "copy_id": "C0177",
+    "issue_date": "2026-10-27",
+    "due_date": "2026-11-10",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0178",
+    "student_id": "S0145",
+    "copy_id": "C0178",
+    "issue_date": "2026-10-20",
+    "due_date": "2026-11-03",
+    "return_date": "2026-10-31",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0179",
+    "student_id": "S0100",
+    "copy_id": "C0179",
+    "issue_date": "2026-12-03",
+    "due_date": "2026-12-17",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0180",
+    "student_id": "S0085",
+    "copy_id": "C0180",
+    "issue_date": "2026-11-05",
+    "due_date": "2026-11-19",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0181",
+    "student_id": "S0036",
+    "copy_id": "C0181",
+    "issue_date": "2026-11-24",
+    "due_date": "2026-12-08",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0182",
+    "student_id": "S0186",
+    "copy_id": "C0182",
+    "issue_date": "2026-10-29",
+    "due_date": "2026-11-12",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0183",
+    "student_id": "S0089",
+    "copy_id": "C0183",
+    "issue_date": "2026-12-13",
+    "due_date": "2026-12-27",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0184",
+    "student_id": "S0020",
+    "copy_id": "C0184",
+    "issue_date": "2026-12-15",
+    "due_date": "2026-12-29",
+    "return_date": "2026-12-17",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0185",
+    "student_id": "S0158",
+    "copy_id": "C0185",
+    "issue_date": "2026-11-27",
+    "due_date": "2026-12-11",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0186",
+    "student_id": "S0008",
+    "copy_id": "C0186",
+    "issue_date": "2026-11-10",
+    "due_date": "2026-11-24",
+    "return_date": "2026-12-01",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0187",
+    "student_id": "S0126",
+    "copy_id": "C0187",
+    "issue_date": "2026-11-08",
+    "due_date": "2026-11-22",
+    "return_date": "2026-12-07",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0188",
+    "student_id": "S0111",
+    "copy_id": "C0188",
+    "issue_date": "2026-12-04",
+    "due_date": "2026-12-18",
+    "return_date": "2026-12-11",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0189",
+    "student_id": "S0170",
+    "copy_id": "C0189",
+    "issue_date": "2026-12-07",
+    "due_date": "2026-12-21",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0190",
+    "student_id": "S0076",
+    "copy_id": "C0190",
+    "issue_date": "2026-11-24",
+    "due_date": "2026-12-08",
+    "return_date": "2026-12-14",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0191",
+    "student_id": "S0022",
+    "copy_id": "C0191",
+    "issue_date": "2026-10-28",
+    "due_date": "2026-11-11",
+    "return_date": "2026-11-02",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0192",
+    "student_id": "S0190",
+    "copy_id": "C0192",
+    "issue_date": "2026-12-01",
+    "due_date": "2026-12-15",
+    "return_date": "2026-12-06",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0193",
+    "student_id": "S0024",
+    "copy_id": "C0193",
+    "issue_date": "2026-11-24",
+    "due_date": "2026-12-08",
+    "return_date": "2026-11-28",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0194",
+    "student_id": "S0114",
+    "copy_id": "C0194",
+    "issue_date": "2026-12-18",
+    "due_date": "2027-01-01",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0195",
+    "student_id": "S0027",
+    "copy_id": "C0195",
+    "issue_date": "2026-11-25",
+    "due_date": "2026-12-09",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0196",
+    "student_id": "S0115",
+    "copy_id": "C0196",
+    "issue_date": "2026-12-10",
+    "due_date": "2026-12-24",
+    "return_date": "2026-12-17",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0197",
+    "student_id": "S0105",
+    "copy_id": "C0197",
+    "issue_date": "2026-11-13",
+    "due_date": "2026-11-27",
+    "return_date": null,
+    "status": "overdue"
+  },
+  {
+    "borrow_id": "BR0198",
+    "student_id": "S0142",
+    "copy_id": "C0198",
+    "issue_date": "2026-12-12",
+    "due_date": "2026-12-26",
+    "return_date": "2026-12-15",
+    "status": "returned"
+  },
+  {
+    "borrow_id": "BR0199",
+    "student_id": "S0084",
+    "copy_id": "C0199",
+    "issue_date": "2026-12-13",
+    "due_date": "2026-12-27",
+    "return_date": null,
+    "status": "issued"
+  },
+  {
+    "borrow_id": "BR0200",
+    "student_id": "S0106",
+    "copy_id": "C0200",
+    "issue_date": "2026-10-24",
+    "due_date": "2026-11-07",
+    "return_date": "2026-11-12",
+    "status": "returned"
+  }
+]

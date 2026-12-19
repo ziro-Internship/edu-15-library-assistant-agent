@@ -1,0 +1,50 @@
+[
+  {
+    "course_id": "CR0001",
+    "course_name": "Computer Science",
+    "department": "Computer Science",
+    "semester": 1
+  },
+  {
+    "course_id": "CR0002",
+    "course_name": "Data Structures",
+    "department": "Computer Science",
+    "semester": 2
+  },
+  {
+    "course_id": "CR0003",
+    "course_name": "Database Management",
+    "department": "Computer Science",
+    "semester": 3
+  },
+  {
+    "course_id": "CR0004",
+    "course_name": "Mathematics",
+    "department": "Mathematics",
+    "semester": 1
+  },
+  {
+    "course_id": "CR0005",
+    "course_name": "Applied Physics",
+    "department": "Physics",
+    "semester": 1
+  },
+  {
+    "course_id": "CR0006",
+    "course_name": "Digital Electronics",
+    "department": "Electronics",
+    "semester": 2
+  },
+  {
+    "course_id": "CR0007",
+    "course_name": "Engineering Mechanics",
+    "department": "Mechanical Engineering",
+    "semester": 1
+  },
+  {
+    "course_id": "CR0008",
+    "course_name": "Structural Engineering",
+    "department": "Civil Engineering",
+    "semester": 3
+  }
+]

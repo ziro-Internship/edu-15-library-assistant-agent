@@ -1,0 +1,828 @@
+[
+  {
+    "fine_id": "F0001",
+    "borrow_id": "BR0001",
+    "amount_inr": 30,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0002",
+    "borrow_id": "BR0002",
+    "amount_inr": 30,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0003",
+    "borrow_id": "BR0003",
+    "amount_inr": 70,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0004",
+    "borrow_id": "BR0005",
+    "amount_inr": 100,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0005",
+    "borrow_id": "BR0007",
+    "amount_inr": 70,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0006",
+    "borrow_id": "BR0008",
+    "amount_inr": 80,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0007",
+    "borrow_id": "BR0009",
+    "amount_inr": 90,
+    "reason": "Late return",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0008",
+    "borrow_id": "BR0010",
+    "amount_inr": 80,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0009",
+    "borrow_id": "BR0011",
+    "amount_inr": 30,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0010",
+    "borrow_id": "BR0013",
+    "amount_inr": 60,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0011",
+    "borrow_id": "BR0014",
+    "amount_inr": 100,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0012",
+    "borrow_id": "BR0016",
+    "amount_inr": 60,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0013",
+    "borrow_id": "BR0019",
+    "amount_inr": 80,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0014",
+    "borrow_id": "BR0021",
+    "amount_inr": 40,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0015",
+    "borrow_id": "BR0023",
+    "amount_inr": 90,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0016",
+    "borrow_id": "BR0024",
+    "amount_inr": 70,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0017",
+    "borrow_id": "BR0027",
+    "amount_inr": 70,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0018",
+    "borrow_id": "BR0028",
+    "amount_inr": 80,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0019",
+    "borrow_id": "BR0029",
+    "amount_inr": 20,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0020",
+    "borrow_id": "BR0030",
+    "amount_inr": 40,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0021",
+    "borrow_id": "BR0031",
+    "amount_inr": 10,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0022",
+    "borrow_id": "BR0032",
+    "amount_inr": 40,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0023",
+    "borrow_id": "BR0033",
+    "amount_inr": 30,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0024",
+    "borrow_id": "BR0034",
+    "amount_inr": 100,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0025",
+    "borrow_id": "BR0035",
+    "amount_inr": 90,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0026",
+    "borrow_id": "BR0036",
+    "amount_inr": 100,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0027",
+    "borrow_id": "BR0039",
+    "amount_inr": 50,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0028",
+    "borrow_id": "BR0040",
+    "amount_inr": 90,
+    "reason": "Late return",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0029",
+    "borrow_id": "BR0041",
+    "amount_inr": 80,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0030",
+    "borrow_id": "BR0042",
+    "amount_inr": 70,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0031",
+    "borrow_id": "BR0043",
+    "amount_inr": 40,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0032",
+    "borrow_id": "BR0046",
+    "amount_inr": 10,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0033",
+    "borrow_id": "BR0047",
+    "amount_inr": 50,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0034",
+    "borrow_id": "BR0049",
+    "amount_inr": 20,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0035",
+    "borrow_id": "BR0050",
+    "amount_inr": 20,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0036",
+    "borrow_id": "BR0052",
+    "amount_inr": 40,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0037",
+    "borrow_id": "BR0054",
+    "amount_inr": 100,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0038",
+    "borrow_id": "BR0057",
+    "amount_inr": 30,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0039",
+    "borrow_id": "BR0058",
+    "amount_inr": 40,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0040",
+    "borrow_id": "BR0059",
+    "amount_inr": 10,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0041",
+    "borrow_id": "BR0060",
+    "amount_inr": 90,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0042",
+    "borrow_id": "BR0061",
+    "amount_inr": 100,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0043",
+    "borrow_id": "BR0062",
+    "amount_inr": 60,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0044",
+    "borrow_id": "BR0068",
+    "amount_inr": 50,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0045",
+    "borrow_id": "BR0069",
+    "amount_inr": 90,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0046",
+    "borrow_id": "BR0071",
+    "amount_inr": 30,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0047",
+    "borrow_id": "BR0073",
+    "amount_inr": 10,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0048",
+    "borrow_id": "BR0077",
+    "amount_inr": 30,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0049",
+    "borrow_id": "BR0079",
+    "amount_inr": 40,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0050",
+    "borrow_id": "BR0081",
+    "amount_inr": 60,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0051",
+    "borrow_id": "BR0082",
+    "amount_inr": 70,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0052",
+    "borrow_id": "BR0087",
+    "amount_inr": 30,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0053",
+    "borrow_id": "BR0088",
+    "amount_inr": 70,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0054",
+    "borrow_id": "BR0089",
+    "amount_inr": 80,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0055",
+    "borrow_id": "BR0091",
+    "amount_inr": 20,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0056",
+    "borrow_id": "BR0092",
+    "amount_inr": 90,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0057",
+    "borrow_id": "BR0095",
+    "amount_inr": 60,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0058",
+    "borrow_id": "BR0096",
+    "amount_inr": 80,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0059",
+    "borrow_id": "BR0098",
+    "amount_inr": 100,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0060",
+    "borrow_id": "BR0099",
+    "amount_inr": 20,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0061",
+    "borrow_id": "BR0100",
+    "amount_inr": 60,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0062",
+    "borrow_id": "BR0101",
+    "amount_inr": 90,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0063",
+    "borrow_id": "BR0103",
+    "amount_inr": 40,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0064",
+    "borrow_id": "BR0105",
+    "amount_inr": 40,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0065",
+    "borrow_id": "BR0106",
+    "amount_inr": 50,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0066",
+    "borrow_id": "BR0107",
+    "amount_inr": 50,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0067",
+    "borrow_id": "BR0108",
+    "amount_inr": 90,
+    "reason": "Late return",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0068",
+    "borrow_id": "BR0109",
+    "amount_inr": 100,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0069",
+    "borrow_id": "BR0110",
+    "amount_inr": 60,
+    "reason": "Late return",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0070",
+    "borrow_id": "BR0111",
+    "amount_inr": 10,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0071",
+    "borrow_id": "BR0112",
+    "amount_inr": 80,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0072",
+    "borrow_id": "BR0113",
+    "amount_inr": 20,
+    "reason": "Late return",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0073",
+    "borrow_id": "BR0114",
+    "amount_inr": 80,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0074",
+    "borrow_id": "BR0120",
+    "amount_inr": 10,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0075",
+    "borrow_id": "BR0121",
+    "amount_inr": 40,
+    "reason": "Late return",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0076",
+    "borrow_id": "BR0125",
+    "amount_inr": 50,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0077",
+    "borrow_id": "BR0126",
+    "amount_inr": 50,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0078",
+    "borrow_id": "BR0127",
+    "amount_inr": 60,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0079",
+    "borrow_id": "BR0128",
+    "amount_inr": 20,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0080",
+    "borrow_id": "BR0130",
+    "amount_inr": 30,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0081",
+    "borrow_id": "BR0131",
+    "amount_inr": 70,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0082",
+    "borrow_id": "BR0132",
+    "amount_inr": 40,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0083",
+    "borrow_id": "BR0135",
+    "amount_inr": 20,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0084",
+    "borrow_id": "BR0136",
+    "amount_inr": 10,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0085",
+    "borrow_id": "BR0138",
+    "amount_inr": 80,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0086",
+    "borrow_id": "BR0139",
+    "amount_inr": 30,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0087",
+    "borrow_id": "BR0140",
+    "amount_inr": 90,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0088",
+    "borrow_id": "BR0141",
+    "amount_inr": 10,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0089",
+    "borrow_id": "BR0145",
+    "amount_inr": 60,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0090",
+    "borrow_id": "BR0147",
+    "amount_inr": 70,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0091",
+    "borrow_id": "BR0152",
+    "amount_inr": 80,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0092",
+    "borrow_id": "BR0153",
+    "amount_inr": 40,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0093",
+    "borrow_id": "BR0154",
+    "amount_inr": 20,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0094",
+    "borrow_id": "BR0156",
+    "amount_inr": 20,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0095",
+    "borrow_id": "BR0157",
+    "amount_inr": 60,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0096",
+    "borrow_id": "BR0158",
+    "amount_inr": 30,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0097",
+    "borrow_id": "BR0161",
+    "amount_inr": 30,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0098",
+    "borrow_id": "BR0162",
+    "amount_inr": 20,
+    "reason": "Late return",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0099",
+    "borrow_id": "BR0163",
+    "amount_inr": 100,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0100",
+    "borrow_id": "BR0165",
+    "amount_inr": 80,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0101",
+    "borrow_id": "BR0166",
+    "amount_inr": 40,
+    "reason": "Late return",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0102",
+    "borrow_id": "BR0167",
+    "amount_inr": 70,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0103",
+    "borrow_id": "BR0169",
+    "amount_inr": 40,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0104",
+    "borrow_id": "BR0172",
+    "amount_inr": 20,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0105",
+    "borrow_id": "BR0174",
+    "amount_inr": 20,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0106",
+    "borrow_id": "BR0175",
+    "amount_inr": 60,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0107",
+    "borrow_id": "BR0177",
+    "amount_inr": 60,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0108",
+    "borrow_id": "BR0179",
+    "amount_inr": 40,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0109",
+    "borrow_id": "BR0180",
+    "amount_inr": 20,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0110",
+    "borrow_id": "BR0181",
+    "amount_inr": 90,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0111",
+    "borrow_id": "BR0182",
+    "amount_inr": 10,
+    "reason": "Overdue loan",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0112",
+    "borrow_id": "BR0185",
+    "amount_inr": 40,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0113",
+    "borrow_id": "BR0186",
+    "amount_inr": 70,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0114",
+    "borrow_id": "BR0187",
+    "amount_inr": 10,
+    "reason": "Late return",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0115",
+    "borrow_id": "BR0190",
+    "amount_inr": 80,
+    "reason": "Late return",
+    "payment_status": "paid"
+  },
+  {
+    "fine_id": "F0116",
+    "borrow_id": "BR0195",
+    "amount_inr": 20,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0117",
+    "borrow_id": "BR0197",
+    "amount_inr": 80,
+    "reason": "Overdue loan",
+    "payment_status": "pending"
+  },
+  {
+    "fine_id": "F0118",
+    "borrow_id": "BR0200",
+    "amount_inr": 90,
+    "reason": "Late return",
+    "payment_status": "pending"
+  }
+]

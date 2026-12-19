@@ -1,0 +1,802 @@
+[
+  {
+    "book_id": "B0001",
+    "title": "Civil Engineering: Academic Reference Book 1",
+    "author": "Yagnesh Shetty",
+    "subject": "Civil Engineering",
+    "isbn": "5634216073375",
+    "publisher": "Nayar Agencies"
+  },
+  {
+    "book_id": "B0002",
+    "title": "Physics: Academic Reference Book 2",
+    "author": "Warda Nair",
+    "subject": "Physics",
+    "isbn": "3303654145868",
+    "publisher": "Sura Textiles Private Limited"
+  },
+  {
+    "book_id": "B0003",
+    "title": "Physics: Academic Reference Book 3",
+    "author": "Aarna Oak",
+    "subject": "Physics",
+    "isbn": "0142940196556",
+    "publisher": "Majumdar Pharmaceuticals Pvt. Ltd."
+  },
+  {
+    "book_id": "B0004",
+    "title": "Mechanical Engineering: Academic Reference Book 4",
+    "author": "Frederick Khurana",
+    "subject": "Mechanical Engineering",
+    "isbn": "8169340608835",
+    "publisher": "Suresh Logistics"
+  },
+  {
+    "book_id": "B0005",
+    "title": "Electronics: Academic Reference Book 5",
+    "author": "Vamakshi Swaminathan",
+    "subject": "Electronics",
+    "isbn": "1595148465648",
+    "publisher": "Badal Foods"
+  },
+  {
+    "book_id": "B0006",
+    "title": "Mathematics: Academic Reference Book 6",
+    "author": "Chaitaly Kant",
+    "subject": "Mathematics",
+    "isbn": "3662994680443",
+    "publisher": "Kohli Agencies Private Limited"
+  },
+  {
+    "book_id": "B0007",
+    "title": "Electronics: Academic Reference Book 7",
+    "author": "Urvashi Wali",
+    "subject": "Electronics",
+    "isbn": "9957773872148",
+    "publisher": "Sandal Constructions"
+  },
+  {
+    "book_id": "B0008",
+    "title": "Civil Engineering: Academic Reference Book 8",
+    "author": "Indira Setty",
+    "subject": "Civil Engineering",
+    "isbn": "9513433200379",
+    "publisher": "Mohan Pharmaceuticals Private Limited"
+  },
+  {
+    "book_id": "B0009",
+    "title": "Computer Science: Academic Reference Book 9",
+    "author": "Jai Hans",
+    "subject": "Computer Science",
+    "isbn": "7693676320163",
+    "publisher": "Dar Infotech"
+  },
+  {
+    "book_id": "B0010",
+    "title": "Mathematics: Academic Reference Book 10",
+    "author": "Rehaan Kalita",
+    "subject": "Mathematics",
+    "isbn": "8708317278895",
+    "publisher": "Malhotra Exports"
+  },
+  {
+    "book_id": "B0011",
+    "title": "Electronics: Academic Reference Book 11",
+    "author": "Harish Hari",
+    "subject": "Electronics",
+    "isbn": "9868727743487",
+    "publisher": "Karan Motors"
+  },
+  {
+    "book_id": "B0012",
+    "title": "Civil Engineering: Academic Reference Book 12",
+    "author": "Praneel Mittal",
+    "subject": "Civil Engineering",
+    "isbn": "3471434558122",
+    "publisher": "Walla Pvt. Ltd."
+  },
+  {
+    "book_id": "B0013",
+    "title": "Mathematics: Academic Reference Book 13",
+    "author": "Chakradev Bhagat",
+    "subject": "Mathematics",
+    "isbn": "6231665876036",
+    "publisher": "Date Motors"
+  },
+  {
+    "book_id": "B0014",
+    "title": "Electronics: Academic Reference Book 14",
+    "author": "Harshil Arora",
+    "subject": "Electronics",
+    "isbn": "9096705466889",
+    "publisher": "Singh Motors"
+  },
+  {
+    "book_id": "B0015",
+    "title": "Mathematics: Academic Reference Book 15",
+    "author": "Ridhi Oak",
+    "subject": "Mathematics",
+    "isbn": "7346706562729",
+    "publisher": "Behl Textiles Private Limited"
+  },
+  {
+    "book_id": "B0016",
+    "title": "Mechanical Engineering: Academic Reference Book 16",
+    "author": "Ishaan Bhattacharyya",
+    "subject": "Mechanical Engineering",
+    "isbn": "0699016272046",
+    "publisher": "Swamy Agencies Pvt. Ltd."
+  },
+  {
+    "book_id": "B0017",
+    "title": "Physics: Academic Reference Book 17",
+    "author": "Max Dixit",
+    "subject": "Physics",
+    "isbn": "3755646417080",
+    "publisher": "Chada Motors Private Limited"
+  },
+  {
+    "book_id": "B0018",
+    "title": "Physics: Academic Reference Book 18",
+    "author": "Omaja Kara",
+    "subject": "Physics",
+    "isbn": "3100330923271",
+    "publisher": "Seshadri Agencies"
+  },
+  {
+    "book_id": "B0019",
+    "title": "Mechanical Engineering: Academic Reference Book 19",
+    "author": "Chameli Sanghvi",
+    "subject": "Mechanical Engineering",
+    "isbn": "3745299124190",
+    "publisher": "Bhasin Motors Pvt. Ltd."
+  },
+  {
+    "book_id": "B0020",
+    "title": "Physics: Academic Reference Book 20",
+    "author": "Siddharth Lalla",
+    "subject": "Physics",
+    "isbn": "9663193149190",
+    "publisher": "Dugar Industries Private Limited"
+  },
+  {
+    "book_id": "B0021",
+    "title": "Physics: Academic Reference Book 21",
+    "author": "Falan Dugar",
+    "subject": "Physics",
+    "isbn": "8651850671657",
+    "publisher": "Rege LLP"
+  },
+  {
+    "book_id": "B0022",
+    "title": "Civil Engineering: Academic Reference Book 22",
+    "author": "Bishakha Bali",
+    "subject": "Civil Engineering",
+    "isbn": "2628498776945",
+    "publisher": "Mani Chemicals"
+  },
+  {
+    "book_id": "B0023",
+    "title": "Mathematics: Academic Reference Book 23",
+    "author": "Sudiksha Bobal",
+    "subject": "Mathematics",
+    "isbn": "1473799650752",
+    "publisher": "Lalla Chemicals"
+  },
+  {
+    "book_id": "B0024",
+    "title": "Electronics: Academic Reference Book 24",
+    "author": "Pavani Contractor",
+    "subject": "Electronics",
+    "isbn": "3545494808313",
+    "publisher": "Dixit Chemicals"
+  },
+  {
+    "book_id": "B0025",
+    "title": "Civil Engineering: Academic Reference Book 25",
+    "author": "Lucky Bora",
+    "subject": "Civil Engineering",
+    "isbn": "6783777014363",
+    "publisher": "Gandhi & Sons"
+  },
+  {
+    "book_id": "B0026",
+    "title": "Physics: Academic Reference Book 26",
+    "author": "Bhavya Sarna",
+    "subject": "Physics",
+    "isbn": "9578856855744",
+    "publisher": "Sidhu Enterprises Private Limited"
+  },
+  {
+    "book_id": "B0027",
+    "title": "Physics: Academic Reference Book 27",
+    "author": "Anita Tella",
+    "subject": "Physics",
+    "isbn": "3135182337498",
+    "publisher": "Sarma Exports Pvt. Ltd."
+  },
+  {
+    "book_id": "B0028",
+    "title": "Mechanical Engineering: Academic Reference Book 28",
+    "author": "Rachana Naidu",
+    "subject": "Mechanical Engineering",
+    "isbn": "4134352408240",
+    "publisher": "Bal Pharmaceuticals"
+  },
+  {
+    "book_id": "B0029",
+    "title": "Computer Science: Academic Reference Book 29",
+    "author": "Veer Bail",
+    "subject": "Computer Science",
+    "isbn": "8427109477752",
+    "publisher": "Baria Pharmaceuticals Pvt. Ltd."
+  },
+  {
+    "book_id": "B0030",
+    "title": "Computer Science: Academic Reference Book 30",
+    "author": "Zilmil Sathe",
+    "subject": "Computer Science",
+    "isbn": "4711671902294",
+    "publisher": "Golla Pharmaceuticals Limited"
+  },
+  {
+    "book_id": "B0031",
+    "title": "Computer Science: Academic Reference Book 31",
+    "author": "Gavin Singhal",
+    "subject": "Computer Science",
+    "isbn": "3186999386774",
+    "publisher": "Rege Constructions"
+  },
+  {
+    "book_id": "B0032",
+    "title": "Mechanical Engineering: Academic Reference Book 32",
+    "author": "Ekani Cheema",
+    "subject": "Mechanical Engineering",
+    "isbn": "6499091334123",
+    "publisher": "Narayan Textiles"
+  },
+  {
+    "book_id": "B0033",
+    "title": "Mathematics: Academic Reference Book 33",
+    "author": "Warhi Mani",
+    "subject": "Mathematics",
+    "isbn": "8120679740344",
+    "publisher": "Bansal Agencies LLP"
+  },
+  {
+    "book_id": "B0034",
+    "title": "Civil Engineering: Academic Reference Book 34",
+    "author": "Divya Krishnan",
+    "subject": "Civil Engineering",
+    "isbn": "7134936183242",
+    "publisher": "D’Alia Infotech"
+  },
+  {
+    "book_id": "B0035",
+    "title": "Computer Science: Academic Reference Book 35",
+    "author": "Yoshita Agarwal",
+    "subject": "Computer Science",
+    "isbn": "0249947174648",
+    "publisher": "Sachdev Foods Pvt. Ltd."
+  },
+  {
+    "book_id": "B0036",
+    "title": "Mechanical Engineering: Academic Reference Book 36",
+    "author": "Zarna Pathak",
+    "subject": "Mechanical Engineering",
+    "isbn": "7719065940139",
+    "publisher": "Sathe Exports Pvt. Ltd."
+  },
+  {
+    "book_id": "B0037",
+    "title": "Mechanical Engineering: Academic Reference Book 37",
+    "author": "Amara Deep",
+    "subject": "Mechanical Engineering",
+    "isbn": "0490278742967",
+    "publisher": "Sarma Motors"
+  },
+  {
+    "book_id": "B0038",
+    "title": "Computer Science: Academic Reference Book 38",
+    "author": "Jairaj Balakrishnan",
+    "subject": "Computer Science",
+    "isbn": "7565512567468",
+    "publisher": "Dutt Chemicals Private Limited"
+  },
+  {
+    "book_id": "B0039",
+    "title": "Computer Science: Academic Reference Book 39",
+    "author": "Nikita Chander",
+    "subject": "Computer Science",
+    "isbn": "7154516808760",
+    "publisher": "Comar Chemicals"
+  },
+  {
+    "book_id": "B0040",
+    "title": "Mathematics: Academic Reference Book 40",
+    "author": "Jacob Dube",
+    "subject": "Mathematics",
+    "isbn": "8597703482477",
+    "publisher": "Manne Exports Private Limited"
+  },
+  {
+    "book_id": "B0041",
+    "title": "Computer Science: Academic Reference Book 41",
+    "author": "Vasudha Sodhi",
+    "subject": "Computer Science",
+    "isbn": "0932480861317",
+    "publisher": "Shan Chemicals Pvt. Ltd."
+  },
+  {
+    "book_id": "B0042",
+    "title": "Computer Science: Academic Reference Book 42",
+    "author": "Rayaan Trivedi",
+    "subject": "Computer Science",
+    "isbn": "2748467737826",
+    "publisher": "Boase Traders"
+  },
+  {
+    "book_id": "B0043",
+    "title": "Mathematics: Academic Reference Book 43",
+    "author": "Oeshi Oak",
+    "subject": "Mathematics",
+    "isbn": "9821465840449",
+    "publisher": "Agate Pharmaceuticals Private Limited"
+  },
+  {
+    "book_id": "B0044",
+    "title": "Mechanical Engineering: Academic Reference Book 44",
+    "author": "Vrishti Dixit",
+    "subject": "Mechanical Engineering",
+    "isbn": "7278755886753",
+    "publisher": "Yohannan Foods"
+  },
+  {
+    "book_id": "B0045",
+    "title": "Civil Engineering: Academic Reference Book 45",
+    "author": "Hemani Natarajan",
+    "subject": "Civil Engineering",
+    "isbn": "3963605766270",
+    "publisher": "Shah Agencies"
+  },
+  {
+    "book_id": "B0046",
+    "title": "Mathematics: Academic Reference Book 46",
+    "author": "Ranbir Khare",
+    "subject": "Mathematics",
+    "isbn": "8951718702621",
+    "publisher": "Kaur Agencies"
+  },
+  {
+    "book_id": "B0047",
+    "title": "Electronics: Academic Reference Book 47",
+    "author": "Caleb Nadkarni",
+    "subject": "Electronics",
+    "isbn": "4596158657809",
+    "publisher": "Raj Exports"
+  },
+  {
+    "book_id": "B0048",
+    "title": "Computer Science: Academic Reference Book 48",
+    "author": "Max Tandon",
+    "subject": "Computer Science",
+    "isbn": "3431611724005",
+    "publisher": "Date & Thakkar Ltd."
+  },
+  {
+    "book_id": "B0049",
+    "title": "Computer Science: Academic Reference Book 49",
+    "author": "Ria Chaudhry",
+    "subject": "Computer Science",
+    "isbn": "4556238692221",
+    "publisher": "Aurora Foods Pvt. Ltd."
+  },
+  {
+    "book_id": "B0050",
+    "title": "Mechanical Engineering: Academic Reference Book 50",
+    "author": "Mohammed Borde",
+    "subject": "Mechanical Engineering",
+    "isbn": "6937923747407",
+    "publisher": "Lanka Exports"
+  },
+  {
+    "book_id": "B0051",
+    "title": "Physics: Academic Reference Book 51",
+    "author": "Mitali Buch",
+    "subject": "Physics",
+    "isbn": "8217594647436",
+    "publisher": "Walla Infotech Limited"
+  },
+  {
+    "book_id": "B0052",
+    "title": "Electronics: Academic Reference Book 52",
+    "author": "Vinaya Banik",
+    "subject": "Electronics",
+    "isbn": "1369594406409",
+    "publisher": "Keer Industries"
+  },
+  {
+    "book_id": "B0053",
+    "title": "Civil Engineering: Academic Reference Book 53",
+    "author": "Utkarsh Chana",
+    "subject": "Civil Engineering",
+    "isbn": "0974395339421",
+    "publisher": "Chaudhari Logistics Pvt. Ltd."
+  },
+  {
+    "book_id": "B0054",
+    "title": "Civil Engineering: Academic Reference Book 54",
+    "author": "Ojas Mistry",
+    "subject": "Civil Engineering",
+    "isbn": "0470952145623",
+    "publisher": "Batra Ltd."
+  },
+  {
+    "book_id": "B0055",
+    "title": "Mathematics: Academic Reference Book 55",
+    "author": "Chaaya Parmer",
+    "subject": "Mathematics",
+    "isbn": "8588424745171",
+    "publisher": "Sankar Constructions Pvt. Ltd."
+  },
+  {
+    "book_id": "B0056",
+    "title": "Mathematics: Academic Reference Book 56",
+    "author": "Nisha Gole",
+    "subject": "Mathematics",
+    "isbn": "3685160481754",
+    "publisher": "Gill Textiles"
+  },
+  {
+    "book_id": "B0057",
+    "title": "Mechanical Engineering: Academic Reference Book 57",
+    "author": "Lavanya Khosla",
+    "subject": "Mechanical Engineering",
+    "isbn": "6513709859317",
+    "publisher": "Dhar Exports Private Limited"
+  },
+  {
+    "book_id": "B0058",
+    "title": "Civil Engineering: Academic Reference Book 58",
+    "author": "Aachal Sharaf",
+    "subject": "Civil Engineering",
+    "isbn": "4612004711382",
+    "publisher": "Andra Pharmaceuticals"
+  },
+  {
+    "book_id": "B0059",
+    "title": "Electronics: Academic Reference Book 59",
+    "author": "Bhavna Dugar",
+    "subject": "Electronics",
+    "isbn": "7586926179640",
+    "publisher": "Sathe Industries"
+  },
+  {
+    "book_id": "B0060",
+    "title": "Civil Engineering: Academic Reference Book 60",
+    "author": "Chandani Samra",
+    "subject": "Civil Engineering",
+    "isbn": "5377351585064",
+    "publisher": "Shan Pharmaceuticals"
+  },
+  {
+    "book_id": "B0061",
+    "title": "Mathematics: Academic Reference Book 61",
+    "author": "Rushil Rajagopalan",
+    "subject": "Mathematics",
+    "isbn": "1713900532931",
+    "publisher": "Chhabra Exports"
+  },
+  {
+    "book_id": "B0062",
+    "title": "Mechanical Engineering: Academic Reference Book 62",
+    "author": "Lakshmi Parmer",
+    "subject": "Mechanical Engineering",
+    "isbn": "3933529042284",
+    "publisher": "Merchant Motors"
+  },
+  {
+    "book_id": "B0063",
+    "title": "Mathematics: Academic Reference Book 63",
+    "author": "Meghana Maharaj",
+    "subject": "Mathematics",
+    "isbn": "1020539502402",
+    "publisher": "Bawa LLP"
+  },
+  {
+    "book_id": "B0064",
+    "title": "Civil Engineering: Academic Reference Book 64",
+    "author": "Victor Pandey",
+    "subject": "Civil Engineering",
+    "isbn": "6811775891783",
+    "publisher": "Gupta Chemicals"
+  },
+  {
+    "book_id": "B0065",
+    "title": "Mechanical Engineering: Academic Reference Book 65",
+    "author": "Laksh Chatterjee",
+    "subject": "Mechanical Engineering",
+    "isbn": "0847007661771",
+    "publisher": "More & Sastry Pvt. Ltd."
+  },
+  {
+    "book_id": "B0066",
+    "title": "Computer Science: Academic Reference Book 66",
+    "author": "Karan Chana",
+    "subject": "Computer Science",
+    "isbn": "5921249985698",
+    "publisher": "Narain Motors"
+  },
+  {
+    "book_id": "B0067",
+    "title": "Physics: Academic Reference Book 67",
+    "author": "Parth Iyer",
+    "subject": "Physics",
+    "isbn": "7896118367365",
+    "publisher": "Zacharia Traders"
+  },
+  {
+    "book_id": "B0068",
+    "title": "Electronics: Academic Reference Book 68",
+    "author": "Yachana Mahajan",
+    "subject": "Electronics",
+    "isbn": "6615654527111",
+    "publisher": "Kurian Textiles"
+  },
+  {
+    "book_id": "B0069",
+    "title": "Computer Science: Academic Reference Book 69",
+    "author": "Chakrika Nigam",
+    "subject": "Computer Science",
+    "isbn": "6152809885165",
+    "publisher": "Sidhu Enterprises Pvt. Ltd."
+  },
+  {
+    "book_id": "B0070",
+    "title": "Civil Engineering: Academic Reference Book 70",
+    "author": "Upkaar Ranganathan",
+    "subject": "Civil Engineering",
+    "isbn": "6049451983273",
+    "publisher": "Chana Constructions Limited"
+  },
+  {
+    "book_id": "B0071",
+    "title": "Computer Science: Academic Reference Book 71",
+    "author": "Aishani Yadav",
+    "subject": "Computer Science",
+    "isbn": "5851493689980",
+    "publisher": "Sha Enterprises Ltd."
+  },
+  {
+    "book_id": "B0072",
+    "title": "Mechanical Engineering: Academic Reference Book 72",
+    "author": "Lakshmi Prabhu",
+    "subject": "Mechanical Engineering",
+    "isbn": "4024455022961",
+    "publisher": "Kaur Enterprises"
+  },
+  {
+    "book_id": "B0073",
+    "title": "Mathematics: Academic Reference Book 73",
+    "author": "Aryan Narang",
+    "subject": "Mathematics",
+    "isbn": "0183667525459",
+    "publisher": "Bhatnagar Chemicals"
+  },
+  {
+    "book_id": "B0074",
+    "title": "Mechanical Engineering: Academic Reference Book 74",
+    "author": "Chasmum Rege",
+    "subject": "Mechanical Engineering",
+    "isbn": "1022901476797",
+    "publisher": "Dey Enterprises Pvt. Ltd."
+  },
+  {
+    "book_id": "B0075",
+    "title": "Electronics: Academic Reference Book 75",
+    "author": "Daksha Tailor",
+    "subject": "Electronics",
+    "isbn": "4381561497840",
+    "publisher": "Chatterjee Enterprises Private Limited"
+  },
+  {
+    "book_id": "B0076",
+    "title": "Mathematics: Academic Reference Book 76",
+    "author": "Lipika Setty",
+    "subject": "Mathematics",
+    "isbn": "6900343244510",
+    "publisher": "Zachariah Constructions Limited"
+  },
+  {
+    "book_id": "B0077",
+    "title": "Electronics: Academic Reference Book 77",
+    "author": "Oeshi Chaudhary",
+    "subject": "Electronics",
+    "isbn": "6226838851606",
+    "publisher": "Reddy Exports Private Limited"
+  },
+  {
+    "book_id": "B0078",
+    "title": "Computer Science: Academic Reference Book 78",
+    "author": "Kamala Kalla",
+    "subject": "Computer Science",
+    "isbn": "7159696641605",
+    "publisher": "Saxena Foods"
+  },
+  {
+    "book_id": "B0079",
+    "title": "Mathematics: Academic Reference Book 79",
+    "author": "Janani Chaudhary",
+    "subject": "Mathematics",
+    "isbn": "9751613696816",
+    "publisher": "Parmer Constructions Pvt. Ltd."
+  },
+  {
+    "book_id": "B0080",
+    "title": "Physics: Academic Reference Book 80",
+    "author": "Anya Gupta",
+    "subject": "Physics",
+    "isbn": "5352181883552",
+    "publisher": "Sha Enterprises Pvt. Ltd."
+  },
+  {
+    "book_id": "B0081",
+    "title": "Mathematics: Academic Reference Book 81",
+    "author": "Ansh Bedi",
+    "subject": "Mathematics",
+    "isbn": "1243292127799",
+    "publisher": "Kohli Infotech Pvt. Ltd."
+  },
+  {
+    "book_id": "B0082",
+    "title": "Electronics: Academic Reference Book 82",
+    "author": "Ekapad Johal",
+    "subject": "Electronics",
+    "isbn": "9955271774490",
+    "publisher": "Kaul Steels Ltd."
+  },
+  {
+    "book_id": "B0083",
+    "title": "Physics: Academic Reference Book 83",
+    "author": "Aarnav Malhotra",
+    "subject": "Physics",
+    "isbn": "8147700541199",
+    "publisher": "De Traders Private Limited"
+  },
+  {
+    "book_id": "B0084",
+    "title": "Mechanical Engineering: Academic Reference Book 84",
+    "author": "Imaran Bal",
+    "subject": "Mechanical Engineering",
+    "isbn": "6798079359782",
+    "publisher": "Aurora Traders"
+  },
+  {
+    "book_id": "B0085",
+    "title": "Computer Science: Academic Reference Book 85",
+    "author": "Wazir Naik",
+    "subject": "Computer Science",
+    "isbn": "7151820377889",
+    "publisher": "Ghosh Private Limited"
+  },
+  {
+    "book_id": "B0086",
+    "title": "Mathematics: Academic Reference Book 86",
+    "author": "Jonathan Sama",
+    "subject": "Mathematics",
+    "isbn": "5546659051518",
+    "publisher": "Bhatt Enterprises LLP"
+  },
+  {
+    "book_id": "B0087",
+    "title": "Civil Engineering: Academic Reference Book 87",
+    "author": "Janaki Varghese",
+    "subject": "Civil Engineering",
+    "isbn": "6449251925462",
+    "publisher": "Seth Enterprises"
+  },
+  {
+    "book_id": "B0088",
+    "title": "Mechanical Engineering: Academic Reference Book 88",
+    "author": "Caleb Verma",
+    "subject": "Mechanical Engineering",
+    "isbn": "1486528168505",
+    "publisher": "Shanker Motors Pvt. Ltd."
+  },
+  {
+    "book_id": "B0089",
+    "title": "Physics: Academic Reference Book 89",
+    "author": "Varenya Ratti",
+    "subject": "Physics",
+    "isbn": "2357332214188",
+    "publisher": "Chokshi Logistics LLP"
+  },
+  {
+    "book_id": "B0090",
+    "title": "Civil Engineering: Academic Reference Book 90",
+    "author": "Ethan Buch",
+    "subject": "Civil Engineering",
+    "isbn": "8059296222927",
+    "publisher": "Divan Infotech"
+  },
+  {
+    "book_id": "B0091",
+    "title": "Computer Science: Academic Reference Book 91",
+    "author": "Jonathan Maharaj",
+    "subject": "Computer Science",
+    "isbn": "6537947383473",
+    "publisher": "Raj Infotech"
+  },
+  {
+    "book_id": "B0092",
+    "title": "Physics: Academic Reference Book 92",
+    "author": "Sudiksha Tiwari",
+    "subject": "Physics",
+    "isbn": "9774688623924",
+    "publisher": "Chaudhary Logistics Pvt. Ltd."
+  },
+  {
+    "book_id": "B0093",
+    "title": "Computer Science: Academic Reference Book 93",
+    "author": "Qushi Seth",
+    "subject": "Computer Science",
+    "isbn": "7581814124782",
+    "publisher": "Sachdev Chemicals"
+  },
+  {
+    "book_id": "B0094",
+    "title": "Electronics: Academic Reference Book 94",
+    "author": "Sudiksha Rastogi",
+    "subject": "Electronics",
+    "isbn": "1375060685361",
+    "publisher": "Chandran Logistics"
+  },
+  {
+    "book_id": "B0095",
+    "title": "Physics: Academic Reference Book 95",
+    "author": "Prisha Munshi",
+    "subject": "Physics",
+    "isbn": "3051522047277",
+    "publisher": "Prasad Pharmaceuticals"
+  },
+  {
+    "book_id": "B0096",
+    "title": "Mechanical Engineering: Academic Reference Book 96",
+    "author": "Urvi Bhavsar",
+    "subject": "Mechanical Engineering",
+    "isbn": "0104328986143",
+    "publisher": "Chada Industries Pvt. Ltd."
+  },
+  {
+    "book_id": "B0097",
+    "title": "Physics: Academic Reference Book 97",
+    "author": "Gopal Pradhan",
+    "subject": "Physics",
+    "isbn": "1036971179808",
+    "publisher": "Bhasin Traders"
+  },
+  {
+    "book_id": "B0098",
+    "title": "Mechanical Engineering: Academic Reference Book 98",
+    "author": "Jason Roy",
+    "subject": "Mechanical Engineering",
+    "isbn": "3246095396218",
+    "publisher": "Sampath Constructions"
+  },
+  {
+    "book_id": "B0099",
+    "title": "Physics: Academic Reference Book 99",
+    "author": "Bhavna Muni",
+    "subject": "Physics",
+    "isbn": "1888880670654",
+    "publisher": "Chawla Constructions"
+  },
+  {
+    "book_id": "B0100",
+    "title": "Civil Engineering: Academic Reference Book 100",
+    "author": "Mohammed Subramaniam",
+    "subject": "Civil Engineering",
+    "isbn": "0515319520585",
+    "publisher": "Chokshi Chemicals"
+  }
+]
