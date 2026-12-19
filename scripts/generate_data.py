@@ -51,42 +51,44 @@ COURSE_INFO = [
     ("Structural Engineering", "Civil Engineering", 3),
 ]
 
+# Syllabus topics generated using an external LLM.
+# Four synthetic topics are provided for each subject.
 TOPICS_BY_SUBJECT = {
     "Computer Science": [
-        "Introduction to Computing",
-        "Programming Fundamentals",
-        "Operating Systems",
-        "Computer Networks",
+        "Design and Analysis of Algorithms",
+        "Relational Database Management Systems",
+        "Operating System Kernel Architecture",
+        "Computer Networks and Protocol Suites",
     ],
     "Mathematics": [
-        "Calculus",
-        "Linear Algebra",
-        "Probability",
-        "Differential Equations",
+        "Differential Equations and Laplace Transforms",
+        "Linear Algebra and Matrix Theory",
+        "Complex Variables and Contour Integration",
+        "Probability Distributions and Stochastic Processes",
     ],
     "Physics": [
-        "Mechanics",
-        "Optics",
-        "Electricity and Magnetism",
-        "Thermodynamics",
+        "Semiconductor Device Physics",
+        "Quantum Mechanics and Wave Functions",
+        "Laser Systems and Fiber Optics",
+        "Electromagnetic Field Theory",
     ],
     "Electronics": [
-        "Digital Logic",
-        "Semiconductor Devices",
-        "Microprocessors",
-        "Circuit Design",
+        "Analog Integrated Circuits",
+        "Digital Signal Processing",
+        "Microprocessors and Microcontroller Interfacing",
+        "VLSI Design and Fabrication",
     ],
     "Mechanical Engineering": [
-        "Engineering Mechanics",
-        "Thermodynamics",
-        "Manufacturing Processes",
-        "Machine Design",
+        "Engineering Thermodynamics and Heat Transfer",
+        "Kinematics and Dynamics of Machinery",
+        "Fluid Mechanics and Hydraulic Machines",
+        "Manufacturing Processes and CNC Machining",
     ],
     "Civil Engineering": [
-        "Structural Analysis",
-        "Building Materials",
-        "Surveying",
-        "Concrete Technology",
+        "Structural Analysis and Reinforced Concrete Design",
+        "Geotechnical and Foundation Engineering",
+        "Environmental and Wastewater Engineering",
+        "Surveying and Transportation Infrastructure",
     ],
 }
 
@@ -205,7 +207,7 @@ def make_datasets(rows: int, seed: int) -> dict:
         if status == "approved":
             borrow["due_date"] = new_due_date.isoformat()
 
-    # Finalize borrowing statuses and book-copy statuses.
+    # 6. Fines and final borrowing statuses
     fines = []
 
     for index, borrow in enumerate(borrow_records):
@@ -327,3 +329,4 @@ if __name__ == "__main__":
 
     print("\nAll foreign-key checks passed.")
     print("Existing sample.json was not modified.")
+

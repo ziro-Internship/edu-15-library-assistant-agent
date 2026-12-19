@@ -2,193 +2,193 @@
   {
     "topic_id": "T0001",
     "course_id": "CR0001",
-    "topic_name": "Introduction to Computing",
+    "topic_name": "Design and Analysis of Algorithms",
     "subject": "Computer Science"
   },
   {
     "topic_id": "T0002",
     "course_id": "CR0001",
-    "topic_name": "Programming Fundamentals",
+    "topic_name": "Relational Database Management Systems",
     "subject": "Computer Science"
   },
   {
     "topic_id": "T0003",
     "course_id": "CR0001",
-    "topic_name": "Operating Systems",
+    "topic_name": "Operating System Kernel Architecture",
     "subject": "Computer Science"
   },
   {
     "topic_id": "T0004",
     "course_id": "CR0001",
-    "topic_name": "Computer Networks",
+    "topic_name": "Computer Networks and Protocol Suites",
     "subject": "Computer Science"
   },
   {
     "topic_id": "T0005",
     "course_id": "CR0002",
-    "topic_name": "Introduction to Computing",
+    "topic_name": "Design and Analysis of Algorithms",
     "subject": "Computer Science"
   },
   {
     "topic_id": "T0006",
     "course_id": "CR0002",
-    "topic_name": "Programming Fundamentals",
+    "topic_name": "Relational Database Management Systems",
     "subject": "Computer Science"
   },
   {
     "topic_id": "T0007",
     "course_id": "CR0002",
-    "topic_name": "Operating Systems",
+    "topic_name": "Operating System Kernel Architecture",
     "subject": "Computer Science"
   },
   {
     "topic_id": "T0008",
     "course_id": "CR0002",
-    "topic_name": "Computer Networks",
+    "topic_name": "Computer Networks and Protocol Suites",
     "subject": "Computer Science"
   },
   {
     "topic_id": "T0009",
     "course_id": "CR0003",
-    "topic_name": "Introduction to Computing",
+    "topic_name": "Design and Analysis of Algorithms",
     "subject": "Computer Science"
   },
   {
     "topic_id": "T0010",
     "course_id": "CR0003",
-    "topic_name": "Programming Fundamentals",
+    "topic_name": "Relational Database Management Systems",
     "subject": "Computer Science"
   },
   {
     "topic_id": "T0011",
     "course_id": "CR0003",
-    "topic_name": "Operating Systems",
+    "topic_name": "Operating System Kernel Architecture",
     "subject": "Computer Science"
   },
   {
     "topic_id": "T0012",
     "course_id": "CR0003",
-    "topic_name": "Computer Networks",
+    "topic_name": "Computer Networks and Protocol Suites",
     "subject": "Computer Science"
   },
   {
     "topic_id": "T0013",
     "course_id": "CR0004",
-    "topic_name": "Calculus",
+    "topic_name": "Differential Equations and Laplace Transforms",
     "subject": "Mathematics"
   },
   {
     "topic_id": "T0014",
     "course_id": "CR0004",
-    "topic_name": "Linear Algebra",
+    "topic_name": "Linear Algebra and Matrix Theory",
     "subject": "Mathematics"
   },
   {
     "topic_id": "T0015",
     "course_id": "CR0004",
-    "topic_name": "Probability",
+    "topic_name": "Complex Variables and Contour Integration",
     "subject": "Mathematics"
   },
   {
     "topic_id": "T0016",
     "course_id": "CR0004",
-    "topic_name": "Differential Equations",
+    "topic_name": "Probability Distributions and Stochastic Processes",
     "subject": "Mathematics"
   },
   {
     "topic_id": "T0017",
     "course_id": "CR0005",
-    "topic_name": "Mechanics",
+    "topic_name": "Semiconductor Device Physics",
     "subject": "Physics"
   },
   {
     "topic_id": "T0018",
     "course_id": "CR0005",
-    "topic_name": "Optics",
+    "topic_name": "Quantum Mechanics and Wave Functions",
     "subject": "Physics"
   },
   {
     "topic_id": "T0019",
     "course_id": "CR0005",
-    "topic_name": "Electricity and Magnetism",
+    "topic_name": "Laser Systems and Fiber Optics",
     "subject": "Physics"
   },
   {
     "topic_id": "T0020",
     "course_id": "CR0005",
-    "topic_name": "Thermodynamics",
+    "topic_name": "Electromagnetic Field Theory",
     "subject": "Physics"
   },
   {
     "topic_id": "T0021",
     "course_id": "CR0006",
-    "topic_name": "Digital Logic",
+    "topic_name": "Analog Integrated Circuits",
     "subject": "Electronics"
   },
   {
     "topic_id": "T0022",
     "course_id": "CR0006",
-    "topic_name": "Semiconductor Devices",
+    "topic_name": "Digital Signal Processing",
     "subject": "Electronics"
   },
   {
     "topic_id": "T0023",
     "course_id": "CR0006",
-    "topic_name": "Microprocessors",
+    "topic_name": "Microprocessors and Microcontroller Interfacing",
     "subject": "Electronics"
   },
   {
     "topic_id": "T0024",
     "course_id": "CR0006",
-    "topic_name": "Circuit Design",
+    "topic_name": "VLSI Design and Fabrication",
     "subject": "Electronics"
   },
   {
     "topic_id": "T0025",
     "course_id": "CR0007",
-    "topic_name": "Engineering Mechanics",
+    "topic_name": "Engineering Thermodynamics and Heat Transfer",
     "subject": "Mechanical Engineering"
   },
   {
     "topic_id": "T0026",
     "course_id": "CR0007",
-    "topic_name": "Thermodynamics",
+    "topic_name": "Kinematics and Dynamics of Machinery",
     "subject": "Mechanical Engineering"
   },
   {
     "topic_id": "T0027",
     "course_id": "CR0007",
-    "topic_name": "Manufacturing Processes",
+    "topic_name": "Fluid Mechanics and Hydraulic Machines",
     "subject": "Mechanical Engineering"
   },
   {
     "topic_id": "T0028",
     "course_id": "CR0007",
-    "topic_name": "Machine Design",
+    "topic_name": "Manufacturing Processes and CNC Machining",
     "subject": "Mechanical Engineering"
   },
   {
     "topic_id": "T0029",
     "course_id": "CR0008",
-    "topic_name": "Structural Analysis",
+    "topic_name": "Structural Analysis and Reinforced Concrete Design",
     "subject": "Civil Engineering"
   },
   {
     "topic_id": "T0030",
     "course_id": "CR0008",
-    "topic_name": "Building Materials",
+    "topic_name": "Geotechnical and Foundation Engineering",
     "subject": "Civil Engineering"
   },
   {
     "topic_id": "T0031",
     "course_id": "CR0008",
-    "topic_name": "Surveying",
+    "topic_name": "Environmental and Wastewater Engineering",
     "subject": "Civil Engineering"
   },
   {
     "topic_id": "T0032",
     "course_id": "CR0008",
-    "topic_name": "Concrete Technology",
+    "topic_name": "Surveying and Transportation Infrastructure",
     "subject": "Civil Engineering"
   }
 ]
