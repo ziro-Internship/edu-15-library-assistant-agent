@@ -1,7 +1,33 @@
+
 import json
+import sqlite3
+
+import pytest
 
 from app.tools.example_tool import lookup_record, send_message
+from app.tools import library_tools
+from app.tools.database import build_database, get_connection
 
+
+@pytest.fixture
+def library_db(tmp_path):
+    """Create a temporary database for library tool tests."""
+    db_path = tmp_path / "test_library.db"
+    build_database(db_path=db_path)
+    return db_path
+
+
+@pytest.fixture
+def use_test_database(monkeypatch, library_db):
+    """Make library tools use the temporary test database."""
+    monkeypatch.setattr(
+        library_tools,
+        "get_connection",
+        lambda: get_connection(library_db),
+    )
+
+
+# Existing tests
 
 def test_lookup_finds_by_city():
     hits = json.loads(lookup_record.invoke({"query": "Hyderabad"}))
@@ -16,3 +42,84 @@ def test_lookup_empty_query_returns_nothing():
 
 def test_send_message_is_demo_only():
     assert "(demo)" in send_message.invoke({"to": "Ravi", "text": "hello"})
+
+
+# Day 6: Catalogue search tests
+
+def test_search_catalogue_finds_existing_title(use_test_database, library_db):
+    with sqlite3.connect(library_db) as conn:
+        title = conn.execute(
+            "SELECT title FROM books LIMIT 1"
+        ).fetchone()[0]
+
+    result = json.loads(
+        library_tools.search_catalogue.invoke({"query": title})
+    )
+
+    assert result
+    assert any(book["title"] == title for book in result)
+    assert "available_copies" in result[0]
+    assert "total_copies" in result[0]
+
+
+def test_search_catalogue_missing_book_returns_friendly_message(
+    use_test_database,
+):
+    result = library_tools.search_catalogue.invoke(
+        {"query": "Nonexistent Book XYZ 98765"}
+    )
+
+    assert "No books found" in result
+
+
+def test_search_catalogue_empty_query_returns_friendly_message(
+    use_test_database,
+):
+    result = library_tools.search_catalogue.invoke({"query": "  "})
+
+    assert "Please enter" in result
+
+
+# Day 6: Member loan tests
+
+def test_get_member_loans_returns_current_loans(use_test_database, library_db):
+    with sqlite3.connect(library_db) as conn:
+        row = conn.execute(
+            """
+            SELECT student_id
+            FROM borrow_records
+            WHERE status IN ('issued', 'overdue')
+              AND return_date IS NULL
+            LIMIT 1
+            """
+        ).fetchone()
+
+    assert row is not None, "Expected at least one active loan in test data"
+
+    result = json.loads(
+        library_tools.get_member_loans.invoke({"member_id": row[0]})
+    )
+
+    assert result["member_id"] == row[0]
+    assert result["loans"]
+    assert "title" in result["loans"][0]
+    assert "due_date" in result["loans"][0]
+    assert result["loans"][0]["hold_status"] == "not tracked"
+
+
+def test_get_member_loans_invalid_id_returns_friendly_message(
+    use_test_database,
+):
+    result = library_tools.get_member_loans.invoke(
+        {"member_id": "INVALID999"}
+    )
+
+    assert "No member found" in result
+
+
+def test_get_member_loans_empty_id_returns_friendly_message(
+    use_test_database,
+):
+    result = library_tools.get_member_loans.invoke({"member_id": "  "})
+
+    assert "Please provide" in result
