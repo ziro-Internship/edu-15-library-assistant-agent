@@ -25,6 +25,7 @@ class OfflineLLM:
 
         last = messages[-1]
 
+        # Return tool results to the user.
         if isinstance(last, ToolMessage):
             return AIMessage(
                 content=f"Here is what I found: {last.content}"
@@ -33,6 +34,22 @@ class OfflineLLM:
         text = last.content if isinstance(last, HumanMessage) else ""
         text = text if isinstance(text, str) else str(text)
 
+        # Handle library policy and document questions.
+        policy_question = re.search(
+            r"\b(borrow|borrowed|books|book|library|"
+            r"membership|member|fine|fines|overdue|"
+            r"renewal|renew|lost|damaged|rules|policy)\b",
+            text,
+            re.I,
+        )
+
+        if policy_question:
+            return _call(
+                "search_documents",
+                {"query": text},
+            )
+
+        # Handle catalogue and record lookup.
         found = re.search(
             r"(?:find|look ?up|search)\s+(.+)",
             text,
@@ -45,6 +62,7 @@ class OfflineLLM:
                 {"query": found.group(1).strip(" .?!")},
             )
 
+        # Handle messaging requests.
         sent = re.search(
             r"(?:send|message)\s+(\w+)\s*[:,-]\s*(.+)",
             text,
@@ -62,8 +80,9 @@ class OfflineLLM:
 
         return AIMessage(
             content=(
-                "I can look up records ('find <name or city>') "
-                "or send a message ('send <name>: <text>')."
+                "I can look up records ('find <name or city>'), "
+                "search library policies, or send a message "
+                "('send <name>: <text>')."
             )
         )
 

@@ -1,6 +1,8 @@
 
 """Document retrieval tools for the Library Assistant Agent."""
 
+import re
+
 DOCUMENTS = {
     "library_rules": """
     Library Rules:
@@ -36,7 +38,8 @@ def get_document(document_name: str) -> dict:
             "error": "Document name is required."
         }
 
-    document = DOCUMENTS.get(document_name.strip().lower())
+    name = document_name.strip().lower()
+    document = DOCUMENTS.get(name)
 
     if document is None:
         return {
@@ -46,6 +49,80 @@ def get_document(document_name: str) -> dict:
 
     return {
         "success": True,
-        "document_name": document_name.strip().lower(),
+        "document_name": name,
         "content": document.strip()
+    }
+
+
+def _normalize_words(text: str) -> set[str]:
+    """Normalize words for simple keyword matching."""
+
+    words = re.findall(r"[a-z]+", text.lower())
+
+    stopwords = {
+        "the", "is", "a", "an", "and", "or", "to",
+        "of", "in", "on", "for", "can", "i", "my",
+        "how", "what", "when", "where", "who",
+        "do", "does", "me", "we", "are", "be",
+        "if", "it", "this", "that", "you"
+    }
+
+    normalized = set()
+
+    for word in words:
+        if word in stopwords:
+            continue
+
+        if word.endswith("ing") and len(word) > 5:
+            word = word[:-3]
+        elif word.endswith("ed") and len(word) > 4:
+            word = word[:-2]
+        elif word.endswith("s") and len(word) > 3:
+            word = word[:-1]
+
+        normalized.add(word)
+
+    return normalized
+
+
+def search_documents(query: str) -> dict:
+    """Search library documents using keyword relevance."""
+
+    if not query or not query.strip():
+        return {
+            "success": False,
+            "error": "Search query is required."
+        }
+
+    query_words = _normalize_words(query)
+
+    results = []
+
+    for name, content in DOCUMENTS.items():
+        document_words = _normalize_words(name + " " + content)
+
+        matched_words = query_words.intersection(document_words)
+        score = len(matched_words)
+
+        if score > 0:
+            results.append({
+                "document_name": name,
+                "relevance_score": score,
+                "content": content.strip()
+            })
+
+    results.sort(
+        key=lambda item: item["relevance_score"],
+        reverse=True
+    )
+
+    if not results:
+        return {
+            "success": False,
+            "error": "No relevant library documents found."
+        }
+
+    return {
+        "success": True,
+        "results": results[:3]
     }

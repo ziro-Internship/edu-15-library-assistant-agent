@@ -1,3 +1,4 @@
+
 from langchain_core.messages import HumanMessage
 
 from app.graph import build_graph
@@ -52,3 +53,75 @@ def test_plain_question_gets_an_answer():
 
     assert out["messages"][-1].content
     assert not out.get("pending_action")
+
+
+def test_policy_question_uses_document_search():
+    graph = build_graph(OfflineLLM())
+
+    out = run(
+        graph,
+        "t5",
+        "How many books can I borrow?",
+    )
+
+    assert "Here is what I found" in out["messages"][-1].content
+    assert "3 books" in out["messages"][-1].content
+
+
+def test_conversation_memory_persists_between_turns():
+    graph = build_graph(OfflineLLM())
+    config = {"configurable": {"thread_id": "memory-test"}}
+
+    run(graph, "memory-test", "hello")
+
+    run(
+        graph,
+        "memory-test",
+        "How many books can I borrow?",
+    )
+
+    state = graph.get_state(config)
+    messages = state.values["messages"]
+
+    human_messages = [
+        message
+        for message in messages
+        if isinstance(message, HumanMessage)
+    ]
+
+    assert len(human_messages) == 2
+    assert human_messages[0].content == "hello"
+    assert human_messages[1].content == "How many books can I borrow?"
+
+
+def test_conversation_threads_are_isolated():
+    graph = build_graph(OfflineLLM())
+
+    run(graph, "student-a", "hello")
+    run(graph, "student-b", "find Hyderabad")
+
+    state_a = graph.get_state(
+        {"configurable": {"thread_id": "student-a"}}
+    )
+    state_b = graph.get_state(
+        {"configurable": {"thread_id": "student-b"}}
+    )
+
+    messages_a = state_a.values["messages"]
+    messages_b = state_b.values["messages"]
+
+    human_messages_a = [
+        message for message in messages_a
+        if isinstance(message, HumanMessage)
+    ]
+
+    human_messages_b = [
+        message for message in messages_b
+        if isinstance(message, HumanMessage)
+    ]
+
+    assert len(human_messages_a) == 1
+    assert len(human_messages_b) == 1
+
+    assert human_messages_a[0].content == "hello"
+    assert human_messages_b[0].content == "find Hyderabad"
