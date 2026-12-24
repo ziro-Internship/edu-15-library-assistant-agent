@@ -1,5 +1,9 @@
 
-from langchain_core.messages import HumanMessage
+from langchain_core.messages import (
+    AIMessage,
+    HumanMessage,
+    ToolMessage,
+)
 
 from app.graph import build_graph
 from app.llm import OfflineLLM
@@ -10,6 +14,34 @@ def run(graph, thread, text):
         {"messages": [HumanMessage(content=text)]},
         {"configurable": {"thread_id": thread}},
     )
+
+
+class PaymentApprovalLLM:
+    """Fake LLM that requests a payment tool call for approval testing."""
+
+    def bind_tools(self, tools):
+        return self
+
+    def invoke(self, messages):
+        # After the payment tool executes, return a final response.
+        if any(isinstance(message, ToolMessage) for message in messages):
+            return AIMessage(content="Payment tool execution completed.")
+
+        # Initially request a payment.
+        return AIMessage(
+            content="",
+            tool_calls=[
+                {
+                    "name": "process_payment",
+                    "args": {
+                        "member_id": "MEM001",
+                        "amount": 25.0,
+                    },
+                    "id": "payment-call-1",
+                    "type": "tool_call",
+                }
+            ],
+        )
 
 
 def test_lookup_runs_end_to_end():
@@ -24,7 +56,8 @@ def test_risky_tool_waits_for_approval():
 
     out = run(graph, "t2", "send Ravi: your order is ready")
 
-    assert out["pending_action"]["name"] == "send_message"
+    assert out["pending_action"]["actions"][0]["name"] == "send_message"
+    assert out["pending_action"]["actions"][0]["requires_approval"] is True
     assert out["approved"] is False
 
 
@@ -125,3 +158,63 @@ def test_conversation_threads_are_isolated():
 
     assert human_messages_a[0].content == "hello"
     assert human_messages_b[0].content == "find Hyderabad"
+
+
+def test_payment_waits_for_approval_before_execution():
+    graph = build_graph(llm=PaymentApprovalLLM())
+
+    config = {
+        "configurable": {
+            "thread_id": "payment-approval-test"
+        }
+    }
+
+    # Request payment.
+    out = graph.invoke(
+        {
+            "messages": [
+                HumanMessage(content="Pay fine for MEM001")
+            ]
+        },
+        config,
+    )
+
+    # Verify that approval is required.
+    assert out["pending_action"] is not None
+    assert out["pending_action"]["actions"][0]["name"] == "process_payment"
+    assert (
+        out["pending_action"]["actions"][0]["requires_approval"]
+        is True
+    )
+
+    # Payment must not execute before approval.
+    assert not any(
+        isinstance(message, ToolMessage)
+        for message in out["messages"]
+    )
+
+    # Approve the pending payment.
+    graph.update_state(
+        config,
+        {
+            "approved": True,
+            "pending_action": None,
+        },
+        as_node="agent",
+    )
+
+    # Resume graph execution.
+    out = graph.invoke(None, config)
+
+    # Verify payment tool executed after approval.
+    payment_results = [
+        message
+        for message in out["messages"]
+        if isinstance(message, ToolMessage)
+        and message.name == "process_payment"
+    ]
+
+    assert len(payment_results) == 1
+    assert not out.get("pending_action")
+    assert out["approved"] is False
+    assert out["messages"][-1].content == "Payment tool execution completed."

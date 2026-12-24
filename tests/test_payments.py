@@ -1,4 +1,3 @@
-
 from app.tools.payments import process_payment
 
 
@@ -35,3 +34,30 @@ def test_payment_transaction_id():
     result = process_payment("MEM001", 100)
 
     assert result["transaction_id"].startswith("TXN-MEM001-")
+
+
+def test_payment_rejects_nan():
+    result = process_payment("MEM001", float("nan"))
+    assert result["success"] is False
+
+
+def test_payment_rejects_infinity():
+    result = process_payment("MEM001", float("inf"))
+    assert result["success"] is False
+
+
+def test_payment_rejects_boolean_amount():
+    result = process_payment("MEM001", True)
+    assert result["success"] is False
+
+
+def test_payment_rejects_amount_rounding_to_zero():
+    result = process_payment("MEM001", 0.001)
+    assert result["success"] is False
+
+
+def test_payment_rejects_extremely_large_integer():
+    result = process_payment("MEM001", 10**10000)
+
+    assert result["success"] is False
+    assert "finite number" in result["error"]

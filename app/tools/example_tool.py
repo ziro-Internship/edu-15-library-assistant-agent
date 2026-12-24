@@ -1,8 +1,6 @@
-"""Two example tools. Replace them with your agent's real tools.
 
-- lookup_record: a safe, read-only tool (searches the synthetic data in data/sample.json).
-- send_message: a risky tool (it would contact a person), so the graph asks a human first.
-"""
+"""Example tools for the Library Assistant Agent."""
+
 import json
 from pathlib import Path
 
@@ -19,16 +17,41 @@ def _records() -> list[dict]:
 
 @tool
 def lookup_record(query: str) -> str:
-    """Find records whose name or city contains the query. Returns at most 5 matches as JSON."""
-    q = query.strip().lower()
-    if not q:
+    """Find records whose name or city contains the query."""
+
+    if not isinstance(query, str) or not query.strip():
         return "[]"
-    hits = [r for r in _records() if q in r.get("name", "").lower() or q in r.get("city", "").lower()]
+
+    q = query.strip().lower()
+
+    hits = [
+        record
+        for record in _records()
+        if q in record.get("name", "").lower()
+        or q in record.get("city", "").lower()
+    ]
+
     return json.dumps(hits[:5], ensure_ascii=False)
 
 
 @tool
 def send_message(to: str, text: str) -> str:
-    """Send a message to a person. Needs human approval before it runs."""
-    # Day 12: connect a real channel here (WhatsApp test number, Telegram, email...).
-    return f"(demo) message to {to}: {text}"
+    """Send a message. Requires human approval before execution."""
+
+    if not isinstance(to, str) or not to.strip():
+        return "Error: recipient is required."
+
+    if not isinstance(text, str) or not text.strip():
+        return "Error: message cannot be empty."
+
+    recipient = to.strip()
+    message = text.strip()
+
+    if len(recipient) > 100:
+        return "Error: recipient is too long."
+
+    if len(message) > 2000:
+        return "Error: message cannot exceed 2000 characters."
+
+    # Demo action. The graph must obtain approval before this executes.
+    return f"(demo) message to {recipient}: {message}"

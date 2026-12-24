@@ -1,15 +1,9 @@
 
-"""The agent graph (Days 5, 9-11).
+"""The Library Assistant Agent graph."""
 
-    START -> agent -> (tool call?) -> approval -> tools -> agent -> ... -> END
-
-- agent:    the LLM reads the chat and either answers or asks for a tool.
-- approval: risky tools (NEEDS_APPROVAL) stop here until state["approved"] is True.
-- tools:    runs the tool and gives the result back to the agent.
-"""
 from pathlib import Path
 
-from langchain_core.messages import AIMessage, SystemMessage
+from langchain_core.messages import AIMessage, SystemMessage, ToolMessage
 from langgraph.checkpoint.memory import MemorySaver
 from langgraph.graph import END, START, StateGraph
 from langgraph.prebuilt import ToolNode
@@ -29,7 +23,10 @@ def build_graph(llm=None, checkpointer=None):
 
     def agent(state: AgentState):
         reply = model.invoke(
-            [SystemMessage(content=SYSTEM_PROMPT), *state["messages"]]
+            [
+                SystemMessage(content=SYSTEM_PROMPT),
+                *state["messages"],
+            ]
         )
         return {"messages": [reply]}
 
@@ -42,15 +39,36 @@ def build_graph(llm=None, checkpointer=None):
         return END
 
     def approval(state: AgentState):
-        calls = state["messages"][-1].tool_calls
+        last = state["messages"][-1]
+        calls = last.tool_calls
+
         risky = [
             call for call in calls
             if call["name"] in NEEDS_APPROVAL
         ]
 
-        if risky and not state.get("approved"):
+        if risky and not state.get("approved", False):
+            pending = {
+                "name": "approval_required",
+                "actions": [
+                    {
+                        "name": call["name"],
+                        "args": call["args"],
+                        "id": call["id"],
+                        "requires_approval": (
+                            call["name"] in NEEDS_APPROVAL
+                        ),
+                    }
+                    for call in calls
+                ],
+                "message": (
+                    "Human approval is required. Approving will "
+                    "execute all listed actions."
+                ),
+            }
+
             return {
-                "pending_action": risky[0],
+                "pending_action": pending,
                 "approved": False,
             }
 
@@ -60,7 +78,10 @@ def build_graph(llm=None, checkpointer=None):
         }
 
     def after_approval(state: AgentState):
-        return END if state.get("pending_action") else "tools"
+        if state.get("pending_action"):
+            return END
+
+        return "tools"
 
     graph = StateGraph(AgentState)
 
@@ -84,7 +105,9 @@ def build_graph(llm=None, checkpointer=None):
 
     graph.add_edge("tools", "agent")
 
-    return graph.compile(checkpointer=checkpointer or MemorySaver())
+    return graph.compile(
+        checkpointer=checkpointer or MemorySaver()
+    )
 
 
 if __name__ == "__main__":
@@ -96,30 +119,76 @@ if __name__ == "__main__":
     graph = build_graph()
     config = {"configurable": {"thread_id": "cli"}}
 
-    print("Type a message (Ctrl+C to stop).")
+    print("Library Assistant started. Type 'exit' to stop.")
 
     while True:
+        user_input = input("\n> ").strip()
+
+        if user_input.lower() in {"exit", "quit"}:
+            break
+
+        if not user_input:
+            continue
+
         out = graph.invoke(
-            {"messages": [HumanMessage(content=input("> "))]},
+            {"messages": [HumanMessage(content=user_input)]},
             config,
         )
 
-        if out.get("pending_action"):
-            print(f"Needs your approval: {out['pending_action']}")
+        pending = out.get("pending_action")
 
-            if input("Approve? (y/n) ").strip().lower() == "y":
+        if pending:
+            print("\nApproval required:")
+            print(pending["message"])
+
+            for action in pending["actions"]:
+                print(f"\nAction: {action['name']}")
+                print(f"Arguments: {action['args']}")
+                print(
+                    f"Requires approval: "
+                    f"{action['requires_approval']}"
+                )
+
+            answer = input("\nApprove all listed actions? (y/n): ")
+            approved = answer.strip().lower() == "y"
+
+            if approved:
                 graph.update_state(
                     config,
-                    {"approved": True},
+                    {
+                        "approved": True,
+                        "pending_action": None,
+                    },
                     as_node="agent",
                 )
+
                 out = graph.invoke(None, config)
+
             else:
+                state = graph.get_state(config)
+                last = state.values["messages"][-1]
+
+                cancelled_messages = [
+                    ToolMessage(
+                        content=(
+                            "Action cancelled by the user. "
+                            "It was not executed."
+                        ),
+                        tool_call_id=call["id"],
+                    )
+                    for call in last.tool_calls
+                ]
+
                 graph.update_state(
                     config,
-                    {"pending_action": None, "approved": False},
+                    {
+                        "messages": cancelled_messages,
+                        "pending_action": None,
+                        "approved": False,
+                    },
                 )
-                print("Okay, cancelled.")
+
+                print("Action cancelled. Nothing was executed.")
                 continue
 
         print(out["messages"][-1].content)
