@@ -1,0 +1,200 @@
+"""Telegram channel adapter using the Telegram Bot API."""
+
+import os
+import time
+
+import httpx
+from dotenv import load_dotenv
+
+from app.api import graph
+from app.channels.service import (
+    PendingActionError,
+    NoPendingActionError,
+    chat_with_agent,
+    approve_action,
+)
+
+
+load_dotenv()
+
+TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
+API_URL = f"https://api.telegram.org/bot{TOKEN}" if TOKEN else None
+
+
+def telegram_request(client, method, payload=None):
+    """Send a request to the Telegram Bot API."""
+    response = client.post(
+        f"{API_URL}/{method}",
+        json=payload or {},
+    )
+    response.raise_for_status()
+
+    result = response.json()
+
+    if not result.get("ok"):
+        raise RuntimeError(
+            f"Telegram API error: {result.get('description', 'Unknown error')}"
+        )
+
+    return result["result"]
+
+
+def send_message(client, chat_id, text):
+    """Send a text reply to a Telegram chat."""
+    # Telegram limits message text to 4096 characters.
+    for start in range(0, len(text), 4000):
+        telegram_request(
+            client,
+            "sendMessage",
+            {
+                "chat_id": chat_id,
+                "text": text[start:start + 4000],
+            },
+        )
+
+
+def handle_update(client, update):
+    """Process one incoming Telegram update."""
+    message = update.get("message")
+
+    if not message:
+        return
+
+    chat = message.get("chat", {})
+    chat_id = chat.get("id")
+    sender = message.get("from", {})
+    user_id = sender.get("id")
+
+    if not chat_id or not user_id:
+        return
+
+    if chat.get("type") != "private":
+        send_message(
+            client,
+            chat_id,
+            "Please message me privately to use the Library Assistant.",
+        )
+        return
+
+    text = message.get("text", "")
+
+    if not text.strip():
+        send_message(
+            client,
+            chat_id,
+            "Please send a text message.",
+        )
+        return
+
+    command = text.strip().split(maxsplit=1)[0].split("@")[0].lower()
+
+    if command == "/start":
+        send_message(
+            client,
+            chat_id,
+            "Welcome to the Library Assistant! Send me a message "
+            "to ask about library services.\n\n"
+            "Use /help to see available commands.",
+        )
+        return
+
+    if command == "/help":
+        send_message(
+            client,
+            chat_id,
+            "Available commands:\n"
+            "/start - Start the assistant\n"
+            "/help - Show this help message\n"
+            "/approve - Approve a pending action\n"
+            "/reject - Reject a pending action\n\n"
+            "You can also send a normal text message to chat.",
+        )
+        return
+
+    # Separate conversations by Telegram chat and sender.
+    thread_id = f"telegram:{chat_id}:{user_id}"
+
+    if command == "/approve":
+        try:
+            result = approve_action(graph, thread_id, True)
+            send_message(client, chat_id, result["reply"])
+        except NoPendingActionError as exc:
+            send_message(client, chat_id, str(exc))
+        return
+
+    if command == "/reject":
+        try:
+            result = approve_action(graph, thread_id, False)
+            send_message(client, chat_id, result["reply"])
+        except NoPendingActionError as exc:
+            send_message(client, chat_id, str(exc))
+        return
+
+    try:
+        result = chat_with_agent(graph, thread_id, text)
+        send_message(client, chat_id, result["reply"])
+
+        if result.get("pending_action"):
+            send_message(
+                client,
+                chat_id,
+                "This action needs your approval before it can execute.\n"
+                "Use /approve to approve or /reject to cancel.",
+            )
+
+    except PendingActionError as exc:
+        send_message(client, chat_id, str(exc))
+
+
+def main():
+    """Start the Telegram long-polling loop."""
+    if not TOKEN:
+        raise RuntimeError(
+            "TELEGRAM_BOT_TOKEN is missing. Add it to your .env file."
+        )
+
+    offset = None
+    timeout = httpx.Timeout(40.0)
+
+    print("Telegram bot is running. Press Ctrl+C to stop.")
+
+    with httpx.Client(timeout=timeout) as client:
+        # Verify the bot token before starting polling.
+        bot = telegram_request(client, "getMe")
+        print(f"Connected as @{bot['username']}")
+
+        while True:
+            payload = {"timeout": 30}
+
+            if offset is not None:
+                payload["offset"] = offset
+
+            try:
+                updates = telegram_request(
+                    client,
+                    "getUpdates",
+                    payload,
+                )
+
+                for update in updates:
+                    try:
+                        handle_update(client, update)
+                        offset = update["update_id"] + 1
+                    except Exception as exc:
+                        print(
+                            f"Could not process update "
+                            f"{update['update_id']}: {type(exc).__name__}"
+                        )
+                        time.sleep(3)
+                        break
+
+            except httpx.HTTPError as exc:
+                print(f"Telegram connection error: {type(exc).__name__}")
+                time.sleep(3)
+            except RuntimeError as exc:
+                print(f"Telegram API error: {exc}")
+                time.sleep(3)
+
+
+if __name__ == "__main__":
+    main()

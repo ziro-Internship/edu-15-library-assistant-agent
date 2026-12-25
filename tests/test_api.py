@@ -133,3 +133,14 @@ def test_reject_pending_action_without_executing(monkeypatch):
 
     assert state.values["pending_action"] is None
     assert state.values["approved"] is False
+
+
+def test_web_chat_page():
+    response = client.get("/")
+
+    assert response.status_code == 200
+    assert "text/html" in response.headers["content-type"]
+    assert "Library Assistant" in response.text
+    assert 'id="chat-form"' in response.text
+    assert 'id="approve"' in response.text
+    assert 'id="reject"' in response.text
