@@ -1,8 +1,10 @@
 
 """The Library Assistant Agent graph."""
 
+import time
 from pathlib import Path
 
+import httpx
 from langchain_core.messages import AIMessage, SystemMessage, ToolMessage
 from langgraph.checkpoint.memory import MemorySaver
 from langgraph.graph import END, START, StateGraph
@@ -18,16 +20,56 @@ SYSTEM_PROMPT = (
 ).read_text(encoding="utf-8")
 
 
+def invoke_with_retry(
+    model,
+    messages,
+    max_attempts: int = 3,
+    base_delay: float = 0.25,
+):
+    """Retry model invocation after temporary network failures."""
+
+    if not isinstance(max_attempts, int) or isinstance(max_attempts, bool):
+        raise ValueError("max_attempts must be a positive integer.")
+
+    if max_attempts < 1:
+        raise ValueError("max_attempts must be a positive integer.")
+
+    if (
+        not isinstance(base_delay, (int, float))
+        or isinstance(base_delay, bool)
+        or base_delay < 0
+    ):
+        raise ValueError("base_delay must be a non-negative number.")
+
+    retryable_errors = (
+        httpx.TransportError,
+        TimeoutError,
+        ConnectionError,
+    )
+
+    for attempt in range(max_attempts):
+        try:
+            return model.invoke(messages)
+
+        except retryable_errors:
+            if attempt == max_attempts - 1:
+                raise
+
+            delay = base_delay * (2 ** attempt)
+            time.sleep(delay)
+
+
 def build_graph(llm=None, checkpointer=None):
     model = (llm or get_llm()).bind_tools(TOOLS)
 
     def agent(state: AgentState):
-        reply = model.invoke(
-            [
-                SystemMessage(content=SYSTEM_PROMPT),
-                *state["messages"],
-            ]
-        )
+        messages = [
+            SystemMessage(content=SYSTEM_PROMPT),
+            *state["messages"],
+        ]
+
+        reply = invoke_with_retry(model, messages)
+
         return {"messages": [reply]}
 
     def after_agent(state: AgentState):

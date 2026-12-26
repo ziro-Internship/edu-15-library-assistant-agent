@@ -2,21 +2,24 @@
 """Library catalogue and member-loan lookup tools."""
 
 import json
+import logging
 
 from langchain_core.tools import tool
 
 from app.tools.database import get_connection
 
 
+logger = logging.getLogger(__name__)
+
+
 @tool
 def search_catalogue(query: str) -> str:
     """Search books by title, author, or subject and return availability."""
 
+    if not isinstance(query, str) or not query.strip():
+        return "Please enter a valid book title, author, or subject to search."
+
     query = query.strip()
-
-    if not query:
-        return "Please enter a book title, author, or subject to search."
-
     search_term = f"%{query}%"
 
     try:
@@ -49,10 +52,10 @@ def search_catalogue(query: str) -> str:
             return f"No books found matching '{query}'."
 
         results = [dict(row) for row in rows]
-
         return json.dumps(results, ensure_ascii=False)
 
     except Exception:
+        logger.exception("Catalogue search failed.")
         return "Sorry, I couldn't search the book catalogue right now."
 
 
@@ -60,10 +63,10 @@ def search_catalogue(query: str) -> str:
 def get_member_loans(member_id: str) -> str:
     """Find a member's currently issued and overdue books with due dates."""
 
-    member_id = member_id.strip()
-
-    if not member_id:
+    if not isinstance(member_id, str) or not member_id.strip():
         return "Please provide a valid member ID."
+
+    member_id = member_id.strip()
 
     try:
         with get_connection() as conn:
@@ -107,4 +110,5 @@ def get_member_loans(member_id: str) -> str:
         return json.dumps(result, ensure_ascii=False)
 
     except Exception:
+        logger.exception("Member loan lookup failed.")
         return "Sorry, I couldn't retrieve the member's loans right now."

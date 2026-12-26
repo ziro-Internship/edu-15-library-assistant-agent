@@ -1,4 +1,6 @@
 
+"""Tests for library database and tool functionality."""
+
 import json
 import sqlite3
 
@@ -27,7 +29,7 @@ def use_test_database(monkeypatch, library_db):
     )
 
 
-# Existing tests
+# Existing example tool tests
 
 def test_lookup_finds_by_city():
     hits = json.loads(lookup_record.invoke({"query": "Hyderabad"}))
@@ -123,3 +125,53 @@ def test_get_member_loans_empty_id_returns_friendly_message(
     result = library_tools.get_member_loans.invoke({"member_id": "  "})
 
     assert "Please provide" in result
+
+
+# Day 13: Invalid input and database failure tests
+
+def test_search_catalogue_non_string_query_returns_friendly_message():
+    result = library_tools.search_catalogue.func(123)
+
+    assert "valid book title" in result.lower()
+
+
+def test_get_member_loans_non_string_id_returns_friendly_message():
+    result = library_tools.get_member_loans.func(123)
+
+    assert "valid member ID" in result
+
+
+def test_search_catalogue_database_failure_returns_safe_message(
+    monkeypatch,
+    caplog,
+):
+    def failing_connection():
+        raise sqlite3.OperationalError("Database unavailable")
+
+    monkeypatch.setattr(library_tools, "get_connection", failing_connection)
+
+    with caplog.at_level("ERROR"):
+        result = library_tools.search_catalogue.invoke(
+            {"query": "Python"}
+        )
+
+    assert "couldn't search" in result
+    assert "Catalogue search failed" in caplog.text
+
+
+def test_get_member_loans_database_failure_returns_safe_message(
+    monkeypatch,
+    caplog,
+):
+    def failing_connection():
+        raise sqlite3.OperationalError("Database unavailable")
+
+    monkeypatch.setattr(library_tools, "get_connection", failing_connection)
+
+    with caplog.at_level("ERROR"):
+        result = library_tools.get_member_loans.invoke(
+            {"member_id": "STU001"}
+        )
+
+    assert "couldn't retrieve" in result
+    assert "Member loan lookup failed" in caplog.text

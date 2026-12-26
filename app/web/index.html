@@ -83,14 +83,28 @@
 
         .sidebar {
             width: 270px;
+            min-width: 270px;
             flex-shrink: 0;
             background: var(--sidebar);
             color: #ffffff;
             display: flex;
             flex-direction: column;
             padding: 22px 16px;
-            transition: transform 0.25s ease;
+            overflow: hidden;
+            transition: width 0.25s ease,
+                min-width 0.25s ease,
+                padding 0.25s ease,
+                transform 0.25s ease;
             z-index: 20;
+        }
+
+        /* Desktop collapse */
+
+        .sidebar.collapsed {
+            width: 0;
+            min-width: 0;
+            padding-left: 0;
+            padding-right: 0;
         }
 
         .brand {
@@ -98,11 +112,13 @@
             align-items: center;
             gap: 12px;
             padding: 4px 8px 28px;
+            white-space: nowrap;
         }
 
         .brand-icon {
             width: 42px;
             height: 42px;
+            flex-shrink: 0;
             border-radius: 13px;
             background: linear-gradient(135deg, #7195ff, #4169e1);
             display: grid;
@@ -124,6 +140,7 @@
 
         .new-chat {
             width: 100%;
+            flex-shrink: 0;
             padding: 12px 14px;
             border: 1px solid #40516e;
             border-radius: 10px;
@@ -135,6 +152,7 @@
             display: flex;
             gap: 10px;
             align-items: center;
+            white-space: nowrap;
         }
 
         .new-chat:hover {
@@ -148,10 +166,12 @@
             letter-spacing: 1.3px;
             margin: 30px 9px 12px;
             text-transform: uppercase;
+            white-space: nowrap;
         }
 
         .history {
             flex: 1;
+            min-height: 0;
             overflow-y: auto;
         }
 
@@ -191,16 +211,19 @@
         }
 
         .sidebar-footer {
+            flex-shrink: 0;
             border-top: 1px solid #2a3851;
             padding: 16px 8px 0;
             display: flex;
             align-items: center;
             gap: 10px;
+            white-space: nowrap;
         }
 
         .profile-avatar {
             width: 34px;
             height: 34px;
+            flex-shrink: 0;
             border-radius: 50%;
             display: grid;
             place-items: center;
@@ -626,9 +649,33 @@
             margin: 10px 0 15px;
         }
 
+        .approval-action {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 11px;
+            margin: 10px 0;
+            font-size: 12px;
+            overflow-wrap: anywhere;
+        }
+
+        .approval-action strong {
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        .approval-action pre {
+            white-space: pre-wrap;
+            word-break: break-word;
+            margin: 5px 0 0;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
         .approval-actions {
             display: flex;
             gap: 9px;
+            margin-top: 15px;
         }
 
         .approve-button,
@@ -761,7 +808,16 @@
                 inset: 0 auto 0 0;
                 height: 100%;
                 width: 275px;
+                min-width: 275px;
+                padding: 22px 16px;
                 transform: translateX(-100%);
+                transition: transform 0.25s ease;
+            }
+
+            .sidebar.collapsed {
+                width: 275px;
+                min-width: 275px;
+                padding: 22px 16px;
             }
 
             .sidebar.open {
@@ -1274,6 +1330,24 @@
         });
     }
 
+    function closeSidebar() {
+        if (window.matchMedia("(max-width: 760px)").matches) {
+            sidebar.classList.remove("open");
+            overlay.classList.remove("visible");
+        } else {
+            sidebar.classList.add("collapsed");
+        }
+    }
+
+    function toggleSidebar() {
+        if (window.matchMedia("(max-width: 760px)").matches) {
+            sidebar.classList.toggle("open");
+            overlay.classList.toggle("visible");
+        } else {
+            sidebar.classList.toggle("collapsed");
+        }
+    }
+
     function switchConversation(id) {
         if (busy || pendingAction) return;
 
@@ -1352,42 +1426,79 @@
             : 'Send <span>➤</span>';
     }
 
-    function showApproval() {
+    function showApproval(pending) {
         pendingAction = true;
         setBusy(false);
 
-        approvalContainer.innerHTML = `
-            <div class="approval-card">
-                <div class="approval-heading">
-                    <span>⚠️</span>
-                    Human approval required
-                </div>
+        approvalContainer.innerHTML = "";
 
-                <div class="approval-description">
-                    The assistant is waiting for your decision before
-                    continuing with this action. Review the request
-                    in the conversation and choose whether to approve or reject it.
-                </div>
+        const card = document.createElement("div");
+        card.className = "approval-card";
 
-                <div class="approval-actions">
-                    <button class="approve-button" id="approve">
-                        ✓ Approve
-                    </button>
+        const heading = document.createElement("div");
+        heading.className = "approval-heading";
+        heading.textContent = "⚠️ Human approval required";
+        card.appendChild(heading);
 
-                    <button class="reject-button" id="reject">
-                        ✕ Reject
-                    </button>
-                </div>
-            </div>
-        `;
+        const description = document.createElement("div");
+        description.className = "approval-description";
+        description.textContent =
+            pending?.message ||
+            "The assistant is waiting for your decision before continuing.";
+        card.appendChild(description);
 
-        document.getElementById("approve").addEventListener("click", () => {
+        const actions = Array.isArray(pending?.actions)
+            ? pending.actions
+            : [];
+
+        actions.forEach(action => {
+            const actionCard = document.createElement("div");
+            actionCard.className = "approval-action";
+
+            const actionName = document.createElement("strong");
+            actionName.textContent =
+                "Action: " + String(action.name || "Unknown action");
+
+            const args = document.createElement("pre");
+            args.textContent = JSON.stringify(
+                action.args || {},
+                null,
+                2
+            );
+
+            const requirement = document.createElement("div");
+            requirement.textContent = action.requires_approval
+                ? "Approval required"
+                : "No additional approval required";
+
+            actionCard.append(actionName, args, requirement);
+            card.appendChild(actionCard);
+        });
+
+        const buttons = document.createElement("div");
+        buttons.className = "approval-actions";
+
+        const approveButton = document.createElement("button");
+        approveButton.className = "approve-button";
+        approveButton.id = "approve";
+        approveButton.textContent = "✓ Approve";
+
+        const rejectButton = document.createElement("button");
+        rejectButton.className = "reject-button";
+        rejectButton.id = "reject";
+        rejectButton.textContent = "✕ Reject";
+
+        approveButton.addEventListener("click", () => {
             handleApproval(true);
         });
 
-        document.getElementById("reject").addEventListener("click", () => {
+        rejectButton.addEventListener("click", () => {
             handleApproval(false);
         });
+
+        buttons.append(approveButton, rejectButton);
+        card.appendChild(buttons);
+        approvalContainer.appendChild(card);
 
         scrollToBottom();
     }
@@ -1433,6 +1544,7 @@
             }
 
             hideTyping();
+
             updateApproval(Boolean(data.pending_action));
 
             if (data.reply) {
@@ -1440,7 +1552,7 @@
             }
 
             if (data.pending_action) {
-                showApproval();
+                showApproval(data.pending_action);
             }
         } catch (error) {
             hideTyping();
@@ -1497,7 +1609,7 @@
             }
 
             if (data.pending_action) {
-                showApproval();
+                showApproval(data.pending_action);
             }
         } catch (error) {
             hideTyping();
@@ -1511,16 +1623,6 @@
         } finally {
             setBusy(false);
         }
-    }
-
-    function closeSidebar() {
-        sidebar.classList.remove("open");
-        overlay.classList.remove("visible");
-    }
-
-    function toggleSidebar() {
-        sidebar.classList.toggle("open");
-        overlay.classList.toggle("visible");
     }
 
     function applyTheme(theme) {
@@ -1561,6 +1663,15 @@
     themeButton.addEventListener("click", () => {
         const current = document.documentElement.dataset.theme;
         applyTheme(current === "dark" ? "light" : "dark");
+    });
+
+    window.addEventListener("resize", () => {
+        if (window.matchMedia("(max-width: 760px)").matches) {
+            sidebar.classList.remove("collapsed");
+        } else {
+            sidebar.classList.remove("open");
+            overlay.classList.remove("visible");
+        }
     });
 
     applyTheme(

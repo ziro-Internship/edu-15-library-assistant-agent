@@ -126,7 +126,6 @@ def test_reject_pending_action_without_executing(monkeypatch):
     assert rejection_response.json()["pending_action"] is None
     assert "rejected" in rejection_response.json()["reply"].lower()
 
-    # Verify the graph has no unresolved tool call.
     state = test_graph.get_state(
         {"configurable": {"thread_id": "api-reject"}}
     )
@@ -142,5 +141,74 @@ def test_web_chat_page():
     assert "text/html" in response.headers["content-type"]
     assert "Library Assistant" in response.text
     assert 'id="chat-form"' in response.text
-    assert 'id="approve"' in response.text
-    assert 'id="reject"' in response.text
+
+    # Approval buttons are created dynamically by JavaScript.
+    assert 'approveButton.id = "approve"' in response.text
+    assert 'rejectButton.id = "reject"' in response.text
+    assert 'fetch("/approve"' in response.text
+    assert "handleApproval(true)" in response.text
+    assert "handleApproval(false)" in response.text
+
+
+def test_chat_rejects_whitespace_thread_id():
+    response = client.post(
+        "/chat",
+        json={
+            "thread_id": "   ",
+            "message": "hello",
+        },
+    )
+
+    assert response.status_code == 422
+    assert response.json()["detail"] == "Thread ID cannot be empty."
+
+
+def test_approve_rejects_whitespace_thread_id():
+    response = client.post(
+        "/approve",
+        json={
+            "thread_id": "   ",
+            "approve": True,
+        },
+    )
+
+    assert response.status_code == 422
+    assert response.json()["detail"] == "Thread ID cannot be empty."
+
+
+def test_chat_handles_unexpected_error(monkeypatch):
+    def raise_error(*args, **kwargs):
+        raise RuntimeError("Internal test error")
+
+    monkeypatch.setattr(api, "chat_with_agent", raise_error)
+
+    response = client.post(
+        "/chat",
+        json={
+            "thread_id": "api-error",
+            "message": "hello",
+        },
+    )
+
+    assert response.status_code == 500
+    assert "unexpected error" in response.json()["detail"].lower()
+    assert "Internal test error" not in response.json()["detail"]
+
+
+def test_approve_handles_unexpected_error(monkeypatch):
+    def raise_error(*args, **kwargs):
+        raise RuntimeError("Internal test error")
+
+    monkeypatch.setattr(api, "approve_action", raise_error)
+
+    response = client.post(
+        "/approve",
+        json={
+            "thread_id": "api-approve-error",
+            "approve": True,
+        },
+    )
+
+    assert response.status_code == 500
+    assert "could not be processed" in response.json()["detail"].lower()
+    assert "Internal test error" not in response.json()["detail"]

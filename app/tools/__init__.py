@@ -18,8 +18,9 @@ TOOLS = [
     search_documents,
 ]
 
-# Tools that require human approval.
+# Tools that require explicit human approval before execution.
 NEEDS_APPROVAL = {
     "send_message",
     "process_payment",
+    "create_reminder",
 }

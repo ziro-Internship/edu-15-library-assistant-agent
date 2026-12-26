@@ -1,4 +1,6 @@
 
+"""Tests for the agent graph and tool approval workflow."""
+
 from langchain_core.messages import (
     AIMessage,
     HumanMessage,
@@ -23,11 +25,9 @@ class PaymentApprovalLLM:
         return self
 
     def invoke(self, messages):
-        # After the payment tool executes, return a final response.
         if any(isinstance(message, ToolMessage) for message in messages):
             return AIMessage(content="Payment tool execution completed.")
 
-        # Initially request a payment.
         return AIMessage(
             content="",
             tool_calls=[
@@ -38,6 +38,33 @@ class PaymentApprovalLLM:
                         "amount": 25.0,
                     },
                     "id": "payment-call-1",
+                    "type": "tool_call",
+                }
+            ],
+        )
+
+
+class ReminderApprovalLLM:
+    """Fake LLM that requests a reminder tool call for approval testing."""
+
+    def bind_tools(self, tools):
+        return self
+
+    def invoke(self, messages):
+        if any(isinstance(message, ToolMessage) for message in messages):
+            return AIMessage(content="Reminder tool execution completed.")
+
+        return AIMessage(
+            content="",
+            tool_calls=[
+                {
+                    "name": "create_reminder",
+                    "args": {
+                        "member_id": "STU001",
+                        "event": "Return library books",
+                        "due_date": "2026-12-30",
+                    },
+                    "id": "reminder-call-1",
                     "type": "tool_call",
                 }
             ],
@@ -169,7 +196,6 @@ def test_payment_waits_for_approval_before_execution():
         }
     }
 
-    # Request payment.
     out = graph.invoke(
         {
             "messages": [
@@ -179,7 +205,6 @@ def test_payment_waits_for_approval_before_execution():
         config,
     )
 
-    # Verify that approval is required.
     assert out["pending_action"] is not None
     assert out["pending_action"]["actions"][0]["name"] == "process_payment"
     assert (
@@ -187,13 +212,72 @@ def test_payment_waits_for_approval_before_execution():
         is True
     )
 
-    # Payment must not execute before approval.
     assert not any(
         isinstance(message, ToolMessage)
         for message in out["messages"]
     )
 
-    # Approve the pending payment.
+    graph.update_state(
+        config,
+        {
+            "approved": True,
+            "pending_action": None,
+        },
+        as_node="agent",
+    )
+
+    out = graph.invoke(None, config)
+
+    payment_results = [
+        message
+        for message in out["messages"]
+        if isinstance(message, ToolMessage)
+        and message.name == "process_payment"
+    ]
+
+    assert len(payment_results) == 1
+    assert not out.get("pending_action")
+    assert out["approved"] is False
+    assert out["messages"][-1].content == "Payment tool execution completed."
+
+
+def test_reminder_waits_for_approval_before_execution():
+    graph = build_graph(llm=ReminderApprovalLLM())
+
+    config = {
+        "configurable": {
+            "thread_id": "reminder-approval-test"
+        }
+    }
+
+    # Request a reminder.
+    out = graph.invoke(
+        {
+            "messages": [
+                HumanMessage(content="Create a reminder for STU001")
+            ]
+        },
+        config,
+    )
+
+    # Verify that reminder approval is required.
+    assert out["pending_action"] is not None
+
+    action = out["pending_action"]["actions"][0]
+
+    assert action["name"] == "create_reminder"
+    assert action["requires_approval"] is True
+    assert action["args"]["member_id"] == "STU001"
+    assert action["args"]["due_date"] == "2026-12-30"
+    assert out["approved"] is False
+
+    # Reminder must not execute before approval.
+    assert not any(
+        isinstance(message, ToolMessage)
+        for message in out["messages"]
+    )
+
+    # Approve the pending reminder.
     graph.update_state(
         config,
         {
@@ -206,15 +290,16 @@ def test_payment_waits_for_approval_before_execution():
     # Resume graph execution.
     out = graph.invoke(None, config)
 
-    # Verify payment tool executed after approval.
-    payment_results = [
+    # Verify the reminder tool executed after approval.
+    reminder_results = [
         message
         for message in out["messages"]
         if isinstance(message, ToolMessage)
-        and message.name == "process_payment"
+        and message.name == "create_reminder"
     ]
 
-    assert len(payment_results) == 1
+    assert len(reminder_results) == 1
+    assert "scheduled" in reminder_results[0].content.lower()
     assert not out.get("pending_action")
     assert out["approved"] is False
-    assert out["messages"][-1].content == "Payment tool execution completed."
+    assert out["messages"][-1].content == "Reminder tool execution completed."

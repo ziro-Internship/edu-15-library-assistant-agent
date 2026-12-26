@@ -1,6 +1,7 @@
 
 """HTTP API for the Library Assistant Agent."""
 
+import logging
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -18,6 +19,8 @@ from app.channels.service import (
 
 
 load_dotenv()
+
+logger = logging.getLogger(__name__)
 
 app = FastAPI(title="Library Assistant Agent API")
 graph = build_graph()
@@ -47,6 +50,12 @@ def web_chat():
 
 @app.post("/chat")
 def chat(body: ChatIn):
+    if not body.thread_id.strip():
+        raise HTTPException(
+            status_code=422,
+            detail="Thread ID cannot be empty.",
+        )
+
     if not body.message.strip():
         raise HTTPException(
             status_code=422,
@@ -61,10 +70,22 @@ def chat(body: ChatIn):
         )
     except PendingActionError as exc:
         raise HTTPException(status_code=409, detail=str(exc)) from exc
+    except Exception as exc:
+        logger.exception("Unexpected error while processing chat request.")
+        raise HTTPException(
+            status_code=500,
+            detail="The assistant encountered an unexpected error. Please try again.",
+        ) from exc
 
 
 @app.post("/approve")
 def approve(body: ApproveIn):
+    if not body.thread_id.strip():
+        raise HTTPException(
+            status_code=422,
+            detail="Thread ID cannot be empty.",
+        )
+
     try:
         return approve_action(
             graph,
@@ -73,3 +94,9 @@ def approve(body: ApproveIn):
         )
     except NoPendingActionError as exc:
         raise HTTPException(status_code=409, detail=str(exc)) from exc
+    except Exception as exc:
+        logger.exception("Unexpected error while processing approval request.")
+        raise HTTPException(
+            status_code=500,
+            detail="The approval could not be processed. Please try again.",
+        ) from exc

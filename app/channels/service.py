@@ -1,6 +1,7 @@
+
 """Shared conversation and approval logic for all channels."""
 
-from langchain_core.messages import HumanMessage, ToolMessage
+from langchain_core.messages import AIMessage, HumanMessage, ToolMessage
 
 
 class PendingActionError(Exception):
@@ -12,10 +13,18 @@ class NoPendingActionError(Exception):
 
 
 def get_config(thread_id: str):
-    return {"configurable": {"thread_id": thread_id}}
+    """Build a validated LangGraph conversation configuration."""
+    if not isinstance(thread_id, str) or not thread_id.strip():
+        raise ValueError("Thread ID cannot be empty.")
+
+    return {"configurable": {"thread_id": thread_id.strip()}}
 
 
 def chat_with_agent(graph, thread_id: str, message: str):
+    """Validate input and send a message to the shared agent."""
+    if not isinstance(message, str) or not message.strip():
+        raise ValueError("Message cannot be empty.")
+
     config = get_config(thread_id)
     current = graph.get_state(config)
 
@@ -33,13 +42,22 @@ def chat_with_agent(graph, thread_id: str, message: str):
         config,
     )
 
+    messages = out.get("messages", [])
+    reply = messages[-1].content if messages else (
+        "I couldn't generate a response. Please try again."
+    )
+
     return {
-        "reply": out["messages"][-1].content,
+        "reply": reply,
         "pending_action": out.get("pending_action"),
     }
 
 
 def approve_action(graph, thread_id: str, approve: bool):
+    """Approve or reject an action waiting for human confirmation."""
+    if not isinstance(approve, bool):
+        raise ValueError("Approval must be True or False.")
+
     config = get_config(thread_id)
     state = graph.get_state(config)
 
@@ -55,6 +73,14 @@ def approve_action(graph, thread_id: str, approve: bool):
             "There is no pending action to approve or reject."
         )
 
+    messages = state.values.get("messages", [])
+    last = messages[-1] if messages else None
+
+    if not isinstance(last, AIMessage) or not last.tool_calls:
+        raise NoPendingActionError(
+            "The pending action is invalid. Please start a new request."
+        )
+
     if approve:
         graph.update_state(
             config,
@@ -66,13 +92,15 @@ def approve_action(graph, thread_id: str, approve: bool):
         )
 
         out = graph.invoke(None, config)
+        messages = out.get("messages", [])
 
         return {
-            "reply": out["messages"][-1].content,
+            "reply": (
+                messages[-1].content if messages else
+                "The action was approved, but no response was generated."
+            ),
             "pending_action": out.get("pending_action"),
         }
-
-    last = state.values["messages"][-1]
 
     cancelled_messages = [
         ToolMessage(
