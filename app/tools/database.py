@@ -21,12 +21,17 @@ def build_database(
     db_path: Path = DB_PATH,
     data_dir: Path = DATA_DIR,
 ) -> None:
-    """Build the SQLite database from synthetic library JSON files."""
+    """Build the SQLite database from library JSON files."""
 
     books = load_json("books.json", data_dir)
     copies = load_json("book_copies.json", data_dir)
     students = load_json("students.json", data_dir)
     loans = load_json("borrow_records.json", data_dir)
+
+    fines = load_json("fines.json", data_dir)
+    renewals = load_json("renewals.json", data_dir)
+    courses = load_json("courses.json", data_dir)
+    syllabus_topics = load_json("syllabus_topics.json", data_dir)
 
     db_path = Path(db_path)
     db_path.parent.mkdir(parents=True, exist_ok=True)
@@ -35,8 +40,12 @@ def build_database(
         conn.execute("PRAGMA foreign_keys = ON")
 
         conn.executescript("""
+            DROP TABLE IF EXISTS syllabus_topics;
+            DROP TABLE IF EXISTS renewals;
+            DROP TABLE IF EXISTS fines;
             DROP TABLE IF EXISTS borrow_records;
             DROP TABLE IF EXISTS book_copies;
+            DROP TABLE IF EXISTS courses;
             DROP TABLE IF EXISTS students;
             DROP TABLE IF EXISTS books;
 
@@ -77,10 +86,51 @@ def build_database(
                 FOREIGN KEY (copy_id) REFERENCES book_copies(copy_id)
             );
 
+            CREATE TABLE fines (
+                fine_id TEXT PRIMARY KEY,
+                borrow_id TEXT NOT NULL,
+                amount_inr REAL NOT NULL,
+                reason TEXT NOT NULL,
+                payment_status TEXT NOT NULL,
+                FOREIGN KEY (borrow_id)
+                    REFERENCES borrow_records(borrow_id)
+            );
+
+            CREATE TABLE renewals (
+                renewal_id TEXT PRIMARY KEY,
+                borrow_id TEXT NOT NULL,
+                request_date TEXT,
+                new_due_date TEXT,
+                status TEXT NOT NULL,
+                FOREIGN KEY (borrow_id)
+                    REFERENCES borrow_records(borrow_id)
+            );
+
+            CREATE TABLE courses (
+                course_id TEXT PRIMARY KEY,
+                course_name TEXT NOT NULL,
+                department TEXT NOT NULL,
+                semester INTEGER NOT NULL
+            );
+
+            CREATE TABLE syllabus_topics (
+                topic_id TEXT PRIMARY KEY,
+                course_id TEXT NOT NULL,
+                topic_name TEXT NOT NULL,
+                subject TEXT NOT NULL,
+                FOREIGN KEY (course_id)
+                    REFERENCES courses(course_id)
+            );
+
             CREATE INDEX idx_books_title ON books(title);
             CREATE INDEX idx_books_author ON books(author);
             CREATE INDEX idx_books_subject ON books(subject);
             CREATE INDEX idx_loans_student ON borrow_records(student_id);
+            CREATE INDEX idx_fines_borrow ON fines(borrow_id);
+            CREATE INDEX idx_renewals_borrow ON renewals(borrow_id);
+            CREATE INDEX idx_courses_name ON courses(course_name);
+            CREATE INDEX idx_topics_course ON syllabus_topics(course_id);
+            CREATE INDEX idx_topics_name ON syllabus_topics(topic_name);
         """)
 
         conn.executemany(
@@ -108,9 +158,36 @@ def build_database(
             loans,
         )
 
+        conn.executemany(
+            """INSERT INTO fines
+            VALUES (:fine_id, :borrow_id, :amount_inr, :reason,
+                    :payment_status)""",
+            fines,
+        )
+
+        conn.executemany(
+            """INSERT INTO renewals
+            VALUES (:renewal_id, :borrow_id, :request_date,
+                    :new_due_date, :status)""",
+            renewals,
+        )
+
+        conn.executemany(
+            """INSERT INTO courses
+            VALUES (:course_id, :course_name, :department, :semester)""",
+            courses,
+        )
+
+        conn.executemany(
+            """INSERT INTO syllabus_topics
+            VALUES (:topic_id, :course_id, :topic_name, :subject)""",
+            syllabus_topics,
+        )
+
 
 def get_connection(db_path: Path = DB_PATH) -> sqlite3.Connection:
     """Get a connection to the library database."""
+
     db_path = Path(db_path)
 
     if not db_path.exists():

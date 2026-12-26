@@ -142,7 +142,7 @@ def format_telegram_response(text):
     cleaned = text.strip()
 
     if not cleaned:
-        return "I couldn't generate a response. Please try again."
+        return ""
 
     try:
         data = json.loads(cleaned)
@@ -174,7 +174,8 @@ def telegram_request(client, method, payload=None):
 
     if not result.get("ok"):
         raise RuntimeError(
-            f"Telegram API error: {result.get('description', 'Unknown error')}"
+            f"Telegram API error: "
+            f"{result.get('description', 'Unknown error')}"
         )
 
     return result["result"]
@@ -184,8 +185,10 @@ def send_message(client, chat_id, text):
     """Send a formatted text reply to a Telegram chat."""
     text = format_telegram_response(text)
 
+    if not text:
+        return
+
     # Telegram limits message text to 4096 characters.
-    # Use 4000 to leave a safety margin.
     for start in range(0, len(text), 4000):
         telegram_request(
             client,
@@ -261,9 +264,11 @@ def handle_update(client, update):
     if command == "/approve":
         try:
             result = approve_action(graph, thread_id, True)
+
         except NoPendingActionError as exc:
             send_message(client, chat_id, str(exc))
             return
+
         except Exception:
             logger.exception("Unexpected Telegram approval error.")
             send_message(
@@ -279,9 +284,11 @@ def handle_update(client, update):
     if command == "/reject":
         try:
             result = approve_action(graph, thread_id, False)
+
         except NoPendingActionError as exc:
             send_message(client, chat_id, str(exc))
             return
+
         except Exception:
             logger.exception("Unexpected Telegram rejection error.")
             send_message(
@@ -296,9 +303,11 @@ def handle_update(client, update):
 
     try:
         result = chat_with_agent(graph, thread_id, text)
+
     except PendingActionError as exc:
         send_message(client, chat_id, str(exc))
         return
+
     except Exception:
         logger.exception("Unexpected Telegram chat error.")
         send_message(
@@ -308,15 +317,31 @@ def handle_update(client, update):
         )
         return
 
-    send_message(client, chat_id, result["reply"])
-
+    # A tool call awaiting approval has empty AIMessage content.
+    # Do not format or send that empty response as an error.
     if result.get("pending_action"):
+        pending = result["pending_action"]
+
+        actions = pending.get("actions", [])
+
+        action_details = json.dumps(
+            actions,
+            indent=2,
+            ensure_ascii=False,
+        )
+
         send_message(
             client,
             chat_id,
-            "This action needs your approval before it can execute.\n"
+            "⚠️ Human approval required.\n\n"
+            "The following action is waiting for your approval:\n\n"
+            f"{action_details}\n\n"
             "Use /approve to approve or /reject to cancel.",
         )
+        return
+
+    if result.get("reply"):
+        send_message(client, chat_id, result["reply"])
 
 
 def main():
@@ -352,19 +377,23 @@ def main():
                 for update in updates:
                     try:
                         handle_update(client, update)
+
                     except Exception:
                         logger.exception(
                             "Could not process Telegram update %s.",
                             update["update_id"],
                         )
+
                     finally:
-                        # Advance even when handling fails, so one bad
-                        # update cannot block all subsequent updates.
+                        # Advance even when handling fails.
                         offset = update["update_id"] + 1
 
             except httpx.HTTPError as exc:
-                print(f"Telegram connection error: {type(exc).__name__}")
+                print(
+                    f"Telegram connection error: {type(exc).__name__}"
+                )
                 time.sleep(3)
+
             except RuntimeError as exc:
                 print(f"Telegram API error: {exc}")
                 time.sleep(3)

@@ -1,4 +1,3 @@
-
 """Tests for the Telegram channel adapter."""
 
 import json
@@ -85,10 +84,11 @@ def test_pending_action_requests_approval(monkeypatch):
 
     telegram.handle_update(None, make_update("Send a reminder"))
 
-    assert len(sent) == 2
-    assert "confirm" in sent[0].lower()
-    assert "/approve" in sent[1]
-    assert "/reject" in sent[1]
+    assert len(sent) == 1
+    assert "approval required" in sent[0].lower()
+    assert "send_message" in sent[0]
+    assert "/approve" in sent[0]
+    assert "/reject" in sent[0]
 
 
 def test_approve_command(monkeypatch):
@@ -310,7 +310,7 @@ def test_preserves_normal_conversation():
 def test_handles_empty_response():
     result = telegram.format_telegram_response("   ")
 
-    assert "couldn't generate" in result.lower()
+    assert result == ""
 
 
 def test_send_message_splits_long_messages(monkeypatch):

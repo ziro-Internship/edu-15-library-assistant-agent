@@ -34,11 +34,145 @@ class OfflineLLM:
         text = last.content if isinstance(last, HumanMessage) else ""
         text = text if isinstance(text, str) else str(text)
 
+        # Extract a member ID when provided.
+        member_match = re.search(
+            r"\b[A-Z]{1,5}\d{3,6}\b",
+            text,
+            re.I,
+        )
+
+        member_id = (
+            member_match.group(0).upper()
+            if member_match
+            else None
+        )
+
+        # Handle fine balance and fine record lookups.
+        fine_question = re.search(
+            r"\b(fine|fines|fine balance|outstanding amount|"
+            r"fine amount|fine records|fine status)\b",
+            text,
+            re.I,
+        )
+
+        if fine_question:
+            if not member_id:
+                return AIMessage(
+                    content=(
+                        "Please provide your member ID so I can "
+                        "check your actual library fine records."
+                    )
+                )
+
+            return _call(
+                "get_member_fines",
+                {"member_id": member_id},
+            )
+
+        # Handle member loans and book due-date questions.
+        loan_question = re.search(
+            r"\b(due date|due dates|currently issued|"
+            r"current loans|loans|loan records|"
+            r"borrowed books|my loans|overdue books|"
+            r"books issued)\b",
+            text,
+            re.I,
+        )
+
+        if loan_question:
+            if not member_id:
+                return AIMessage(
+                    content=(
+                        "Please provide your member ID so I can "
+                        "check your current loans and due dates."
+                    )
+                )
+
+            return _call(
+                "get_member_loans",
+                {"member_id": member_id},
+            )
+
+        # Handle personal renewal history and status.
+        renewal_question = re.search(
+            r"\b(renewal|renewals)\b",
+            text,
+            re.I,
+        )
+
+        personal_renewal = re.search(
+            r"\b(my|mine|our)\b.*\b(renewal|renewals)\b"
+            r"|\b(renewal|renewals)\b.*"
+            r"\b(history|records|status|requests)\b"
+            r"|\b(check|show|view|get|list)\s+"
+            r"(?:my\s+)?renewals?\b",
+            text,
+            re.I,
+        )
+
+        # An explicit member ID plus a renewal question is
+        # also treated as a personal renewal lookup.
+        if renewal_question and (personal_renewal or member_id):
+            if not member_id:
+                return AIMessage(
+                    content=(
+                        "Please provide your member ID so I can "
+                        "check your library renewal records."
+                    )
+                )
+
+            return _call(
+                "get_member_renewals",
+                {"member_id": member_id},
+            )
+
+        # Handle syllabus and topic searches before course searches.
+        syllabus_question = re.search(
+            r"\b(syllabus|syllabi|syllabus topics?|topics?)\b",
+            text,
+            re.I,
+        )
+
+        if syllabus_question:
+            return _call(
+                "search_syllabus_topics",
+                {"query": text},
+            )
+
+        # Handle course, department, and semester searches.
+        course_question = re.search(
+            r"\b(courses?|departments?|semesters?)\b",
+            text,
+            re.I,
+        )
+
+        if course_question:
+            return _call(
+                "search_courses",
+                {"query": text},
+            )
+
+        # Handle explicit messaging before policy detection.
+        sent = re.search(
+            r"(?:send|message)\s+(\w+)\s*[:,-]\s*(.+)",
+            text,
+            re.I,
+        )
+
+        if sent:
+            return _call(
+                "send_message",
+                {
+                    "to": sent.group(1),
+                    "text": sent.group(2).strip(),
+                },
+            )
+
         # Handle library policy and document questions.
         policy_question = re.search(
             r"\b(borrow|borrowed|books|book|library|"
-            r"membership|member|fine|fines|overdue|"
-            r"renewal|renew|lost|damaged|rules|policy)\b",
+            r"membership|member|overdue|renewal|renew|"
+            r"lost|damaged|rules|policy)\b",
             text,
             re.I,
         )
@@ -62,26 +196,12 @@ class OfflineLLM:
                 {"query": found.group(1).strip(" .?!")},
             )
 
-        # Handle messaging requests.
-        sent = re.search(
-            r"(?:send|message)\s+(\w+)\s*[:,-]\s*(.+)",
-            text,
-            re.I,
-        )
-
-        if sent:
-            return _call(
-                "send_message",
-                {
-                    "to": sent.group(1),
-                    "text": sent.group(2).strip(),
-                },
-            )
-
         return AIMessage(
             content=(
                 "I can look up records ('find <name or city>'), "
-                "search library policies, or send a message "
+                "check member fines, loans, and renewal history, "
+                "search courses and syllabus topics, search "
+                "library policies, or send a message "
                 "('send <name>: <text>')."
             )
         )
