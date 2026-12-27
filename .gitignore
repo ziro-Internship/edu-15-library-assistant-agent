@@ -17,6 +17,5 @@ venv/
 .DS_Store
 
 # Local output
-evals/report.md
 *.log
 *.db

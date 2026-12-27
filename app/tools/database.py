@@ -41,6 +41,7 @@ def build_database(
 
         conn.executescript("""
             DROP TABLE IF EXISTS syllabus_topics;
+            DROP TABLE IF EXISTS reservations;
             DROP TABLE IF EXISTS renewals;
             DROP TABLE IF EXISTS fines;
             DROP TABLE IF EXISTS borrow_records;
@@ -106,6 +107,16 @@ def build_database(
                     REFERENCES borrow_records(borrow_id)
             );
 
+            CREATE TABLE reservations (
+                reservation_id TEXT PRIMARY KEY,
+                student_id TEXT NOT NULL,
+                book_id TEXT NOT NULL,
+                request_date TEXT NOT NULL,
+                status TEXT NOT NULL,
+                FOREIGN KEY (student_id) REFERENCES students(student_id),
+                FOREIGN KEY (book_id) REFERENCES books(book_id)
+            );
+
             CREATE TABLE courses (
                 course_id TEXT PRIMARY KEY,
                 course_name TEXT NOT NULL,
@@ -128,6 +139,14 @@ def build_database(
             CREATE INDEX idx_loans_student ON borrow_records(student_id);
             CREATE INDEX idx_fines_borrow ON fines(borrow_id);
             CREATE INDEX idx_renewals_borrow ON renewals(borrow_id);
+
+            CREATE INDEX idx_reservations_book_status
+            ON reservations(book_id, status);
+
+            CREATE UNIQUE INDEX idx_reservations_unique_waiting
+            ON reservations(student_id, book_id)
+            WHERE status = 'waiting';
+
             CREATE INDEX idx_courses_name ON courses(course_name);
             CREATE INDEX idx_topics_course ON syllabus_topics(course_id);
             CREATE INDEX idx_topics_name ON syllabus_topics(topic_name);
@@ -199,4 +218,30 @@ def get_connection(db_path: Path = DB_PATH) -> sqlite3.Connection:
     conn = sqlite3.connect(db_path)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON")
+
+    # Non-destructive migration for databases created before reservations.
+    conn.execute("""
+        CREATE TABLE IF NOT EXISTS reservations (
+            reservation_id TEXT PRIMARY KEY,
+            student_id TEXT NOT NULL,
+            book_id TEXT NOT NULL,
+            request_date TEXT NOT NULL,
+            status TEXT NOT NULL,
+            FOREIGN KEY (student_id) REFERENCES students(student_id),
+            FOREIGN KEY (book_id) REFERENCES books(book_id)
+        )
+    """)
+
+    conn.execute("""
+        CREATE INDEX IF NOT EXISTS idx_reservations_book_status
+        ON reservations(book_id, status)
+    """)
+
+    conn.execute("""
+        CREATE UNIQUE INDEX IF NOT EXISTS idx_reservations_unique_waiting
+        ON reservations(student_id, book_id)
+        WHERE status = 'waiting'
+    """)
+
+    conn.commit()
     return conn

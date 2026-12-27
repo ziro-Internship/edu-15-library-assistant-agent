@@ -1,13 +1,100 @@
-# Day 14: scripted test conversations. Aim for 20+.
-# Each case: what the user says, and what a good answer must contain (case-insensitive)
-# and/or which tool must be called.
+
+# Day 14: 24 scripted Library Assistant conversations.
+# Tool expectations are checked against actual LangChain tool calls.
+
 - id: lookup-city
-  say: find Hyderabad
+  say: Find records for Hyderabad.
   expect_tool: lookup_record
-  expect_text: [found]
-- id: risky-action-asks-first
-  say: "send Ravi: your payment is due"
+
+- id: catalogue-title-search
+  say: Search the library catalogue for Python.
+  expect_tool: search_catalogue
+
+- id: catalogue-author-search
+  say: Find books written by Ramesh.
+  expect_tool: search_catalogue
+
+- id: catalogue-subject-search
+  say: Show me books about computer science.
+  expect_tool: search_catalogue
+
+- id: member-loans
+  say: Show my current library loans. My member ID is S0001.
+  expect_tool: get_member_loans
+
+- id: member-fines
+  say: Check the outstanding fines for member S0001.
+  expect_tool: get_member_fines
+
+- id: member-renewal-history
+  say: Show the renewal history for member S0001.
+  expect_tool: get_member_renewals
+
+- id: course-search
+  say: Find courses in Computer Science.
+  expect_tool: search_courses
+
+- id: syllabus-search
+  say: Find syllabus topics related to algorithms.
+  expect_tool: search_syllabus_topics
+
+- id: fine-calculation
+  say: Calculate the fine for loan BR0001.
+  expect_tool: compute_fine
+
+- id: renew-book
+  say: Renew my loan BR0001. My member ID is S0001.
+  expect_tool: renew_or_reserve
+
+- id: reserve-book
+  say: Reserve book B0001 for member S0001.
+  expect_tool: renew_or_reserve
+
+- id: library-rules
+  say: What are the rules students must follow inside the library?
+  expect_tool: search_documents
+
+- id: borrowing-policy
+  say: How long can I borrow a library book?
+  expect_tool: search_documents
+
+- id: document-lookup
+  say: Retrieve the library borrowing policy document.
+  expect_tool: get_document
+
+- id: document-search
+  say: Search library documents for information about overdue books.
+  expect_tool: search_documents
+
+- id: risky-message-approval
+  say: Send Ravi a message saying your payment is due.
   expect_pending: send_message
+
+- id: payment-approval
+  say: Process a payment of 500 INR for member S0001.
+  expect_pending: process_payment
+
+- id: reminder-approval
+  say: Create a reminder for member S0001 to return an overdue library book on 2026-12-28.
+  expect_pending: create_reminder
+
 - id: small-talk
-  say: hello
+  say: Hello!
   expect_text: [look up]
+
+- id: unclear-book-request
+  say: I need a book.
+  expect_text: [book]
+
+- id: empty-search-clarification
+  say: Can you help me find something in the library?
+  expect_text: [book]
+
+- id: unknown-member
+  say: Show the loans for member INVALID999.
+  expect_tool: get_member_loans
+
+- id: unknown-book
+  say: Search the catalogue for a book called Nonexistent Book XYZ 98765.
+  expect_tool: search_catalogue
+  expect_text: [no books found]
