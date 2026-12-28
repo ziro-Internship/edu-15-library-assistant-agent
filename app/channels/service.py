@@ -3,6 +3,8 @@
 
 from langchain_core.messages import AIMessage, HumanMessage, ToolMessage
 
+from app.tracing import build_trace_config
+
 
 class PendingActionError(Exception):
     """Raised when a new message is sent during a pending approval."""
@@ -37,9 +39,16 @@ def chat_with_agent(graph, thread_id: str, message: str):
             "Please approve or reject the pending action first."
         )
 
+    trace_config, _ = build_trace_config(
+        config,
+        run_name="library-assistant-chat",
+        tags=["library-assistant", "chat"],
+        metadata={"channel": "chat"},
+    )
+
     out = graph.invoke(
         {"messages": [HumanMessage(content=message.strip())]},
-        config,
+        trace_config,
     )
 
     messages = out.get("messages", [])
@@ -91,7 +100,14 @@ def approve_action(graph, thread_id: str, approve: bool):
             as_node="agent",
         )
 
-        out = graph.invoke(None, config)
+        trace_config, _ = build_trace_config(
+            config,
+            run_name="library-assistant-approval",
+            tags=["library-assistant", "approval"],
+            metadata={"channel": "approval"},
+        )
+
+        out = graph.invoke(None, trace_config)
         messages = out.get("messages", [])
 
         return {

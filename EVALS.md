@@ -24,6 +24,7 @@ It contains 24 scripted evaluation conversations covering:
 | `evals/conversations.yaml` | Contains 24 scripted conversation cases |
 | `evals/run_evals.py` | Executes conversations and checks expected behavior |
 | `evals/report.md` | Generated evaluation results and pass-rate report |
+| `app/tracing.py` | Optional Langfuse tracing configuration |
 
 ## Running Evaluations
 
@@ -33,6 +34,10 @@ Activate the Python virtual environment and run:
 python evals/run_evals.py
 ```
 
+The evaluation runner uses the offline rule-based model for deterministic scripted evaluations, regardless of the `LLM_MODEL` value in `.env`.
+
+This avoids external API rate limits and makes evaluation results repeatable.
+
 The evaluation runner checks:
 
 1. Whether the expected tool was called.
@@ -41,11 +46,81 @@ The evaluation runner checks:
 4. Whether approval-gated actions remain unexecuted before approval.
 5. Whether each conversation completes without an execution error.
 
-The runner generates a Markdown report containing the evaluation date, total conversations, passed and failed cases, overall pass rate and individual case results.
+The runner generates a Markdown report containing:
+
+- Evaluation date
+- Total conversations
+- Passed and failed cases
+- Overall pass rate
+- Individual case results
+- Langfuse tracing status
+
+## Langfuse Tracing
+
+The project supports optional LLM observability through Langfuse.
+
+Langfuse tracing is integrated with:
+
+- Shared chat service
+- Human approval execution
+- Scripted evaluation conversations
+
+### Configuration
+
+Install project dependencies:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+Add the following variables to `.env`:
+
+```dotenv
+LANGFUSE_PUBLIC_KEY=
+LANGFUSE_SECRET_KEY=
+LANGFUSE_BASE_URL=https://cloud.langfuse.com
+```
+
+Tracing is enabled when both the public and secret keys are configured.
+
+Without credentials, the application and evaluation suite continue to work without Langfuse.
+
+### Trace Information
+
+When enabled, Langfuse callbacks capture execution traces for supported LangGraph runs, including model and tool activity.
+
+Evaluation traces include:
+
+- Evaluation case ID
+- Evaluation session metadata
+- Library Assistant evaluation tags
+
+After the evaluation run, buffered traces are flushed to Langfuse.
+
+### Privacy Considerations
+
+Langfuse may capture prompts, model responses and tool arguments.
+
+Use synthetic test data during development. Review data handling and redaction requirements before enabling tracing with real member information.
+
+### Langfuse Verification
+
+End-to-end Langfuse trace delivery was successfully verified using a real Groq-powered Library Assistant conversation.
+
+Verification details:
+
+- **Tracing integration:** Enabled
+- **Test model:** Groq
+- **Test conversation:** Hello! This is a tracing test. Please reply briefly.
+- **Agent response:** Hello! How can I help you today?
+- **Trace flush:** Completed successfully
+- **Dashboard verification:** Trace successfully observed in Langfuse
+
+This confirms that the application can send real execution traces to the Langfuse dashboard.
 
 ## Latest Verified Results
 
-**Evaluation date:** December 27, 2026
+**Evaluation date:** December 28, 2026
 
 | Metric | Result |
 |---|---:|
@@ -53,8 +128,10 @@ The runner generates a Markdown report containing the evaluation date, total con
 | Passed | 24 |
 | Failed | 0 |
 | Pass rate | 100% |
-| Focused LLM, graph and API tests | 38 passed |
 | Full pytest suite | 170 passed |
+| Langfuse tracing during scripted evaluation | Disabled |
+| Conversations with tracing callbacks | 0/24 |
+| Separate live Langfuse trace verification | Successful |
 
 All 24 scripted conversations passed, including catalogue searches, member records, fine calculations, renewals, reservations, document searches and approval-gated operations.
 
@@ -62,14 +139,18 @@ The complete individual evaluation results are recorded in `evals/report.md`.
 
 ## Important Notes
 
-- Conversation evaluations use the configured LLM. Results may vary between runs when using a live language model.
-- The offline testing model provides deterministic rule-based responses for local testing.
+- Scripted evaluations use the offline model to ensure deterministic results.
+- Live language model behavior can vary and should be tested separately.
 - A failed conversation should be investigated before changing application code.
 - Check model responses, tool selection, tool arguments and approval state when diagnosing failures.
 - The pytest suite separately verifies deterministic application, API, graph and tool behavior.
+- Langfuse is optional and does not prevent local execution when credentials are absent.
+- The live Langfuse verification was performed separately from the scripted evaluation run.
 
 ## Current Status
 
 The Library Assistant Agent successfully completed all 24 scripted evaluation conversations with a 100% pass rate.
 
 The full automated test suite also passed with 170 tests.
+
+Optional Langfuse tracing has been integrated into the application and evaluation runner. A real trace from the Groq-powered agent was successfully generated, flushed and verified in the Langfuse dashboard.

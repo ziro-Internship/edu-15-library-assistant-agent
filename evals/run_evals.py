@@ -5,17 +5,27 @@ Usage:
     python evals/run_evals.py
 """
 
+import os
 import sys
 from datetime import datetime
 from pathlib import Path
 
 import yaml
+from dotenv import load_dotenv
 from langchain_core.messages import AIMessage, HumanMessage, ToolMessage
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+# Load environment variables before initializing the application.
+load_dotenv(ROOT / ".env")
+
+# Scripted evaluations use the deterministic offline model.
+# Live provider models can be tested separately.
+os.environ["LLM_MODEL"] = ""
+
 from app.graph import build_graph  # noqa: E402
+from app.tracing import build_trace_config, flush_traces  # noqa: E402
 
 
 def get_called_tools(messages: list) -> list[str]:
@@ -116,6 +126,7 @@ def main() -> int:
     rows = []
     passed = 0
     failed = 0
+    traced = 0
 
     print(f"Running {len(cases)} evaluation conversations...\n")
 
@@ -123,17 +134,32 @@ def main() -> int:
         case_id = case["id"]
 
         try:
+            base_config = {
+                "configurable": {
+                    "thread_id": f"eval-{case_id}"
+                }
+            }
+
+            trace_config, trace_attached = build_trace_config(
+                base_config,
+                run_name=f"eval-{case_id}",
+                tags=["library-assistant-evals", "day-15"],
+                metadata={
+                    "langfuse_session_id": "library-assistant-evals",
+                    "eval_case_id": case_id,
+                },
+            )
+
+            if trace_attached:
+                traced += 1
+
             out = graph.invoke(
                 {
                     "messages": [
                         HumanMessage(content=case["say"])
                     ]
                 },
-                {
-                    "configurable": {
-                        "thread_id": f"eval-{case_id}"
-                    }
-                },
+                trace_config,
             )
 
             problems = check(case, out)
@@ -161,22 +187,48 @@ def main() -> int:
         for problem in problems:
             print(f"  - {problem}")
 
+    # Flush buffered Langfuse events after all conversations finish.
+    flush_traces()
+
     total = len(cases)
     rate = round((passed / total) * 100, 2)
 
+    if traced == total:
+        trace_status = "Enabled"
+    elif traced > 0:
+        trace_status = "Partially enabled"
+    else:
+        trace_status = "Disabled"
+
     report = "\n".join(
         [
-            "# Library Assistant Evaluation Report",
+            "# Library Assistant Evaluation Report v2",
             "",
             f"- **Date:** {datetime.now().astimezone().isoformat(timespec='seconds')}",
             f"- **Total conversations:** {total}",
             f"- **Passed:** {passed}",
             f"- **Failed:** {failed}",
             f"- **Pass rate:** {rate}%",
+            f"- **Langfuse tracing:** {trace_status}",
+            f"- **Conversations with tracing callbacks:** {traced}/{total}",
+            "",
+            "## Results",
             "",
             "| Conversation | Result | Details |",
             "|---|---|---|",
             *rows,
+            "",
+            "## Tracing and privacy",
+            "",
+            "Langfuse tracing is optional. When configured, callbacks are "
+            "attached to evaluation runs and buffered traces are flushed "
+            "after the run. Without credentials, evaluations run without "
+            "Langfuse tracing.",
+            "",
+            "Langfuse may capture prompts, model responses, and tool "
+            "arguments. Use synthetic test data and review your data "
+            "handling and redaction requirements before tracing real "
+            "member information.",
             "",
         ]
     )
