@@ -1,3 +1,4 @@
+
 """Tests for the Telegram channel adapter."""
 
 import json
@@ -15,8 +16,14 @@ def make_update(text, chat_id=12345, user_id=67890, chat_type="private"):
     }
 
 
+# ---------------------------------------------------------------------
+# Telegram commands and message handling
+# ---------------------------------------------------------------------
+
+
 def test_start_command(monkeypatch):
     sent = []
+
     monkeypatch.setattr(
         telegram,
         "send_message",
@@ -31,6 +38,7 @@ def test_start_command(monkeypatch):
 
 def test_help_command(monkeypatch):
     sent = []
+
     monkeypatch.setattr(
         telegram,
         "send_message",
@@ -168,6 +176,28 @@ def test_non_text_message_is_rejected(monkeypatch):
     assert "text message" in sent[0].lower()
 
 
+def test_non_string_message_is_rejected(monkeypatch):
+    sent = []
+    update = make_update("Hello")
+    update["message"]["text"] = 123
+
+    monkeypatch.setattr(
+        telegram,
+        "send_message",
+        lambda client, chat_id, text: sent.append(text),
+    )
+
+    telegram.handle_update(None, update)
+
+    assert len(sent) == 1
+    assert "text message" in sent[0].lower()
+
+
+# ---------------------------------------------------------------------
+# Error handling
+# ---------------------------------------------------------------------
+
+
 def test_chat_handles_unexpected_error(monkeypatch):
     sent = []
 
@@ -228,21 +258,9 @@ def test_reject_handles_unexpected_error(monkeypatch):
     assert "Internal test error" not in sent[0]
 
 
-def test_non_string_message_is_rejected(monkeypatch):
-    sent = []
-    update = make_update("Hello")
-    update["message"]["text"] = 123
-
-    monkeypatch.setattr(
-        telegram,
-        "send_message",
-        lambda client, chat_id, text: sent.append(text),
-    )
-
-    telegram.handle_update(None, update)
-
-    assert len(sent) == 1
-    assert "text message" in sent[0].lower()
+# ---------------------------------------------------------------------
+# Catalogue and loan formatting
+# ---------------------------------------------------------------------
 
 
 def test_formats_catalogue_results():
@@ -286,6 +304,55 @@ def test_formats_member_loans():
     assert "2026-12-30" in result
 
 
+def test_formats_empty_catalogue():
+    result = telegram.format_catalogue([])
+
+    assert result == "📚 No books found in the catalogue."
+
+
+# ---------------------------------------------------------------------
+# Generic structured-data formatting
+# ---------------------------------------------------------------------
+
+
+def test_formats_generic_structured_records():
+    data = [
+        {"student_id": "S0001", "name": "Asha"},
+        {"student_id": "S0002", "name": "Ravi"},
+    ]
+
+    result = telegram.format_telegram_response(json.dumps(data))
+
+    assert "RESULTS" in result
+    assert "S0001" in result
+    assert "Asha" in result
+    assert "Total records: 2" in result
+
+
+def test_formats_generic_dictionary():
+    data = {
+        "status": "success",
+        "message": "Operation completed",
+    }
+
+    result = telegram.format_telegram_response(json.dumps(data))
+
+    assert "DETAILS" in result
+    assert "Status: success" in result
+    assert "Message: Operation completed" in result
+
+
+def test_formats_empty_structured_list():
+    result = telegram.format_telegram_response("[]")
+
+    assert result == "No records found."
+
+
+# ---------------------------------------------------------------------
+# Markdown formatting
+# ---------------------------------------------------------------------
+
+
 def test_converts_markdown_table():
     table = (
         "| Title | Author |\n"
@@ -301,6 +368,22 @@ def test_converts_markdown_table():
     assert "|---|" not in result
 
 
+def test_formats_markdown_bold_and_inline_code():
+    message = "**Success**: Book `B0092` was found."
+
+    result = telegram.format_telegram_response(message)
+
+    assert result == "Success: Book B0092 was found."
+
+
+def test_formats_markdown_heading():
+    message = "# Library Results\n\nBooks were found."
+
+    result = telegram.format_telegram_response(message)
+
+    assert result == "Library Results\n\nBooks were found."
+
+
 def test_preserves_normal_conversation():
     message = "Hello! How can I help you today?"
 
@@ -311,6 +394,50 @@ def test_handles_empty_response():
     result = telegram.format_telegram_response("   ")
 
     assert result == ""
+
+
+# ---------------------------------------------------------------------
+# Approval prompt formatting
+# ---------------------------------------------------------------------
+
+
+def test_formats_approval_prompt():
+    pending = {
+        "actions": [
+            {
+                "name": "renew_or_reserve",
+                "args": {
+                    "action": "renew",
+                    "member_id": "S0001",
+                    "borrow_id": "BR0001",
+                },
+                "requires_approval": True,
+            }
+        ]
+    }
+
+    result = telegram.format_approval_prompt(pending)
+
+    assert "APPROVAL REQUIRED" in result
+    assert "Book Renewal" in result
+    assert "S0001" in result
+    assert "BR0001" in result
+    assert "/approve" in result
+    assert "/reject" in result
+
+
+def test_formats_reservation_action_name():
+    action = {
+        "name": "renew_or_reserve",
+        "args": {"action": "reserve"},
+    }
+
+    assert telegram.format_action_name(action) == "Book Reservation"
+
+
+# ---------------------------------------------------------------------
+# Telegram message length handling
+# ---------------------------------------------------------------------
 
 
 def test_send_message_splits_long_messages(monkeypatch):
