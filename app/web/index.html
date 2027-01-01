@@ -1716,6 +1716,15 @@
 
             if (isRenewal) {
                 renderRenewalPreview(actionCard, action);
+            } else if (action.name === "send_message") {
+                const recipient = document.createElement("p");
+                recipient.textContent = `Recipient: ${action.args?.to || "Not specified"}`;
+
+                const message = document.createElement("p");
+                message.textContent = action.args?.text || "No message provided";
+
+                actionCard.appendChild(recipient);
+                actionCard.appendChild(message);
             } else {
                 const args = document.createElement("pre");
                 args.textContent = JSON.stringify(
